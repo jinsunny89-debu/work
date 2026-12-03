@@ -22,7 +22,13 @@
     "pet_deo": {"name": "세스코 마이랩 반려동물 탈취제", "url": "https://www.cescomall.co.kr/products/view/G2000000839"},
     "dehumid": {"name": "세스코 마이랩 스탠드형 탈취제습제", "url": "https://www.cescomall.co.kr/products/view/G2000001096"},
     "mosquito_repellent": {"name": "세스코 마이랩 모기 기피제", "url": "https://www.cescomall.co.kr/products/view/G2000001068"},
-    "pet_repellent": {"name": "세스코 마이랩 모기·진드기 기피제 반려견용", "url": "https://www.cescomall.co.kr/products/view/G2000001130"}
+    "pet_repellent": {"name": "세스코 마이랩 모기·진드기 기피제 반려견용", "url": "https://www.cescomall.co.kr/products/view/G2000001130"},
+    "air_steril": {"name": "세스코 UV파워 공기살균기 센스미", "url": "https://www.cescomall.co.kr/products/view/G2000001236"},
+    "virus": {"name": "세스코 바이러스케어 솔루션", "url": "https://www.cesco.co.kr/solution/service/virusCare"},
+    "gas_filter": {"name": "세스코 공기청정기 유해가스 필터", "url": "https://www.cescomall.co.kr/products/view/G2000000294"},
+    "food_sanitizer": {"name": "세스코 마이랩 곡물발효 살균소독제", "url": "https://www.cescomall.co.kr/products/view/G2000000853"},
+    "hand_dryer": {"name": "세스코 핸드 드라이어", "url": "https://www.cescomall.co.kr/products/view/G2000000805"},
+    "hand_gel": {"name": "세스코 마이랩 손소독제 겔", "url": "https://www.cescomall.co.kr/products/view/G2000000859"}
   },
   "month_reasons": {
     "1": "한파로 창문을 닫고 실내에 머무는 시간이 1년 중 가장 긴 달. 독감이 연말연시 정점(52주차 전후)을 지나고, 난방·결로로 실내 습도와 곰팡이·부유세균 관리가 가장 어려운 시기라 실내 공기·습도·손 위생 주제를 골랐습니다.",

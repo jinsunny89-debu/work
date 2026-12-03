@@ -51,6 +51,10 @@
     "2026-12-02_01월": {
       "built_first": "2026-12-02T11:09:13",
       "count": 10
+    },
+    "2026-12-03": {
+      "built_first": "2026-12-03T09:23:03",
+      "count": 10
     }
   },
   "topics": {
@@ -1065,6 +1069,76 @@
       "month": 1,
       "topic": "쥐는 벽에 몸을 붙이고, 오줌 냄새를 따라 같은 길로 다닌다",
       "verdict": "확정",
+      "changes": []
+    },
+    "2612-dehumid-condensation": {
+      "run": "2026-12-03",
+      "month": 12,
+      "topic": "겨울에도 난방·가습기에 환기가 부족하면 실내 곰팡이 습도 조건이 된다",
+      "verdict": "확인 필요",
+      "changes": []
+    },
+    "2612-uv-influenza": {
+      "run": "2026-12-03",
+      "month": 12,
+      "topic": "인플루엔자 바이러스는 결핵균보다 UV에 약하지만, 습도가 높을수록 UV 효과는 떨어진다",
+      "verdict": "확인 필요",
+      "changes": []
+    },
+    "2612-virus-droplet": {
+      "run": "2026-12-03",
+      "month": 12,
+      "topic": "독감은 주로 비말로 퍼지고, 표면 접촉 전파는 ‘드문’ 경로다",
+      "verdict": "확인 필요",
+      "changes": []
+    },
+    "2612-gas-filter-tvoc": {
+      "run": "2026-12-03",
+      "month": 12,
+      "topic": "겨울 주택 실내 TVOC는 여름의 2.7배, 공기청정기는 가스를 못 없앤다",
+      "verdict": "확인 필요",
+      "changes": []
+    },
+    "2612-sanitizer-tool-order": {
+      "run": "2026-12-03",
+      "month": 12,
+      "topic": "기구 살균·소독제는 ‘세척→헹굼→살균·소독→건조’ 순서로, 쓴 용액은 건조로 없앤다",
+      "verdict": "확인 필요",
+      "changes": []
+    },
+    "2612-hand-dryer-method": {
+      "run": "2026-12-03",
+      "month": 12,
+      "topic": "손 씻고 말리는 방법에 따라 손에 남는 세균 수가 달라진다",
+      "verdict": "확인 필요",
+      "changes": []
+    },
+    "2612-dishwasher-test": {
+      "run": "2026-12-03",
+      "month": 12,
+      "topic": "식기세척기 세제는 방치 시간에 따라 우수한 제품이 달랐다(소비자원 시험)",
+      "verdict": "확인 필요",
+      "changes": []
+    },
+    "2612-fabric-deo-indoor-dry": {
+      "run": "2026-12-03",
+      "month": 12,
+      "topic": "통풍 안 되는 곳에서 젖은 옷을 말리면 실내 곰팡이가 더 번식할 수 있다",
+      "verdict": "확인 필요",
+      "changes": []
+    },
+    "2612-hand-gel-noro": {
+      "run": "2026-12-03",
+      "month": 12,
+      "topic": "노로바이러스 예방은 손소독제보다 비누로 30초 이상 손 씻기를 권고한다",
+      "verdict": "확인 필요",
+      "changes": []
+    },
+    "2612-handwash-foam-wetwork": {
+      "run": "2026-12-03",
+      "month": 12,
+      "topic": "잦은 손 씻기(젖은 손 작업)는 접촉피부염 위험, 영국 HSE는 보습제를 권고한다",
+      "verdict": "확인 필요",
       "changes": []
     }
   }
