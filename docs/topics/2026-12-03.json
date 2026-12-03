@@ -204,41 +204,6 @@
     "keywords": "손 건조, 핸드드라이어, 손 위생"
   },
   {
-    "id": "2612-dishwasher-test",
-    "month": 12,
-    "month_reason": "연말 모임으로 설거지가 늘어나는 시기",
-    "product": "dishwasher",
-    "topic": "식기세척기 세제는 방치 시간에 따라 우수한 제품이 달랐다(소비자원 시험)",
-    "evidence": [
-      {
-        "type": "기존",
-        "point": "방치 시간별 우수 제품: 오염된 식기를 2시간 이내 세척하는 일상조건에서는 3개 제품, 12시간 방치 가혹조건에서는 2개 제품이 상대적으로 우수. 1회 가격은 고형 평균 약 340원, 액상 평균 124원(약 2.7배)",
-        "source": "한국소비자원(화학환경팀), 정책브리핑 「식기세척기 세제 비교정보 생산결과」(세제 8종), 2022.02.07",
-        "link": "https://www.korea.kr/news/policyBriefingView.do?newsId=156494497",
-        "quote": "오염된 식기를 2시간 이내에 방치 후 세척하는 일상조건에서는 3개 제품이 상대적으로 우수했고, 12시간 이내에 방치 후 세척하는 가혹조건에서는 2개 제품이 상대적으로 우수했습니다."
-      },
-      {
-        "type": "현황",
-        "point": "2026년 정제형 6종 시험: 세척 성능은 오염 조건과 제품별로 차이가 있었고, 회당 가격은 최대 1.8배(384원~723원), 전 제품에 점자 표시가 없고 어린이보호포장은 1개 제품만 적용",
-        "source": "한국소비자원, 정책브리핑 정책뉴스 「식기세척기 세제 6개 제품 비교정보 제공」, 2026.01.08",
-        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=156738908",
-        "quote": "세척 성능은 오염 조건 및 제품별로 차이가 있었고, 세제 성분이 자연에서 분해되는 정도는 전 제품이 70% 이상으로 준용 기준을 충족했습니다. / 모든 제품에 점자 표시가 없었으며 어린이보호포장은 1개 제품이 적용하고 있었습니다."
-      },
-      {
-        "type": "현황",
-        "point": "방송 보도: 1회 세척 가격은 최대 1.8배 차이, 탐사 올인원 타블렛 384원이 가장 낮고 에코버 올인원 723원이 가장 높음",
-        "source": "YTN 뉴스 인터뷰(한국소비자원 정제형 식기세척기 세제 시험 결과 소개), 2026.01.16",
-        "link": "https://www.ytn.co.kr/_ln/0102_202601161321429162",
-        "quote": "1회 세척 시 소모되는 가격은 최대 1.8배의 차이가 있었는데요.",
-        "check": "2026.01.08 소비자원 시험(위 정책뉴스)과 같은 결과를 소개한 방송 보도라 독립된 근거가 아님. 2022년 시험과 2026년 시험은 대상 제품이 다름."
-      }
-    ],
-    "verdict": "확인 필요",
-    "note": "2022년 시험(세제 8종)과 2026년 시험(정제형 6종)은 대상 제품이 다르며, 이 제품이 시험 대상인지 불명. 효소 성분과 세척력 근거 없음. 독립된 근거가 2개(2022·2026 소비자원 발표)뿐이라 확인 필요로 둠. 제품 특장점: 올인원 태블릿, 아밀라아제·프로테아제·리파아제·구연산 등.",
-    "target": "가정·소규모 주방",
-    "keywords": "식기세척기 세제, 소비자원, 세척력"
-  },
-  {
     "id": "2612-fabric-deo-indoor-dry",
     "month": 12,
     "month_reason": "겨울 실내 빨래 건조가 늘어 습도·냄새 문제가 생기는 시기",
@@ -347,5 +312,42 @@
     "note": "영국 HSE 지침은 의료기관·외식업 종사자 대상이라 일반인에 그대로 적용 불가. 논문은 문헌 고찰이며 저자 소속 국가는 확인하지 못함. WHO 손위생 지침 14장은 열람 차단(reCAPTCHA)으로 미확인. 제품 특장점: 항균·세정·보습, 무향, 글리세린·판테놀 포함(상품 페이지). 항균 수치·인증 근거는 페이지에 없음. 글리세린 보습 효과를 직접 입증하는 자료 미확보.",
     "target": "의료·급식·서비스업 종사자, 가정",
     "keywords": "손 씻기, 손 습진, 보습, 핸드워시"
+  },
+  {
+    "id": "2612-mite-bedding",
+    "month": 12,
+    "month_reason": "난방과 가습으로 실내가 따뜻하고 습해지고, 두꺼운 이불·침구를 덮고 지내는 시기",
+    "product": "allergen_filter",
+    "product_reason": "침구·카펫에 사는 집먼지진드기 알레르겐 주제와 알레르겐 필터를 연결. 필터의 알레르겐 제거 효과를 입증한 자료는 없어 효과는 쓰지 않음",
+    "topic": "어린이집 침구의 집먼지진드기 알레르겐은 바닥보다 많았고, 안내문 뒤 3683.9에서 610.4ng/g으로 줄었다",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "침구가 바닥보다 많음: 서울 어린이집 38곳 조사에서 집먼지진드기 알레르겐(Der 1)은 침구가 바닥보다 유의하게 높았고, 침구 관리 안내문을 부모에게 보낸 21곳은 침구 Der 1이 3683.9 ng/g에서 610.4 ng/g으로 줄었음(안내문을 보내지 않은 17곳은 변화가 유의하지 않음)",
+        "source": "Kim J 외(서울의료원·서울대 보건대학원, 한국), 「The effects of a newsletter on bedding control on house dust mite allergen concentrations in childcare centers in Korea」, Environmental Health and Toxicology 30:e2015008, 2015",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/26602559/",
+        "quote": "The Der 1 concentrations on the bedding were significantly higher than those on the floors in 38 CCCs at baseline (p<0.05). / Der 1 concentrations for the intervention group (n=21) decreased significantly from 2077.9 ng/g dust to 963.5 ng/g dust on the floors and from 3683.9 ng/g dust to 610.4 ng/g dust on bedding (p<0.05)."
+      },
+      {
+        "type": "연구",
+        "point": "환기만으로는 안 줄어듦: 진드기 알레르기 천식 성인 120가구 무작위 시험에서 환기 장치로 실내 상대습도는 낮아졌지만, 12개월 뒤 진드기 알레르겐(Der p 1) 수준은 대조군과 차이가 없었음",
+        "source": "Wright GR 외(영국 글래스고대), 「Effect of improved home ventilation on asthma control and house dust mite allergen levels」, Allergy 64(11):1671-1680, 2009.11 (영국)",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/19650848/",
+        "quote": "Indoor relative humidity was reduced in MHRV homes, but there was no difference between the groups in Der p 1 levels, compared with baseline."
+      },
+      {
+        "type": "기준",
+        "point": "진드기가 사는 곳과 관리: 진드기는 매트리스·베개·카펫·침구·옷·봉제인형 등에 살며 몸 조각과 배설물이 진드기 알레르기가 있는 사람의 천식을 일으킬 수 있고, EPA는 침구를 일주일에 한 번 뜨거운 물로 빨고 완전히 말리라고 안내",
+        "source": "미국 EPA, Asthma Triggers: Gain Control — Dust Mites (미국), 최종 업데이트 2026.07.06",
+        "link": "https://www.epa.gov/asthma/asthma-triggers-gain-control",
+        "quote": "Body parts and droppings from dust mites can trigger asthma in individuals with allergies to dust mites. / wash bedding in hot water once a week, and dry completely."
+      }
+    ],
+    "verdict": "확정",
+    "note": "한국 자료는 어린이집 38곳 조사이고 침구 관리 안내문 배포 효과를 본 연구라 가정에 그대로 적용할 수 없음. 영국 시험은 알레르기 천식 성인 대상이며 환기 장치(MHRV) 설치 결과로, 창문 환기와는 다름. 알레르겐 필터 제품 페이지에는 제거 성능 수치가 없어 효과 미기재(판테온 25평형 기능성 알레르겐 필터, 소모품).",
+    "target": "영유아·어린이 가정, 어린이집·유치원, 알레르기 비염·천식 환자 가정",
+    "keywords": "집먼지진드기, 침구, 알레르겐, 알레르기 비염, 천식",
+    "season_fit": false,
+    "season_note": "원문에 12월·겨울 언급이 없음. 영국 연구 배경 문장에 ‘따뜻하고 습한 실내가 진드기에 유리’하다는 서술이 있으나 계절 근거는 아님."
   }
 ]
