@@ -5,12 +5,38 @@
     "month_reason": "해가 짧아지고 일교차가 커져 빨래를 실내에서 말리는 날이 늘어나는 시기",
     "product": "laundry",
     "topic": "실내건조 빨래 쉰내의 주범은 ‘모락셀라’균",
-    "keypoint": "빨래 쉰내 원인균: 실내건조 빨래 냄새를 분석한 일본 연구에서 냄새 원인 세균이 모락셀라 오슬로엔시스(Moraxella osloensis)로 확인됐고, 이 균이 빨래에서 악취 성분(4M3H)을 만들 수 있음 (일본, 2012)",
-    "evidence": "Kubota 외, 「Moraxella Species Are Primarily Responsible for Generating Malodor in Laundry」, Applied and Environmental Microbiology 78(9):3317–3324, 2012 (일본)",
-    "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3346475/",
-    "quote": "Many people in Japan often detect an unpleasant odor generated from laundry that is hung to dry indoors / The isolates were identified as Moraxella osloensis by morphological observation and biochemical and phylogenetic tree analyses. / M. osloensis has the potential to generate 4M3H in laundry.",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "빨래 쉰내 원인균: 실내건조 빨래 냄새를 분석한 일본 연구에서 냄새 원인 세균이 모락셀라 오슬로엔시스(Moraxella osloensis)로 확인됐고, 이 균이 빨래에서 악취 성분(4M3H)을 만들 수 있음 (일본, 2012)",
+        "source": "Kubota 외, 「Moraxella Species Are Primarily Responsible for Generating Malodor in Laundry」, Applied and Environmental Microbiology 78(9):3317–3324, 2012 (일본)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3346475/",
+        "quote": "Many people in Japan often detect an unpleasant odor generated from laundry that is hung to dry indoors\nThe isolates were identified as Moraxella osloensis by morphological observation and biochemical and phylogenetic tree analyses.\nM. osloensis has the potential to generate 4M3H in laundry."
+      },
+      {
+        "type": "연구",
+        "point": "벨기에 참가자 31명의 합성섬유 티셔츠 실험에서 덥고 습하게 말리면(31.8℃, 습도 80%) 세균이 늘고 냄새가 나빠짐. 세탁 자체는 악취 성분을 줄였지만 옷에 남은 온전한 세균 수는 늘었음.",
+        "source": "Díez López C 외(벨기에), 「Unravelling the hidden side of laundry: malodour, microbiome and pathogenome」, BMC Biology, 2025.02.10",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11809074/",
+        "quote": "humid-drying (high temperature: 31.8 ± 0.8 °C, and relative humidity: 80 ± 5% RH) led to bacterial growth, worse odour parameters and a significant change of the textile microbial community."
+      },
+      {
+        "type": "연구",
+        "point": "사용한 수건을 세탁해 실내에서 말린 뒤 세균 구성을 보니 모락셀라 오슬로엔시스가 18.1%로 악취 관련 균 중 가장 많았음(세탁 전 11.6%).",
+        "source": "Lam T 외(싱가포르·중국, P&G 소속 연구진 포함), 「Impact of antibacterial detergent on used-towel microbiomes at species-level and its effect on malodor control」, iMeta, 2023.06.05",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10989987/",
+        "quote": "the microbiomes of postwash and indoor dried towels were dominated by known malodorous VOC‐producing bacteria such as Moraxella osloensis (18.1%)"
+      },
+      {
+        "type": "연구",
+        "point": "가정 세탁기 16대(냄새 나는 8대, 안 나는 8대)를 분석한 2026년 연구에서 모락셀라 오슬로엔시스는 문 고무패킹에서 비율이 가장 높았음. 냄새 나는 세탁기와 아닌 세탁기의 세균 구성 차이는 크지 않았음.",
+        "source": "Seyednikkhoo S 외(독일, 헨켈 공동), 「Bacterial communities in domestic washing machines associated with user-perceived odours」, Applied Microbiology and Biotechnology, 2026.07.28",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13415338/",
+        "quote": "odour-related Moraxella osloensis showed the highest relative abundance in door seal samples."
+      }
+    ],
     "verdict": "확정",
-    "note": "제품의 '모락셀라균 97% 세척'은 세스코 자체 시험 수치라 근거데이터와 섞지 말 것.",
+    "note": "제품의 '모락셀라균 97% 세척'은 세스코 자체 시험 수치라 근거데이터와 섞지 말 것. 18.1%는 세균 수가 아니라 전체 중 비율. 수건 연구는 항균세제를 다룬 것으로 세제 효능 근거로 옮기지 말 것. 벨기에 실험의 습한 건조 조건은 32℃ 안팎이라 10월 실내건조보다 덥고, 악취균을 모락셀라 하나로 특정하지 않음. Kubota 2012의 연구진은 가오(Kao) 소속.",
     "target": "맞벌이·1인 가구, 아이 있는 가정",
     "keywords": "빨래 쉰내, 실내건조, 모락셀라, 세탁세제"
   },
@@ -20,12 +46,31 @@
     "month_reason": "옷장에서 가을·겨울옷을 꺼내는 환절기",
     "product": "fabric_deo",
     "topic": "빨래 쉰내는 ‘젖은 걸레 냄새’ 성분 4M3H 때문",
-    "keypoint": "쉰내 성분: 빨래 악취의 주요 성분인 4-메틸-3-헥센산(4M3H)은 ‘젖고 더러운 걸레 같은’ 냄새를 내며, 모락셀라균이 만들어 냄 (일본, 2016)",
-    "evidence": "Goto 외, 「Complete Genome Sequence of Moraxella osloensis Strain KMC41, a Producer of 4-Methyl-3-Hexenoic Acid, a Major Malodor Compound in Laundry」, Genome Announcements 4(4):e00705-16, 2016 (일본)",
-    "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4956460/",
-    "quote": "a major malodor compound in laundry that has a “wet-and-dirty-dustcloth-like” odor",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "쉰내 성분: 빨래 악취의 주요 성분인 4-메틸-3-헥센산(4M3H)은 ‘젖고 더러운 걸레 같은’ 냄새를 내며, 모락셀라균이 만들어 냄 (일본, 2016)",
+        "source": "Goto 외, 「Complete Genome Sequence of Moraxella osloensis Strain KMC41, a Producer of 4-Methyl-3-Hexenoic Acid, a Major Malodor Compound in Laundry」, Genome Announcements 4(4):e00705-16, 2016 (일본)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4956460/",
+        "quote": "It is frequently detected in laundry after washing and has the potential to generate 4-methyl-3-hexenoic acid (4M3H), a major malodor compound in laundry that has a “wet-and-dirty-dustcloth-like” odor"
+      },
+      {
+        "type": "연구",
+        "point": "4M3H를 만드는 모락셀라 오슬로엔시스는 자외선, 건조, 항균제에 잘 견뎌 없애기 어려움. 사람 피부에서 발견되는 균으로 옷과 몸 냄새에 모두 관여.",
+        "source": "Watanabe M 외(일본 도쿄이과대), 「Bacillus xiamenensis Inhibits the Growth of Moraxella osloensis…」, MicrobiologyOpen, 2024.12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/39535470/",
+        "quote": "M. osloensis is resistant to UV light, drying, and antimicrobials, making its eradication challenging."
+      },
+      {
+        "type": "연구",
+        "point": "땀을 흉내 낸 실험에서 폴리에스터는 면보다 세균이 더 많이 붙고 피지를 더 많이 흡수함. 반대로 면은 물을 더 머금어 일부 균이 마른 뒤에도 더 활발했음.",
+        "source": "Møllebjerg A 외(덴마크), 「The Bacterial Life Cycle in Textiles is Governed by Fiber Hydrophobicity」, Microbiology Spectrum, 2021.10.13",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8515937/",
+        "quote": "Due to the higher hydrophobicity, polyester adhered more bacteria and absorbed more sebum, the bacteria’s primary nutrient source."
+      }
+    ],
     "verdict": "확정",
-    "note": "원문 문장 일부 발췌(앞부분: ...has the potential to generate 4-methyl-3-hexenoic acid (4M3H)).",
+    "note": "기존 인용문은 PMC 전문에서 다시 확인했고 앞부분까지 넣어 문장을 늘림. 원문 표현은 ‘만들 수 있는 능력이 있다(has the potential)’이므로 ‘항상 만든다’로 쓰지 말 것. 쉰내 성분은 4M3H 하나만은 아님. 섬유 실험은 겨드랑이 피부 세균으로 한 실험실 모델이며 모락셀라 실험이 아님. 섬유탈취제가 이 균을 없앤다는 식으로 연결하지 말 것.",
     "target": "가정, 의류 보관이 많은 1인 가구",
     "keywords": "옷 냄새, 섬유탈취제, 쉰내 성분"
   },
@@ -35,12 +80,38 @@
     "month_reason": "단풍 등산 시즌, 등산화·운동화를 오래 신는 시기",
     "product": "footshampoo",
     "topic": "발 냄새는 땀이 아니라 균이 땀을 분해해서 난다",
-    "keypoint": "발 냄새 원리: 발 냄새는 이소발레르산에서 나오며, 피부 상재균인 표피포도상구균이 땀 속 류신을 분해할 때 생김 (2006)",
-    "evidence": "Ara 외, 「Foot odor due to microbial metabolism and its control」, Canadian Journal of Microbiology 52(4):357–364, 2006",
-    "link": "https://europepmc.org/article/MED/16699586",
-    "quote": "foot odor was found to be derived from isovaleric acid, which is produced when Staphylococcus epidermidis / degrades leucine present in sweat.",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "발 냄새 원리: 발 냄새는 이소발레르산에서 나오며, 피부 상재균인 표피포도상구균이 땀 속 류신을 분해할 때 생김 (일본, 2006)",
+        "source": "Ara K 외(일본 가오), 「Foot odor due to microbial metabolism and its control」, Canadian Journal of Microbiology 52(4):357–364, 2006",
+        "link": "https://europepmc.org/article/MED/16699586",
+        "quote": "foot odor was found to be derived from isovaleric acid, which is produced when Staphylococcus epidermidis\ndegrades leucine present in sweat."
+      },
+      {
+        "type": "연구",
+        "point": "2026년 일본 연구는 발 냄새 세기와 관련된 균으로 키토코쿠스를 새로 지목. 이소발레르산을 만드는 균으로 키토코쿠스 슈뢰테리와 포도상구균의 일종(S. hominis)을 확인.",
+        "source": "Sakai M 외(일본 가오), 「Kytococcal and staphylococcal strains isolated from Japanese subjects with foot malodor and their control」, Journal of Applied Microbiology, 2026.06.01",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42159306/",
+        "quote": "Microbiome analysis and qPCR indicated that Kytococcus is associated with the intensity of isovaleric acid-like odor."
+      },
+      {
+        "type": "연구",
+        "point": "땀샘을 거치지 않고 피부로 증발하는 수분만 봐도, 여러 연구에서 손과 발은 다른 부위의 2~4배로 나타남.",
+        "source": "Taylor NAS, Machado-Moreira CA(호주 울런공대), 전신 부위별 수분 손실·땀샘 밀도 종합 연구, Extreme Physiology & Medicine, 2013",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3710196/",
+        "quote": "mean losses from the hands and feet occurring at two to four times that from the other surfaces"
+      },
+      {
+        "type": "연구",
+        "point": "건강한 성인 10명의 피부 14곳을 분석하니 몸통과 팔 11곳은 말라세지아 한 속이 우세했지만, 발뒤꿈치·발톱·발가락 사이 3곳은 곰팡이 종류가 다양했음.",
+        "source": "Findley K 외(미국 국립보건원 등), 피부 부위별 곰팡이·세균 군집 연구, Nature, 2013",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3711185/",
+        "quote": "three foot sites--plantar heel, toenail and toe web--showed high fungal diversity."
+      }
+    ],
     "verdict": "확정",
-    "note": "초록 문장. 연구 수행 국가는 원문에서 확인 필요(저자 일본계).",
+    "note": "초록 문장. 연구 수행 국가는 저자 소속(가오, 일본 도치기)으로 확인. 2006년과 2026년 연구가 지목한 균이 다르므로 ‘원인균은 하나’로 쓰지 말 것. 두 연구 모두 생활용품 회사 연구진이며 향료·식물추출물의 억제 결과를 함께 담고 있으나 풋샴푸 효능 근거로 옮기지 말 것. 곰팡이 다양성 연구는 발 냄새를 측정한 것이 아님. 수분 손실 2~4배는 4개 연구의 공통 경향이며 절대값은 연구마다 크게 다름.",
     "target": "등산·운동 동호인, 학생 가정",
     "keywords": "발 냄새, 등산, 풋샴푸, 이소발레르산"
   },
@@ -49,28 +120,120 @@
     "month": 10,
     "month_reason": "10월 15일 세계 손씻기의 날",
     "product": "handwash_foam",
-    "topic": "공중화장실 이용자 44.3%는 물로만 손을 씻는다",
-    "keypoint": "공중화장실 손씻기: 물과 비누로 씻는 성인 31.8%, 물만 사용 44.3%, 손을 씻지 않음 23.9%",
-    "evidence": "보건복지부, 정책브리핑 카드뉴스 「감염병 예방의 시작은 올바른 손씻기」, 2024.10.15",
-    "link": "https://www.korea.kr/multi/visualNewsView.do?newsId=148935120",
-    "quote": "공중화장실을 이용하는 성인 중 약 3명 중 1명 꼴로 물과 비누를 사용하여 손을 씻고 있었습니다(31.8%). / 하지만 많은 사람들이 물만 사용하거나(44.3%) 손을 씻지 않고 있으므로(23.9%) 올바른 손씻기 실천이 필요합니다.",
+    "topic": "물로만 씻으면 세균 검출 23%, 비누까지 쓰면 8%…비누 쓴 사람 중 30초 이상은 11.4%",
+    "merged": [
+      {
+        "id": "2610-handwash-day",
+        "topic": "물로만 씻으면 세균 검출 23%, 비누까지 쓰면 8%"
+      },
+      {
+        "id": "2602-handwash-11",
+        "topic": "“올바르게 씻는다” 51.2%, 비누 쓴 사람 중 실제 30초 이상은 11.4%"
+      }
+    ],
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "공중화장실 손씻기: 물과 비누로 씻는 성인 31.8%, 물만 사용 44.3%, 손을 씻지 않음 23.9%",
+        "source": "보건복지부, 정책브리핑 카드뉴스 「감염병 예방의 시작은 올바른 손씻기」, 2024.10.15",
+        "link": "https://www.korea.kr/multi/visualNewsView.do?newsId=148935120",
+        "quote": "공중화장실을 이용하는 성인 중 약 3명 중 1명 꼴로 물과 비누를 사용하여 손을 씻고 있었습니다(31.8%).\n하지만 많은 사람들이 물만 사용하거나(44.3%) 손을 씻지 않고 있으므로(23.9%) 올바른 손씻기 실천이 필요합니다."
+      },
+      {
+        "type": "연구",
+        "point": "공공장소 손잡이를 만진 손에서 분변 유래 가능 세균이 검출된 비율은 씻지 않음 44%, 물로만 23%, 일반 비누와 물 8%(시료 480개).",
+        "source": "Burton M 외(영국 런던위생열대의학대학원), 「The Effect of Handwashing with Water or Soap on Bacterial Contamination of Hands」, IJERPH 8(1):97-104, 2011.01 (영국)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3037063",
+        "quote": "Handwashing with water alone reduced the presence of bacteria to 23% (p < 0.001). Handwashing with plain soap and water reduced the presence of bacteria to 8%"
+      },
+      {
+        "type": "현황",
+        "point": "2026년 상반기 공중화장실 관찰조사에서도 물로만 씻은 사람이 39.3%, 씻지 않은 사람이 14.0%.",
+        "source": "질병관리청·국립중앙의료원, 보도자료 「2026년 상반기 감염병 예방행태 실태조사 결과 발표」, 2026.10.15",
+        "link": "https://www.kdca.go.kr/bbs/kdca/41/312943/artclView.do",
+        "quote": "반면, 물로만 손을 씻은 경우는 39.3%, 손을 씻지 않은 경우는 14.0%로 나타났다."
+      },
+      {
+        "type": "연구",
+        "point": "씻은 뒤 천 수건으로 8초 말리면 피부로 옮겨가는 세균이 젖은 손의 40%, 15초 11%, 45초 1%로 줄어듦.",
+        "source": "Patrick DR, Findon G, Miller TE(뉴질랜드), 「Residual moisture determines the level of touch-contact-associated bacterial transfer following hand washing」, Epidemiology and Infection 119(3):319-325, 1997.12",
+        "link": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/096E367EA0A0363A4BD750AE8A174DE2/S0950268897008261a.pdf/residual-moisture-determines-the-level-of-touch-contact-associated-bacterial-transfer-following-hand-washing.pdf",
+        "quote": "after 8 s of drying 24200 micro-organisms translocated when ‘skin’ was touched (40% of the number transferred by wet, but undried hands, which were taken as 100%)"
+      },
+      {
+        "type": "연구",
+        "point": "독일 호텔 객실 물비누 조사에서 리필식 펌프 용기 57개 중 40개(70.2%)가 세균에 오염. 리필하지 않는 프레스 용기는 10.6%.",
+        "source": "독일 연구진, 호텔 객실 액체비누 디스펜서 세균 오염 조사, MicrobiologyOpen, 2023 (독일, DOI 10.1002/mbo3.1384)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10541457",
+        "quote": "Of 57 standard pump dispensers, 70.2% (40/57) were contaminated with bacteria"
+      },
+      {
+        "type": "기존",
+        "point": "올바른 손씻기 실천율: 용변 후 손씻기 71.1%, 비누 사용 25.4%, 비누로 30초 이상 올바르게 씻은 경우 11.2% (2023년 질병관리청 조사)",
+        "source": "질병관리청, 정책브리핑 「올바른 손씻기 비율 11.2%…비누로 30초 이상 손씻기해야」, 2023.10.13",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148921346",
+        "quote": "용변 후 손씻기 실천율은 71.1%로 전년(66.2%) 대비 4.9%p 늘은 것으로 나타났다.\n30초 이상 비누를 사용해 올바르게 손을 씻은 경우도 11.2%로 전년(5.9%) 대비 5.3%p 증가했다."
+      },
+      {
+        "type": "현황",
+        "point": "2026년 상반기 조사에서 평소 올바른 손씻기를 실천한다는 응답은 51.2%, 비누 사용자 중 30초 이상 씻은 비율은 11.4%. 손 씻는 전체 시간은 평균 13.9초, 비누거품으로 비비는 시간은 5.8초.",
+        "source": "질병관리청·국립중앙의료원, 보도자료 「2026년 상반기 감염병 예방행태 실태조사 결과 발표」, 2026.10.15",
+        "link": "https://www.kdca.go.kr/bbs/kdca/41/312943/artclView.do",
+        "quote": "출구조사에서는 ‘평소 올바른 손씻기를 실천’한다고 응답한 비율이 51.2%였으나, 실제 관찰조사에서 비누를 사용해 손을 씻은 사람 중 ‘30초 이상 올바르게 손을 씻은 비율’은 11.4%에 그쳤다."
+      },
+      {
+        "type": "연구",
+        "point": "일반 비누로 20초 거품을 냈을 때 기본 조건(5초)보다 대장균이 0.5log 더 줄어든 조건이 있었음(P=0.020). 항균 비누는 일반 비누보다 유의하게 낫지 않았음.",
+        "source": "Jensen DA 외(미국 러트거스대·GOJO Industries), Journal of Food Protection 80(6):1022-1031, 2017.06 (미국)",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/28504614/",
+        "quote": "Overall, lather time significantly influenced efficacy in one scenario, in which a 0.5-log greater reduction was observed after 20 s with bland soap compared with the baseline wash (P = 0.020)."
+      }
+    ],
     "verdict": "확정",
-    "note": "조사 연도·기관은 카드뉴스에 미표기. 2월 주제(2023년 25.4%)와 수치 기준이 다름.",
-    "target": "가정, 사무실·매장 화장실",
-    "keywords": "세계 손씻기의 날, 비누 손씻기, 핸드워시"
+    "note": "기존 카드뉴스는 성인 4,225명 관찰 결과로 본문에 표기됨. 31.8%는 질병관리청 2025년 보도자료의 ‘전년’ 값과 같아 2024년 조사로 판단. 2026년 상반기는 비누 46.7%, 물만 39.3%, 안 씻음 14.0%이므로 최신값 사용 권장. Burton 실험은 성인 20명이 공공장소 손잡이·난간을 만진 뒤의 분변 유래 가능 세균 검출률(안 씻음 44%)로 감염률이 아님. 물기 실험은 손 세균 전이 수, 호텔 조사는 비누액 오염률로 서로 다른 지표. / 51.2%는 2026년 상반기 출구조사(1,800명) 응답, 11.4%는 관찰조사(4,560명) 중 비누 사용자의 비율로 분모가 다름. 연도 비교 주의: 2025년 자료의 실천율 분모는 ‘물로만+비누로 씻은 사람’, 2026년 자료는 ‘비누로 씻은 사람’으로 표기됨. 따라서 11.2%(2023)→11.4%(2026)를 추세로 그리지 않음. 하반기 합산 최종 결과는 2026년 12월 발표 예정이라 나오면 교체. 같은 2023년 기사에 비누 사용률 25.4%(전년 29.4%)도 있음. 20초 효과는 일반 비누의 한 조건에서만 유의.",
+    "target": "가정, 사무실·매장 화장실, 공용 화장실 관리자, 어린이집",
+    "keywords": "세계 손씻기의 날, 비누 손씻기, 핸드워시, 손씻기 30초, 손씻기 실천율"
   },
   {
     "id": "2610-sponge",
     "month": 10,
     "month_reason": "환절기 주방 위생 점검",
     "product": "dish",
-    "topic": "주방 수세미에는 세균 362종이 산다",
-    "keypoint": "수세미 세균: 주방 스펀지에 362종의 서로 다른 박테리아가 살고 1㎠당 450억 마리가 있다는 연구 소개",
-    "evidence": "정책브리핑 「세균이 득실~ 자주 세척해야 할 물건 4가지」(코메디닷컴 제공), 2018.01.15 / 원 연구: Cardinale 외, Scientific Reports, 2017 (독일) — 원문 확인 필요",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148846943",
-    "quote": "주방 스펀지에는 362종의 서로 다른 박테리아가 기생하며 제곱센티미터당 450억 마리가 살고 있다",
-    "verdict": "확인 필요",
-    "note": "정책브리핑에 실렸지만 언론(코메디닷컴) 기사라 작업지시서 기준상 원 논문(독일 푸르트방겐대 등, Scientific Reports 2017) 확인 전까지 확인 필요.",
+    "topic": "쓰던 수세미 14개에서 세균 362가지 유형이 나왔다",
+    "prev_topic": "주방 수세미에는 세균 362종이 산다",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "수세미 세균: 주방 스펀지에서 박테리아 362종, 1㎠당 450억 마리라고 소개한 기사(원 논문은 362개 OTU, 1㎤당 최대 540억 개로 수치와 단위가 다름)",
+        "source": "정책브리핑 「세균이 득실~ 자주 세척해야 할 물건 4가지」(코메디닷컴 제공), 2018.01.15 / 원 연구: Cardinale 외, Scientific Reports, 2017 (독일) — 원문 확인 필요",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148846943",
+        "quote": "주방 스펀지에는 362종의 서로 다른 박테리아가 기생하며 제곱센티미터당 450억 마리가 살고 있다",
+        "check": "1㎠당 450억은 원 논문에서 확인되지 않음"
+      },
+      {
+        "type": "연구",
+        "point": "원 논문 확인: 독일 가정에서 쓰던 수세미 14개(시료 28개)에서 세균 OTU(유전자 유사도로 묶은 분류 단위) 362개 확인. 가장 높은 국소 밀도는 1㎤당 540억 개. 새 수세미에서는 세균이 검출되지 않음",
+        "source": "Cardinale 외, 「Microbiome analysis and confocal microscopy of used kitchen sponges…」, Scientific Reports 7:5791, 2017.07.19 (독일)",
+        "link": "https://www.nature.com/articles/s41598-017-06055-9",
+        "quote": "362 bacterial OTUs remained, representing a total of 27,473 sequences\nImage analysis showed local densities of up to 5.4 * 1010 cells per cm3"
+      },
+      {
+        "type": "연구",
+        "point": "새 수세미와 설거지용 솔에 균을 묻힌 실험: 살모넬라는 수세미 3종 중 2종에서 7일 넘게 생존, 가장 늦게 마르는 수세미에서는 첫날 증식. 솔에서는 3일 뒤 검출한계 아래로 감소",
+        "source": "Møretrø 외, 「Dishwashing sponges and brushes: Consumer practices and bacterial growth and survival」, Int J Food Microbiology, 2021.01 (노르웨이)",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/33152572/",
+        "quote": "Campylobacter survived one day in all sponges and Salmonella more than seven days in two of three types of sponges. In the type of sponge that dried slowest, Salmonella grew on the first day\nCampylobacter and Salmonella were reduced by more than 2.5 log to below the detection limit after one and three days, respectively."
+      },
+      {
+        "type": "연구",
+        "point": "은 성분 항균 수세미를 4주 쓴 뒤 일반 수세미와 비교하니 총세균 수와 세균 다양성에 차이가 없었음",
+        "source": "Møretrø 외, 「Bacterial levels and diversity in kitchen sponges and dishwashing brushes used by consumers」, J Applied Microbiology, 2022 (노르웨이·포르투갈)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9542536",
+        "quote": "There was no difference in TVC or bacterial diversity between conventional and antimicrobial sponges containing silver after 4 weeks of use."
+      }
+    ],
+    "verdict": "확정",
+    "note": "기존 기사 오류: 원 논문의 362는 종(species)이 아니라 OTU이고, 14개 수세미 전체를 합한 수. \"1㎠당 450억 마리\"는 논문 본문·초록에서 확인되지 않으며 논문 수치는 1㎤당 최대 5.4×10^10(540억)개의 국소 밀도(평균 아님). 카드에는 논문 수치 사용. 인용문의 \"1010\"은 10의 10제곱. 논문은 정기적으로 소독한 수세미에서 일부 위험군 2 근연 세균 비율이 더 높았다고 했지만 소독이 균을 늘린다는 뜻은 아님. 세균 대부분은 일반 환경균. 특정 세제 효능과 연결하지 않기. 기존 첫 근거는 코메디닷컴 제공 기사.",
     "target": "가정, 소형 음식점",
     "keywords": "수세미 세균, 주방 위생, 주방세제",
     "season_fit": false,
@@ -81,12 +244,40 @@
     "month": 10,
     "month_reason": "가을 행사·모임 후 식기 세척",
     "product": "dishwasher",
-    "topic": "식기·행주는 100℃에서 30초 이상 열탕 소독",
-    "keypoint": "주방용구 소독 기준: 칼·도마·식기·행주 등은 기구 등의 살균·소독제 또는 열탕소독(100℃, 30초 이상)한 것을 사용",
-    "evidence": "식품의약품안전처, 정책브리핑 「주방기구 세척·소독, 이렇게 해요!」, 2021.08.24",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148891961",
-    "quote": "주방용구(칼·도마·식기·행주 등)는 ‘기구 등의 살균·소독제’, 열탕소독(100℃, 30초 이상) 한 것을 사용",
+    "topic": "행주는 40℃ 세탁과 60℃ 세탁의 살균 차이가 컸다",
+    "prev_topic": "식기·행주는 100℃에서 30초 이상 열탕 소독",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "주방용구 소독 기준: 칼·도마·식기·행주 등은 기구 등의 살균·소독제 또는 열탕소독(100℃, 30초 이상)한 것을 사용",
+        "source": "식품의약품안전처, 정책브리핑 「주방기구 세척·소독, 이렇게 해요!」, 2021.08.24",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148891961",
+        "quote": "주방용구(칼·도마·식기·행주 등)는 ‘기구 등의 살균·소독제’, 열탕소독(100℃, 30초 이상) 한 것을 사용"
+      },
+      {
+        "type": "연구",
+        "point": "가정용 식기세척기 실험에서 본세척 45℃일 때 시험균 2종(M. luteus, E. faecium)의 감소 효과가 떨어짐. 연구진은 50℃ 아래를 위생 효과가 약해지는 경계로 추정. 식중독균은 더 약해 낮은 온도로도 충분할 수 있음",
+        "source": "Kudla 외, 「Hygiene Efficacy of Short Cycles in Domestic Dishwashers」, Microorganisms, 2025 (독일)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12299907",
+        "quote": "both strains exhibited reduced efficacy at a main cycle temperature of 45 °C, suggesting that temperatures below 50 °C might represent a critical threshold at which the hygiene efficacy of domestic dishwashing processes declines."
+      },
+      {
+        "type": "연구",
+        "point": "균을 묻힌 주방 행주를 세제로 60℃ 세탁하면 시험균이 모두 5 log(99.999%) 넘게 감소. 40℃ 세탁은 4 log 미만에 그쳐 시험균을 충분히 없애지 못함",
+        "source": "Čuk 외, 「Domestic low temperature washing as a critical point in kitchen towel hygiene」, BMC Microbiology, 2026 (슬로베니아)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13746505",
+        "quote": "Laundering at 60 °C with detergent achieved reductions of more than 5 log₁₀ CFU/carrier for all tested bacteria\nIn contrast, washing at 40 °C with detergent yielded reductions of less than 4 log₁₀ CFU/carrier and failed to effectively inactivate any of the target organisms"
+      },
+      {
+        "type": "연구",
+        "point": "베이징·상하이 가정에서 쓰던 행주 1,010장 조사: 세균 19종 확인. 세균 수는 행주 종류, 사용 일수, 용도에 따라 유의하게 달랐음",
+        "source": "「Microbial presence on kitchen dishcloths in Chinese households」, Biomedical and Environmental Sciences, 2014 (중국)",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/25484016/",
+        "quote": "Nineteen species of bacteria were detected in the dishcloths, most of which were conditional pathogenic bacteria."
+      }
+    ],
     "verdict": "확정",
+    "note": "100℃·30초 이상은 열탕소독 기준(식약처 2021), 40·45·50·60℃는 세탁·세척 온도라 같은 기준으로 비교하지 않기. 두 세척 실험은 균을 일부러 묻힌 실험실 조건. 식기세척기 논문은 저자 일부가 식기세척기·세제 회사의 과제에 참여한다고 이해상충을 밝힘. 세스코 세제 효능 근거로 쓰지 않기. 국내 현황·적발 자료는 이번 조사에서 추가하지 못함.",
     "target": "가정, 음식점·카페",
     "keywords": "식기 소독, 열탕 소독, 식기세척기",
     "season_fit": false,
@@ -97,13 +288,40 @@
     "month": 10,
     "month_reason": "창문을 닫기 시작해 실내 반려동물 냄새가 신경 쓰이는 시기",
     "product": "pet_deo",
-    "topic": "전체 가구의 약 28%가 반려동물과 산다",
-    "keypoint": "반려동물 가구: 2020년 조사에서 전체 가구의 약 28%가 반려동물을 키우며, 응답자 기준 양육률 27.7%",
-    "evidence": "농림축산식품부 「2020년 동물보호에 대한 국민의식조사」, 정책브리핑, 2021.04.22",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148886570",
-    "quote": "지난해 전체 가구의 약 28%가 반려동물을 키우는 것으로 나타났다. / 지난해 반려동물 양육률은 전체 응답자의 27.7%로 집계됐다.",
+    "topic": "2025년 조사, 열 집 중 세 집(29.2%)이 반려동물과 산다",
+    "prev_topic": "전체 가구의 약 28%가 반려동물과 산다",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "반려동물 가구: 2020년 조사에서 전체 가구의 약 28%가 반려동물을 키우며, 응답자 기준 양육률 27.7%",
+        "source": "농림축산식품부 「2020년 동물보호에 대한 국민의식조사」, 정책브리핑, 2021.04.22",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148886570",
+        "quote": "지난해 전체 가구의 약 28%가 반려동물을 키우는 것으로 나타났다.\n지난해 반려동물 양육률은 전체 응답자의 27.7%로 집계됐다."
+      },
+      {
+        "type": "현황",
+        "point": "2025년 반려동물 양육가구 비율은 29.2%. 인구주택총조사 표본을 방문조사한 첫 국가승인통계",
+        "source": "농림축산식품부 보도자료 「이웃집 3곳 중 1곳, 반려동물과 함께 살아」, 2026.02.12",
+        "link": "https://www.mafra.go.kr/bbs/home/792/594753/download.do",
+        "quote": "반려동물 양육가구 비율은 29.2%로"
+      },
+      {
+        "type": "현황",
+        "point": "민간 추정으로는 2024년 말 반려가구 591만 가구, 전체 가구의 26.7%. 1년 전보다 0.1%p 증가에 그침",
+        "source": "KB금융지주 경영연구소, 2025 한국 반려동물 보고서, 2025.06",
+        "link": "https://kbthink.com/investment/deepdive/research/250629-2.html",
+        "quote": "2024년말 기준 한국 반려가구는 591만 가구로 전체 가구 중 26.7%가 반려동물을 양육했다"
+      },
+      {
+        "type": "현황",
+        "point": "2025년 말 반려동물 누적 등록은 367만 6,000마리로 전년보다 5.3% 증가, 신규 등록은 4.9% 감소",
+        "source": "머니투데이(농림축산식품부 조사 인용), 2026.06.29",
+        "link": "https://www.mt.co.kr/economy/2026/06/29/2026062910255473407",
+        "quote": "반려동물 누적 등록은 367만6000마리로 전년보다 5.3% 증가했다."
+      }
+    ],
     "verdict": "확정",
-    "note": "2020년 조사. 2025년 반려동물 양육현황조사(29.2%)는 조사 방식이 달라 비교 불가 — 최신 수치 쓰려면 원문 확인.",
+    "note": "2020년 조사. 2025년 반려동물 양육현황조사(29.2%)는 조사 방식이 달라 비교 불가 — 최신 수치 쓰려면 원문 확인. 2025년 원문은 확인함. 세 조사(2020 국민의식조사, 2025 국가승인통계, KB 추정)는 방식이 달라 증감으로 비교하지 말 것. 보도자료의 \"3가구 중 1가구\"는 29.2%를 올려 말한 표현. 냄새에 관한 직접 근거는 찾지 못함.",
     "target": "반려동물 양육 가구",
     "keywords": "반려동물 냄새, 반려동물 탈취제",
     "season_fit": false,
@@ -115,12 +333,38 @@
     "month_reason": "SFTS·진드기 감염이 많은 가을 산책철",
     "product": "pet_repellent",
     "topic": "SFTS, 감염된 개·고양이를 통해 사람에게 옮을 수도",
-    "keypoint": "반려동물과 진드기: SFTS는 감염된 동물(개, 고양이 등)에 의해 사람에게 전파될 수 있음 → 산책 후 반려견 진드기 확인",
-    "evidence": "질병관리청 국가건강정보포털 「중증열성혈소판감소증후군(SFTS)」(업데이트 2026.04.17)",
-    "link": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5233",
-    "quote": "그리고 중증열성혈소판감소증후군에 감염된 동물(개, 고양이 등)에 의해 사람에게 전파도 가능합니다.",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "반려동물과 진드기: SFTS는 감염된 동물(개, 고양이 등)에 의해 사람에게 전파될 수 있음 → 산책 후 반려견 진드기 확인",
+        "source": "질병관리청 국가건강정보포털 「중증열성혈소판감소증후군(SFTS)」(업데이트 2026.04.17)",
+        "link": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5233",
+        "quote": "그리고 중증열성혈소판감소증후군에 감염된 동물(개, 고양이 등)에 의해 사람에게 전파도 가능합니다."
+      },
+      {
+        "type": "사례",
+        "point": "국내 동물병원 직원이 아픈 개에게 엄지를 물린 뒤 SFTS에 감염. 야외활동이나 진드기 노출 이력은 없었고 유전자 서열 분석이 개-사람 전파를 뒷받침",
+        "source": "전남대병원 등(한국), Emerging Infectious Diseases 31(8), 2025.08",
+        "link": "https://wwwnc.cdc.gov/eid/article/31/8/25-0090",
+        "quote": "A veterinary technician in South Korea contracted severe fever with thrombocytopenia syndrome virus from a dog bite. Molecular evidence, including PCR sequencing, supports dog-to-human transmission."
+      },
+      {
+        "type": "연구",
+        "point": "강원도 훈련소 군견 103마리의 혈청 중 22개(21.4%)에서 SFTS 바이러스 항체, 3개(2.9%)에서 바이러스 유전자 확인",
+        "source": "Kang 외(서울대·한국), Emerging Infectious Diseases 25(2), 2019.02",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6346443/",
+        "quote": "Of 103 serum samples collected from dogs in South Korea, 3 (2.9%) were positive for severe fever with thrombocytopenia syndrome virus (SFTSV) and 22 (21.4%) were positive for antibodies against SFTSV."
+      },
+      {
+        "type": "연구",
+        "point": "국내 동물병원 종사자 103명 검사에서 ELISA 항체 양성 4명(3.9%). 동물-사람 전파 가능성을 몰랐던 사람에서 양성이 더 많았음",
+        "source": "Kim 외(한국), Viruses 15(3):609, 2023.02.23",
+        "link": "https://www.mdpi.com/1999-4915/15/3/609",
+        "quote": "ELISA positivity was higher among those who lacked awareness of possible animal-to-human SFTS transmission (p = 0.029)."
+      }
+    ],
     "verdict": "확정",
-    "note": "같은 페이지에 '일상생활 접촉으로는 거의 전파되지 않는다'는 문장도 있어 과도한 불안 조장 주의.",
+    "note": "같은 페이지에 '일상생활 접촉으로는 거의 전파되지 않는다'는 문장도 있어 과도한 불안 조장 주의. 물림 사례는 아픈 개를 돌본 직업 노출 1건. 군견은 야외 노출이 많아 일반 반려견 비율로 쓰지 말 것. 종사자 연구의 확정검사(PRNT50) 양성은 2명(1.9%).",
     "target": "반려견 양육 가구",
     "keywords": "반려견 진드기, SFTS, 진드기 기피제"
   },
@@ -130,11 +374,31 @@
     "month_reason": "기온이 떨어지며 쥐가 건물 안으로 들어오는 시기",
     "product": "pest",
     "topic": "쥐는 0.6~0.7cm 틈만 있어도 들어온다",
-    "keypoint": "쥐 침입 틈: 출입문·배관 틈새 0.6~0.7cm만 있어도 침입 가능",
-    "evidence": "서울특별시 감염병관리과 「[쥐(설치류) 편] 더욱 안전하고 청결한 시설만들기」(수정일 2025.11.26)",
-    "link": "https://news.seoul.go.kr/welfare/archives/567131",
-    "quote": "쥐는 0.6~0.7cm의 틈새만 있어도 침입할 수 있습니다.",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "쥐 침입 틈: 출입문·배관 틈새 0.6~0.7cm만 있어도 침입 가능",
+        "source": "서울특별시 감염병관리과 「[쥐(설치류) 편] 더욱 안전하고 청결한 시설만들기」(수정일 2025.11.26)",
+        "link": "https://news.seoul.go.kr/welfare/archives/567131",
+        "quote": "쥐는 0.6~0.7cm의 틈새만 있어도 침입할 수 있습니다."
+      },
+      {
+        "type": "현황",
+        "point": "서울시에 접수된 쥐 목격 신고는 2025년 7월 말 기준 1,555건, 같은 해 7월까지 현장 방제는 2,551건",
+        "source": "서울특별시 「쥐 출몰 지점에 IoT 센서 달린 스마트 방제 시스템 설치」(수정일 2025.10.23)",
+        "link": "https://news.seoul.go.kr/welfare/archives/574452",
+        "quote": "('25년 7월말 기준 1,555건)\n2025.7월까지 2,551건의 현장 방제 작업을 완료했다."
+      },
+      {
+        "type": "기준",
+        "point": "미국 대학 자료는 생쥐는 지름 1/4인치(약 0.6cm), 집쥐류(rat)는 1/2인치(약 1.3cm) 구멍으로도 들어올 수 있다고 안내",
+        "source": "미국 네브래스카대학교 링컨캠퍼스 익스텐션, 「Rodent-Proof Construction — Structural」(G1530)",
+        "link": "https://extensionpubs.unl.edu/publication/g1530/2003/html/view",
+        "quote": "Rats can gain entry through holes as small as 1/2 inch in diameter; mice can use holes as small as 1/4 inch in diameter."
+      }
+    ],
     "verdict": "확정",
+    "note": "0.6~0.7cm는 미국 자료의 생쥐 기준(0.6cm)과 비슷하며 큰 쥐(rat)는 1.3cm로 안내됨. 미국 농무부 실험(2612-rodent-gap 근거)의 통과 최소 지름은 생쥐 13mm, 시궁쥐 40mm로 더 컸음. 안내값은 갉아 넓히는 경우까지 감안한 여유 있는 차단 기준으로 보는 것이 안전.",
     "target": "음식점·식품창고·건물 관리자",
     "keywords": "쥐 침입, 틈 막기, 해충방제"
   },
@@ -143,13 +407,40 @@
     "month": 10,
     "month_reason": "여름옷을 넣고 겨울옷을 꺼내는 옷장 정리철",
     "product": "dehumid",
-    "topic": "곰팡이는 습도 60%, 20~30℃에서 가장 잘 자란다",
-    "keypoint": "옷장 곰팡이 조건: 곰팡이 증식 최적 환경은 온도 20~30℃·습도 60% 이상 → 보관 의류 넣기 전 습기 관리",
-    "evidence": "고용노동부, 정책브리핑 「꿉꿉한 장마철, 습기와 곰팡이를 잡아라!」, 2019.07.10",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148862584",
-    "quote": "온도 20~30°C ↑ / 습도 60% ↑",
+    "topic": "옷감 실험에서 면·스웨이드는 곰팡이가 잘 피고 폴리에스터는 잘 버텼다",
+    "prev_topic": "곰팡이는 습도 60%, 20~30℃에서 가장 잘 자란다",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "옷장 곰팡이 조건: 곰팡이 증식 최적 환경은 온도 20~30℃·습도 60% 이상 → 보관 의류 넣기 전 습기 관리",
+        "source": "고용노동부, 정책브리핑 「꿉꿉한 장마철, 습기와 곰팡이를 잡아라!」, 2019.07.10",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148862584",
+        "quote": "온도 20~30°C ↑\n습도 60% ↑"
+      },
+      {
+        "type": "연구",
+        "point": "의류 운송 조건을 흉내 낸 실험에서 면과 스웨이드는 곰팡이가 잘 피었고, 폴리에스터·인조 스웨이드·폴리우레탄은 잘 버팀.",
+        "source": "Hammad A 외(캐나다), 「Assessing mold growth severity on various textiles」, Sustainable Microbiology 2(1), 2024.12.19(온라인), DOI 10.1093/sumbio/qvae035",
+        "link": "https://doi.org/10.1093/sumbio/qvae035",
+        "quote": "SSC exhibited variable susceptibilities, with cotton and suede highly susceptible and polyester, imitation suede, and polyurethane notably resistant to mycelial growth."
+      },
+      {
+        "type": "기준",
+        "point": "박물관 보존 기준에서는 상대습도 40~65%를 안전 범위로 봄. 60% 아래로 떨어지면 곰팡이 균체는 대개 죽지만 포자는 조건이 맞을 때까지 잠복함.",
+        "source": "서호주박물관(호주), 소장품 보존 매뉴얼 「Mould」, 발행일 표기 없음",
+        "link": "https://manual.museum.wa.gov.au/book/export/html/59",
+        "quote": "Fungal bodies normally die if the relative humidity drops below 60 %.\nA relative humidity range of 40 to 65 % is considered safe."
+      },
+      {
+        "type": "연구",
+        "point": "미국 국립표준국 문헌 검토에 따르면 곰팡이 종류별로 필요한 최저 습도는 75~95%. 아스페르길루스 일부 종은 75~80%에서도 자람.",
+        "source": "Abrams E(미국 국립표준국), 「Microbiological Deterioration of Organic Materials」, NBS Misc. Pub. 188, 1948.11.01",
+        "link": "https://nvlpubs.nist.gov/nistpubs/Legacy/MP/nbsmiscellaneouspub188.pdf",
+        "quote": "The minimum relative humidity varies from 75 to 95 percent."
+      }
+    ],
     "verdict": "확정",
-    "note": "원문은 '곰팡이가 증식하기 좋은 최적의 환경!' 아래 목록 항목. 6월 곰팡이 주제와 같은 출처.",
+    "note": "기존 원문은 '곰팡이가 증식하기 좋은 최적의 환경!' 아래 목록 항목. 6월 곰팡이 주제와 같은 출처. 옷감 실험은 곰팡이를 접종한 해상운송 모의 조건으로 옷장 실측이 아니며, Micro-Pak사가 연구비를 댐(Crossref 등록 정보). 논문 본문 페이지는 자동 열람이 막혀 Crossref에 등록된 초록으로 확인함. NBS 자료는 1948년 문헌. 국내 옷장 실측 자료는 찾지 못함. 제습제 제품 효능 근거로 쓰지 말 것.",
     "target": "가정, 의류 보관 매장",
     "keywords": "옷장 습기, 곰팡이, 탈취제습제"
   }

@@ -4,41 +4,126 @@
     "month": 3,
     "month_reason": "새 학기 단체생활 시작",
     "product": "disinfect",
-    "topic": "수두는 잠복기가 2주 넘어, 감염 사실을 모르고 등원한다",
-    "keypoint": "수두 잠복기: 보통 14~16일 잠복기 후 미열·발진·무기력·물집, 소아는 12~15개월에 백신 1회",
-    "evidence": "질병관리청, 정책브리핑 카드뉴스 「새 학기 단체생활 중 ‘수두’ 전염 주의!!」, 2026.03.23",
-    "link": "https://www.korea.kr/multi/visualNewsView.do?newsId=148961273",
-    "quote": "수두는 보통 14~16일 잠복기 후 미열과 발진, 무기력함, 물집이 나타나!",
+    "topic": "수두는 발진 1~2일 전부터 옮긴다, 환자의 68.3%가 19세 이하",
+    "merged": [
+      {
+        "id": "2603-chickenpox",
+        "topic": "수두는 2주 안팎 잠복했다가, 발진이 보이기 1~2일 전부터 옮긴다"
+      },
+      {
+        "id": "2603-school-19under",
+        "topic": "수두 환자의 68.3%가 19세 이하"
+      }
+    ],
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "수두 잠복기: 보통 14~16일 잠복기 후 미열·발진·무기력·물집, 소아는 12~15개월에 백신 1회",
+        "source": "질병관리청, 정책브리핑 카드뉴스 「새 학기 단체생활 중 ‘수두’ 전염 주의!!」, 2026.03.23",
+        "link": "https://www.korea.kr/multi/visualNewsView.do?newsId=148961273",
+        "quote": "수두는 보통 14~16일 잠복기 후 미열과 발진, 무기력함, 물집이 나타나!"
+      },
+      {
+        "type": "기준",
+        "point": "수두는 발진이 나타나기 1~2일 전부터 모든 물집에 딱지가 앉을 때까지 전염 가능. 잠복기 범위는 10~21일이라 함께 사는 형제자매는 노출 뒤 최대 3주까지 증상이 나올 수 있음",
+        "source": "서울특별시 감염병관리과, 카드뉴스 「겨울 수두, 11월에 다시 시작됩니다!」, 수정일 2026.10.26",
+        "link": "https://news.seoul.go.kr/welfare/?p=584131",
+        "quote": "발진이 나타나기 1~2일 전부터 모든 물집에 딱지가 앉을 때까지 다른 사람에게 옮길 수 있습니다.\n함께 사는 형제자매: 노출 뒤 최대 3주까지 증상이 나타날 수 있으니, 미열·발진이 없는지 매일 살핍니다."
+      },
+      {
+        "type": "사례",
+        "point": "2023년 경기도 초등학교 집단발생의 평균 잠복기는 13일, 증상 시작부터 진단까지 평균 1.7일",
+        "source": "국내 연구진, 「Epidemiologic Investigation of a Varicella Outbreak in an Elementary School in Gyeonggi Province, Republic of Korea」, Children 12(7):949, 2025.07 (한국)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12293181",
+        "quote": "The mean incubation period was 13 days.\nThe mean duration from symptom onset to diagnosis was 1.7 days."
+      },
+      {
+        "type": "현황",
+        "point": "2025년 국내 수두 환자 3만167명으로 2년 연속 3만명대. 2022년은 1만8547명",
+        "source": "머니투데이(질병관리청 자료 인용), 「코로나 때 확 줄어든 '이 병' 다시 3만명대」, 2026.03.06",
+        "link": "https://www.mt.co.kr/thebio/2026/03/06/2026030613240476026",
+        "quote": "지난해 국내 수두 환자는 3만167명으로 2년 연속 3만명대를 기록했다."
+      },
+      {
+        "type": "기존",
+        "point": "단체생활 연령 집중: 2024년 기준 19세 이하가 수두 환자의 68.3%, 유행성이하선염 환자의 44.5%, 주로 4~7월·11~12월 유행",
+        "source": "질병관리청 제1회 정례 「건강 브리핑」, 정책브리핑, 2025.02.27",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=156676451",
+        "quote": "주로 개학 이후 4~7월과 겨울방학 전 11~12월에 유행합니다.\n어린이집, 유치원과 같은 보육시설과 학교에서 단체생활을 하는 19세 이하 연령층이 2024년 기준 전체 수두 환자의 68.3%, 그리고 전체 유행성이하선염 환자의 44.5%로 높은 비중을 차지하고 있습니다."
+      },
+      {
+        "type": "현황",
+        "point": "2026.1.1~10.10 서울 수두 신고 3,203건 중 10~19세가 57.1%(1,829건), 0~9세 24.1%, 20세 이상 18.7%",
+        "source": "서울특별시 감염병관리과, 카드뉴스 「겨울 수두, 11월에 다시 시작됩니다!」, 수정일 2026.10.26",
+        "link": "https://news.seoul.go.kr/welfare/?p=584131",
+        "quote": "0~9세: 24.1%(773건)\n10~19세: 57.1%(1,829건)\n20세 이상: 18.7%(600건)"
+      },
+      {
+        "type": "현황",
+        "point": "2026년 6월 초까지 전국 수두 환자 누적 1만5965명으로 전년 같은 기간보다 10.6% 증가. 7~12세가 6634명(41.6%)으로 가장 많음",
+        "source": "경향신문(전남도 자료 인용), 「전남 수두 환자 일주일 새 2.7배···초등생 발생 최다」, 2026.06.12",
+        "link": "https://www.khan.co.kr/article/202606121231001/",
+        "quote": "전국은 6634명(41.6%), 전남은 175명(35.9%)이었다."
+      },
+      {
+        "type": "연구",
+        "point": "2006~2017년 국내 신고자료 분석: 발생률이 가장 높은 나이가 4세(2006~2009)에서 5세(2010~2012), 6세(2013~2017, 2016년 제외)로 이동",
+        "source": "Lee YH 외, 「Increasing varicella incidence rates among children in the Republic of Korea: an age–period–cohort analysis」, Epidemiology and Infection 147:e245, 2019 (한국)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6805734",
+        "quote": "The peak of incidence rate shifted from 4 years of age during 2006–2009, to 5 during 2010–2012, and to 6 during 2013–2017 (except in 2016), reflecting an age shift."
+      }
+    ],
     "verdict": "확정",
-    "target": "어린이집·유치원·초등학교",
-    "keywords": "수두, 새 학기, 잠복기"
-  },
-  {
-    "id": "2603-school-19under",
-    "month": 3,
-    "month_reason": "새 학기 단체생활 시작",
-    "product": "disinfect",
-    "topic": "수두 환자의 68.3%가 19세 이하",
-    "keypoint": "단체생활 연령 집중: 2024년 기준 19세 이하가 수두 환자의 68.3%, 유행성이하선염 환자의 44.5%, 주로 4~7월·11~12월 유행",
-    "evidence": "질병관리청 제1회 정례 「건강 브리핑」, 정책브리핑 (발표일 원문 확인 필요)",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=156676451",
-    "quote": "",
-    "verdict": "확인 필요",
-    "note": "검색 요약에서만 확인. 원문 페이지에서 68.3%·44.5% 문장과 발표일 직접 확인 필요.",
-    "target": "학교·학원·어린이집",
-    "keywords": "수두, 유행성이하선염, 학교 감염병"
+    "note": "기존 제목의 \"감염 사실을 모르고 등원한다\"는 원문에 없는 해석이고 잠복기도 14~16일(범위 10~21일)이라 제목을 수정. 잠복기 내내 옮기는 것이 아니라 발진 1~2일 전부터임. 2025년 환자 수는 기사 작성 시점 집계로 이후 확정치와 다를 수 있음. / 기존 근거의 68.3%·44.5%와 발표일(2025.02.27)을 원문에서 확인 완료. 68.3%는 2024년 전국, 서울 수치(19세 이하 약 81%)는 2026년 10월 10일까지 서울만의 신고라 직접 비교하지 말 것. 2026년 11월 전국 누계는 이번 조사에서 확인하지 못해 6월 자료를 사용. 2017년까지의 신고 증가는 신고율 개선 영향이라는 다른 국내 연구(PMC6384433)도 있음.",
+    "target": "어린이집·유치원·초등학교, 학교·학원·어린이집",
+    "keywords": "수두, 새 학기, 잠복기, 유행성이하선염, 학교 감염병"
   },
   {
     "id": "2603-yellowdust",
     "month": 3,
     "month_reason": "황사가 본격적으로 들어오는 봄",
     "product": "air",
-    "topic": "황사 발생일, 1980년대 연 2.9일 → 2000년대 9.8일",
-    "keypoint": "늘어난 황사: 국내 연간 황사 발생 일수가 1980년대 2.9일에서 2000년대 9.8일로 증가",
-    "evidence": "질병관리청 국가건강정보포털 「황사와 미세먼지」(등록 2020.07.22, 업데이트 2026.05.12)",
-    "link": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5482",
-    "quote": "국내 연간 황사 발생 일수는 1980년대에는 2.9일이었으나 2000년대에는 9.8일로 증가했습니다.",
+    "topic": "황사 뒤 1~5일, 천식 진료가 늘었다(서울·인천 2007~2013년 분석)",
+    "prev_topic": "황사 발생일, 1980년대 연 2.9일 → 2000년대 9.8일",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "늘어난 황사: 국내 연간 황사 발생 일수가 1980년대 2.9일에서 2000년대 9.8일로 증가",
+        "source": "질병관리청 국가건강정보포털 「황사와 미세먼지」(등록 2020.07.22, 업데이트 2026.05.12)",
+        "link": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5482",
+        "quote": "국내 연간 황사 발생 일수는 1980년대에는 2.9일이었으나 2000년대에는 9.8일로 증가했습니다."
+      },
+      {
+        "type": "현황",
+        "point": "2025년 우리나라에 영향을 준 황사는 7건(옅은 황사 5, 짙은 황사 2). 11월 27일에는 전남 진도에서 306㎍/㎥를 기록해 3년 만의 가을철 짙은 황사로 구분",
+        "source": "기상청 소식지 「하늘사랑」 vol.537, 고희정(국립기상과학원) 「3년 만에 발생한 가을 황사」, 2026.03.05",
+        "link": "https://www.kma.go.kr/download_01/kma_202603.pdf",
+        "quote": "2025년에는 옅은 황사 5회, 짙은 황사 2회로, 총 7건의 황사가 우리나라에 영향을 주었다."
+      },
+      {
+        "type": "현황",
+        "point": "2022년 황사 관측일수는 3.5일로 평년(1992~2021년 평균) 7.2일의 절반 수준. 2012~2021년 평균도 4.1일로 평년보다 적음",
+        "source": "기상청, e-나라지표 「황사발생 빈도」, 갱신 2026.03.30(해설은 2022년 기준)",
+        "link": "https://www.index.go.kr/unify/idx-info.do?idxCd=1395",
+        "quote": "2022년 황사 관측일수는 3.5일로 평년값(1992 ~ 2021년 평균)인 7.2일에 비해 3.7일 적었고,\n최근 10년 평균값(2012 ~ 2021년)인 4.1일보다도 0.6일 적었다."
+      },
+      {
+        "type": "연구",
+        "point": "2007~2013년 서울·인천 건강보험 자료에서 천식 진료 건수는 황사 당일에는 줄고, 그 뒤 1~5일 동안 늘어남",
+        "source": "Park YS 외(한국), 「The effect of Asian dust on asthma by socioeconomic status using national health insurance claims data in Korea」, Inhalation Toxicology, 2016.01.19",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/26785149/",
+        "quote": "the average number of asthma-related visits to medical institutions decreased on \"event\" days and increased 1-5 d thereafter."
+      },
+      {
+        "type": "연구",
+        "point": "2006~2012년 춘천 병원 방문 분석에서 황사 때 천식 방문은 1.10배, 만성폐쇄성폐질환(COPD) 방문은 1.29배. 안개 낀 날은 천식 방문이 0.89배로 오히려 적음",
+        "source": "Park J 외(한국), 「The Influence of Asian Dust, Haze, Mist, and Fog on Hospital Visits for Airway Diseases」, Tuberculosis and Respiratory Diseases, 2015.10",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4620325/",
+        "quote": "Hospital visits for asthma significantly increased at lag0 and lag1 for Asian dust (relative risk [RR], 1.10; 95% confidence interval [CI], 1.01-1.19; p<0.05)\nThe hospital visits for COPD also significantly increased on days with Asian dust (RR, 1.29; 95% CI, 1.05-1.59; p<0.05)"
+      }
+    ],
     "verdict": "확정",
+    "note": "기존 수치(1980년대 2.9일→2000년대 9.8일)는 원문과 일치하나 2000년대까지의 비교. 기상청 지표로는 2012~2021년 평균 4.1일, 2022년 3.5일로 평년(7.2일)보다 적어 \"황사가 계속 늘고 있다\"로 쓰면 안 됨. 두 자료는 집계 기준이 다를 수 있어 한 그래프로 잇지 말 것. e-나라지표는 2026.03.30 갱신이지만 해설문은 2022년 기준. 서울·인천 연구는 황사 당일 진료가 오히려 줄었고, 춘천 연구는 당일과 다음 날부터 늘어 결과가 다름. 두 연구 모두 관련성. 기상청 「하늘사랑」은 상업용 금지·변경 금지 조건이라 글·그림을 그대로 싣지 말고 사실만 인용. 2026년 봄 황사일수는 이번 조사에서 찾지 못함.",
     "target": "가정, 어린이집, 사무실",
     "keywords": "황사, 봄 미세먼지, 공기청정기"
   },
@@ -46,13 +131,42 @@
     "id": "2603-filter",
     "month": 3,
     "month_reason": "황사철 공기청정기 가동 증가",
-    "product": "air",
-    "topic": "공기청정기 전처리필터는 2~4주마다 청소",
-    "keypoint": "필터 관리 주기: 먼지필터는 최소 1년에 1번 교체, 먼지필터를 보호하는 전처리필터는 2~4주에 한 번 청소",
-    "evidence": "한방우(한국기계연구원), 정책브리핑 「미세먼지 제거 공기청정기 올바른 사용법은」, 2018.10.27",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148854835",
-    "quote": "먼지필터는 최소한 1년에 1번 정도 교체해 주는 것이 좋고, 먼지필터를 보호하는 전처리필터는 2~4주에 한번 씩 청소해주는 것이 바람직하다.",
+    "product": "gas_filter",
+    "product_reason": "호환필터의 유해가스 제거 미달 주제라 정품 유해가스 필터로 연결",
+    "topic": "공기청정기 호환필터 20개 중 16개, 유해가스 제거 기준 미달(2026년 시험)",
+    "prev_topic": "공기청정기 전처리필터는 2~4주마다 청소",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "필터 관리 주기: 먼지필터는 최소 1년에 1번 교체, 먼지필터를 보호하는 전처리필터는 2~4주에 한 번 청소",
+        "source": "한방우(한국기계연구원), 정책브리핑 「미세먼지 제거 공기청정기 올바른 사용법은」, 2018.10.27",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148854835",
+        "quote": "먼지필터는 최소한 1년에 1번 정도 교체해 주는 것이 좋고, 먼지필터를 보호하는 전처리필터는 2~4주에 한번 씩 청소해주는 것이 바람직하다."
+      },
+      {
+        "type": "현황",
+        "point": "2026년 한국소비자원 시험. 호환필터 20개 중 유해가스 제거 기준을 충족한 제품은 4개, 나머지 16개의 평균 제거효율은 20~63%. 2개 제품에서는 함유 금지 물질 MIT 검출",
+        "source": "한국소비자원, KDI 경제교육·정보센터 「공기청정기 호환필터 품질비교 결과」, 2026.07.28",
+        "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=284786",
+        "quote": "유해가스 제거효율 관련 기준을 충족한 제품은 4개에 불과하고 16개 제품은 평균 제거효율 20~63%로 정품 대비 저조하며"
+      },
+      {
+        "type": "연구",
+        "point": "먼지가 쌓일 때의 변화는 필터 종류에 따라 반대. 정전기를 띠지 않는 섬유 필터는 포집 효율이 오르는 편이고, 정전기 필터는 전하가 줄며 초기에 효율이 떨어지는 편. 지나치게 쌓이면 공기 흐름이 줄어 공기청정기 효과가 낮아짐",
+        "source": "미국 환경보호청(EPA), 「Residential Air Cleaners: A Technical Summary, 3rd Edition」, 2018.07",
+        "link": "https://www.epa.gov/sites/default/files/2018-07/documents/residential_air_cleaners_-_a_technical_summary_3rd_edition.pdf",
+        "quote": "fibrous media filters without an electrostatic charge tend to increase in efficiency with dust loading over time, and fibrous media filters with an electrostatic charge initially tend to decrease in efficiency with dust loading as the charge is diminished over time."
+      },
+      {
+        "type": "현황",
+        "point": "2021년 한국소비자원이 비교한 공기청정기 8개 제품의 필터 권장 교체 주기는 6~16개월로 제품마다 크게 다름",
+        "source": "세계일보, 「공기청정기 8개 제품 비교… 필터 교체비용 최대 2배 차이」(한국소비자원 시험), 2021.12.06",
+        "link": "https://www.segye.com/newsView/20211206508875",
+        "quote": "필터 권장 교체 주기는 6∼16개월로 차이가 있었다."
+      }
+    ],
     "verdict": "확정",
+    "note": "기존 제목(전처리필터 2~4주 청소)이 수칙이라 최신 시험 결과로 새 제목을 닮. 청소 주기는 본문 근거로 유지. 호환필터 시험은 특정 제품 20개 결과이며 전체 호환필터로 일반화하지 말 것. \"정품만 써야 한다\"거나 자사 필터 홍보로 잇지 말 것. 미세먼지 성능은 KDI 요약이 \"8개만 기준 충족\", 브리핑은 \"8개 우수·10개 보통·2개 미흡\"으로 표현이 다름. 필터 교체 주기는 자료마다 다르므로(1년 1회 이상 권고, 제조사 6~16개월) 제품 설명서 우선.",
     "target": "가정, 사무실",
     "keywords": "공기청정기 필터, 황사철 관리"
   },
@@ -60,13 +174,42 @@
     "id": "2603-pollen",
     "month": 3,
     "month_reason": "제주는 2월부터, 내륙은 4월부터 꽃가루 시작 전 대비",
-    "product": "air",
-    "topic": "봄 꽃가루 주범은 참나무·오리나무·자작나무·삼나무",
-    "keypoint": "봄 꽃가루 시기: 참나무·오리나무·자작나무·삼나무 꽃가루가 4~6월 초(제주는 2~4월 초)까지 날리고, 국립기상과학원이 8개 도시 꽃가루 달력 제공",
-    "evidence": "질병관리청 국가건강정보포털, 정책브리핑 「4월 ‘꽃가루 알레르기의 예방·관리’」, 2024.04.03",
-    "link": "https://www.korea.kr/news/healthView.do?newsId=148927762",
-    "quote": "우리나라에서 봄철에 알레르기를 일으키는 대표적인 나무는 참나무, 오리나무, 자작나무, 삼나무가 있으며, 꽃가루는 4~6월 초까지, 제주도에서는 2~4월 초까지 공기 중에 날립니다.",
+    "product": "allergen_filter",
+    "product_reason": "꽃가루 알레르기 주제라 알레르겐 필터로 연결",
+    "topic": "봄 꽃가루 알레르기, 벚꽃·개나리보다 참나무·자작나무",
+    "prev_topic": "봄 꽃가루 주범은 참나무·오리나무·자작나무·삼나무",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "봄 꽃가루 시기: 참나무·오리나무·자작나무·삼나무 꽃가루가 4~6월 초(제주는 2~4월 초)까지 날리고, 국립기상과학원이 8개 도시 꽃가루 달력 제공. 개나리·진달래·벚꽃은 곤충이 꽃가루를 옮겨 대부분 알레르기를 일으키지 않음",
+        "source": "질병관리청 국가건강정보포털, 정책브리핑 「4월 ‘꽃가루 알레르기의 예방·관리’」, 2024.04.03",
+        "link": "https://www.korea.kr/news/healthView.do?newsId=148927762",
+        "quote": "우리나라에서 봄철에 알레르기를 일으키는 대표적인 나무는 참나무, 오리나무, 자작나무, 삼나무가 있으며, 꽃가루는 4~6월 초까지, 제주도에서는 2~4월 초까지 공기 중에 날립니다.\n대표적인 봄꽃인 개나리, 진달래, 벚꽃은 나비나 벌과 같은 곤충이 꽃가루를 옮기므로 대부분 알레르기를 일으키지 않습니다."
+      },
+      {
+        "type": "연구",
+        "point": "서울·구리 병원에서 측정한 꽃가루 날림 기간이 1998년 98일에서 2019년 140일로 늘어남. 알레르기 증상으로 온 어린이·청소년 8,295명에서 참나무·개암나무·오리나무 감작률이 매년 0.28% 증가",
+        "source": "Lee KS 외(한국), 「Increased sensitization rates to tree pollens in allergic children and adolescents and a change in the pollen season in the metropolitan area of Seoul, Korea」, Pediatric Allergy and Immunology, 2021.03.13",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/33583098/",
+        "quote": "the largest increase in allergic sensitization was to oak, hazel, and alder pollens (0.28% annually).\nThe duration of the pollen season was 98 days in 1998 and 140 days in 2019."
+      },
+      {
+        "type": "현황",
+        "point": "소나무 등 침엽수 4종의 꽃가루 시작일이 2010년대 초반 5월 중순에서 2024년 평균 4월 26일로 보름 이상 빨라짐(국립수목원 자료). 알레르기성 비염 환자는 2021년 491만여 명에서 2023년 743만여 명으로 증가(건강보험심사평가원)",
+        "source": "대전지방기상청 웹진 43호, 기상청장 기고 「꽃가루 정보 활용, 봄철 건강관리의 첫걸음」, 2026.05.29(기고 게재 2026.03.25)",
+        "link": "https://www.kma.go.kr/daejeon/html/pop/webzine/202605_DROM_webzine_43.pdf",
+        "quote": "2010년대 초반 침엽수 4종(소나무ㆍ구상나무ㆍ잣나무ㆍ주목)은 보통 5월 중순에 꽃가루가 날리기 시작했는데, 2024년에는 평균적으로 4월 26일에 날리기 시작하여 과거보다 보름 이상 빨라졌다."
+      },
+      {
+        "type": "연구",
+        "point": "전국 5개 권역 학령기 어린이 조사에서 알레르기비염이 있는 어린이의 꽃가루 감작률은 38.7%. 나무 꽃가루가 25.2%로 잡초(19.9%)보다 높음",
+        "source": "Sung M 외(한국), 「Regional Difference of Causative Pollen in Children with Allergic Rhinitis」, Journal of Korean Medical Science, 2017.06",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5426238/",
+        "quote": "The sensitization to trees (25.2%) was the highest common among the pollen types"
+      }
+    ],
     "verdict": "확정",
+    "note": "새 제목은 기존 원문의 다음 문장(벚꽃·개나리는 곤충이 옮겨 대부분 알레르기를 일으키지 않음)에 근거하며, 이 문장을 기존 인용문에 덧붙임. \"벚꽃은 전혀 무관\"으로 쓰지 말 것. 꽃가루 철 길이는 자료끼리 다름: 한양대 연구는 98일(1998)→140일(2019)로 증가, 기상청 꽃가루 달력(최근 11년)은 지속 기간 감소. 지역·수종·기간이 달라 함께 비교하지 말 것. 한양대 연구 대상은 알레르기 증상으로 병원에 온 어린이·청소년으로 일반 인구가 아님. 국립수목원의 침엽수 4종(소나무 등)은 주요 알레르기 수종인 참나무·자작나무와 다름.",
     "target": "가정(알레르기 환자), 어린이집",
     "keywords": "꽃가루 알레르기, 봄 실내 공기"
   },
@@ -75,43 +218,89 @@
     "month": 3,
     "month_reason": "봄 나들이·행사 도시락, 대량 조리 증가",
     "product": "food",
-    "topic": "퍼프린젠스 독소, 다시 데울 땐 70℃ 이상",
-    "keypoint": "봄철 퍼프린젠스 예방: 조리 음식은 가능한 한 2시간 이내 섭취, 보관 음식은 독소가 파괴되도록 70℃ 이상 재가열, 여러 용기에 나눠 보관",
-    "evidence": "식품의약품안전처, 정책브리핑 「봄철 ‘퍼프린젠스 식중독’ 예방 요령」, 2023.03.27",
-    "link": "https://www.korea.kr/news/healthView.do?newsId=148913164",
-    "quote": "조리된 음식은 가능한 한 2시간 이내에 섭취하고, 보관 음식 섭취 시 독소가 파괴되도록 70℃ 이상으로 재가열",
+    "topic": "퍼프린젠스 5년 환자 2,609명, 3~5월에 가장 많았다",
+    "prev_topic": "퍼프린젠스 독소, 다시 데울 땐 70℃ 이상",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "봄철 퍼프린젠스 예방: 조리 음식은 가능한 한 2시간 이내 섭취, 보관 음식은 독소가 파괴되도록 70℃ 이상 재가열, 여러 용기에 나눠 보관",
+        "source": "식품의약품안전처, 정책브리핑 「봄철 ‘퍼프린젠스 식중독’ 예방 요령」, 2023.03.27",
+        "link": "https://www.korea.kr/news/healthView.do?newsId=148913164",
+        "quote": "조리된 음식은 가능한 한 2시간 이내에 섭취하고, 보관 음식 섭취 시 독소가 파괴되도록 70℃ 이상으로 재가열"
+      },
+      {
+        "type": "현황",
+        "point": "2018~2022년 퍼프린젠스 식중독 환자는 2,609명이고 3~5월에 가장 많았다. 음식점 발생이 1,323명으로 절반가량이다.",
+        "source": "코메디닷컴(식약처 인용), 「끓여도 안 죽는다...실온서 퍼프린젠스균 증식」, 2023.03.22",
+        "link": "https://kormedi.com/1576855/",
+        "quote": "퍼프린젠스 식중독 환자는 3~5월 가장 많이 발생한다.\n최근 5년(2018~2022년)간 발생한 퍼프린젠스 식중독 환자는 총 2609명이다."
+      },
+      {
+        "type": "현황",
+        "point": "2023년 퍼프린젠스 식중독은 21건(잠정)으로 전년 10건의 약 2배였다.",
+        "source": "세계일보(식약처 인용), 퍼프린젠스 식중독 주의 기사, 2024.03.29",
+        "link": "https://www.segye.com/newsView/20240329513002",
+        "quote": "지난해는 21건으로 전년도(10건)에 비해 약 2배 증가했다."
+      },
+      {
+        "type": "연구",
+        "point": "미국 실험에서 아포를 접종해 가열한 육가공품을 54.5℃에서 7.2℃까지 9~24시간에 걸쳐 식히자, 가장 짧은 9시간을 포함한 모든 냉각 조건에서 아포가 깨어나 증식했다(항균제 미첨가 기준).",
+        "source": "Sanchez(미국 네브래스카대), 「Germination and outgrowth of Clostridium perfringens spores during chilling of thermally processed ready-to-eat meat products」, 2004",
+        "link": "https://digitalcommons.unl.edu/dissertations/AAI3142098",
+        "quote": "Germination and outgrowth of C. perfringens spores was observed during all cooling scenarios."
+      }
+    ],
     "verdict": "확정",
+    "note": "환자 수는 3~5월 최다(2018~2022년), 발생 건수는 가을 최다(2019~2023년)로 기준과 기간이 다르다. 9월 소재와 함께 쓸 때 구분한다. 재가열 온도는 식약처 자료도 70℃(2023년)와 75℃(2024년)로 달라 최신 자료인 75℃를 우선 쓴다. '독소가 파괴되도록'은 식약처 문구이며, 독소 파괴 조건은 별도 근거를 확인하지 못했다. 재가열만으로 안전하다고 쓰지 않는다.",
     "target": "음식점·단체급식소·도시락 업체",
     "keywords": "퍼프린젠스, 봄 식중독, 재가열"
-  },
-  {
-    "id": "2603-handwash-50",
-    "month": 3,
-    "month_reason": "새 학기·개학, 손씻기 교육 시기",
-    "product": "handwash",
-    "topic": "수인성 감염병 50~70%는 손씻기만으로 예방",
-    "keypoint": "손씻기 효과: 수인성감염병의 약 50~70%는 손씻기만으로 예방 가능하며 비누 사용 손씻기가 물로만 씻는 것보다 효과가 높음",
-    "evidence": "질병관리본부, 정책브리핑 「감염병 50∼70% 손씻기만으로 충분히 예방」, 2014.07.11",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148781222",
-    "quote": "질병관리본부는 수인성감염병의 약 50∼70%는 손씻기만으로도 예방이 가능하며 특히 비누를 사용한 손씻기는 세균을 효과적으로 제거해 물로만 씻는 것보다 감염병 예방의 효과가 높다고 설명했다.",
-    "verdict": "확정",
-    "note": "2014년 자료.",
-    "target": "학교·어린이집·외식업장",
-    "keywords": "손씻기, 새 학기, 비누",
-    "season_fit": false,
-    "season_note": "손씻기 예방 효과는 계절과 무관한 상시 정보(원문 2014년 7월 기사)."
   },
   {
     "id": "2603-hfmd",
     "month": 6,
     "month_reason": "수족구병이 본격 유행하는 초여름(보통 6~9월 유행)",
     "product": "disinfect",
-    "topic": "수족구병은 증상 시작 후 첫 1주일이 전염력 최고",
-    "keypoint": "수족구 전파: 주로 5세 미만 소아에게 흔하고 잠복기 평균 3~10일, 대변·침·콧물·물집 진물로 전파되며 감염 후 첫 1주일 전염력이 가장 높음",
-    "evidence": "질병관리청 국가건강정보포털 「수족구병(손발입병)」(등록 2025.08.01, 업데이트 2026.05.28)",
-    "link": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6768",
-    "quote": "바이러스가 몸에 들어온 후 증상이 나타나기까지의 잠복기는 평균 3~10일입니다. / 바이러스는 대변·침·콧물·물집 진물을 통해 전파되며, 특히 감염 후 첫 1주일 동안 전염력이 가장 높습니다.",
+    "topic": "75% 알코올에 30초, 수족구 바이러스(EV71) 감소는 90%에 못 미쳤다",
+    "prev_topic": "수족구병은 증상 시작 후 첫 1주일이 전염력 최고",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "수족구 전파: 주로 5세 미만 소아에게 흔하고 잠복기 평균 3~10일, 대변·침·콧물·물집 진물로 전파되며 감염 후 첫 1주일 전염력이 가장 높음",
+        "source": "질병관리청 국가건강정보포털 「수족구병(손발입병)」(등록 2025.08.01, 업데이트 2026.05.28)",
+        "link": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6768",
+        "quote": "바이러스가 몸에 들어온 후 증상이 나타나기까지의 잠복기는 평균 3~10일입니다.\n바이러스는 대변·침·콧물·물집 진물을 통해 전파되며, 특히 감염 후 첫 1주일 동안 전염력이 가장 높습니다."
+      },
+      {
+        "type": "연구",
+        "point": "손가락 시험에서 75% 에탄올과 클로르헥시딘 함유 제제는 30초 뒤 EV71 감소가 1log(90%)에 못 미침. 95% 에탄올만 4log(99.99%) 넘게 줄임.",
+        "source": "대만 연구진, 「Efficacy of alcohols and alcohol-based hand disinfectants against human enterovirus 71」(타이베이의대 게시 초록), Journal of Hospital Infection 83(4):288-293, 2013.04 (대만)",
+        "link": "https://hub.tmu.edu.tw/en/publications/efficacy-of-alcohols-and-alcohol-based-hand-disinfectants-against/",
+        "quote": "In fingerpad tests, only 95% ethanol showed a mean log10 reduction factor of >4, while both 75% ethanol and a chlorhexidine gluconate-containing formula were ineffective against HEV71 with a mean log10 reduction factor of <1 after a 30 s exposure time."
+      },
+      {
+        "type": "기준",
+        "point": "질병관리청도 2026년 8월 수족구 원인인 콕사키바이러스는 알코올 저항성이 강해 손소독제나 소독용 에탄올로 충분한 효과를 기대하기 어렵다고 안내. 표면 소독은 락스 1 : 물 7 희석액으로 닦도록 제시.",
+        "source": "질병관리청 감염병관리과, 보도참고자료 「수족구병 유행 지속, 아프면 어린이집·유치원 등원하지 마세요!」, 2026.08.03",
+        "link": "https://www.kdca.go.kr/bbs/kdca/41/312083/artclView.do",
+        "quote": "수족구병을 일으키는 콕사키바이러스는 알코올 소독제에 대한 저항성이 강해 일반 알코올 손소독제나 소독용 에탄올로는 충분한 소독 효과를 기대하기 어려움"
+      },
+      {
+        "type": "연구",
+        "point": "EV71은 가족 접촉자의 52%, 자녀에게서 부모로 41% 전파됐고 감염된 성인의 53%는 증상이 없었다는 선행연구가 있음.",
+        "source": "「Acute Encephalitis Caused by Intrafamilial Transmission of Enterovirus 71 in Adult」, Emerging Infectious Diseases 14(5), 2008.05 (대만 선행연구 인용)",
+        "link": "https://wwwnc.cdc.gov/eid/article/14/5/07-1121_article",
+        "quote": "In a recent study, EV71 transmission rate to household contacts was 52%, and the transmission rate from children to parents was 41% (4).\nBy contrast, 53% of adults were asymptomatic"
+      },
+      {
+        "type": "현황",
+        "point": "2026년 22주 수족구 의사환자분율은 1,000명당 4.3명으로 3주 연속 증가. 매년 5월부터 늘어 6~9월에 유행.",
+        "source": "질병관리청 감염병관리과, 보도참고자료 「6세 이하 영유아에서 수족구병 증가! 예방수칙 준수 및 위생관리 준수 당부」, 2026.06.05",
+        "link": "https://www.kdca.go.kr/bbs/kdca/41/311327/artclView.do",
+        "quote": "이번 주 수족구병 의사환자분율**은 1,000명 당 4.3명(22주 기준)으로 최근 3주간 증가 추세***이다."
+      }
+    ],
     "verdict": "확정",
+    "note": "잠복기 표기가 다름: 국가건강정보포털 평균 3~10일, 2026년 질병관리청 관리지침 3~7일. 알코올 실험은 EV71 대상의 손가락 시험(30초)이며 95% 에탄올은 4log 넘게 감소. 같은 수족구라도 원인 바이러스에 따라 다를 수 있음. “알코올 소독은 효과 없음”으로 단정하지 않음. 가족 전파 수치는 EID 2008 논문이 인용한 대만 선행연구(JAMA 2004) 값(EV71)으로 원연구는 열람하지 못함.",
     "target": "어린이집·유치원·키즈카페",
     "keywords": "수족구병, 영유아 감염병, 장난감 소독",
     "season_note": "3월 → 6월 이동: 3월은 수족구 유행 전. 원문(국가건강정보포털)은 계절 언급이 없지만 질병관리청 보도자료 기준 수족구는 초여름부터 유행하므로 6월로 이동."
@@ -122,30 +311,39 @@
     "month_reason": "3월 말 모기 유충이 깨어나는 시기",
     "product": "pest",
     "topic": "흰줄숲모기는 3월 말 알에서 깨어난다",
-    "keypoint": "모기 생활사: 흰줄숲모기는 알로 겨울을 나고 3월 말 유충으로 깨어나 5월부터 성충, 10월까지 활동하며 9월에 가장 많음",
-    "evidence": "질병관리본부, 정책브리핑 「“지카 바이러스 예방, 고인물 제거가 가장 효과적”」, 2016.02.17",
-    "link": "https://www.korea.kr/news/issueQAView.do?newsId=148809572",
-    "quote": "흰줄숲모기는 겨울에 알로 월동을 하고 봄(3월말)에 알에서 깨어나(유충), 5월부터 성충 모기가 되어 늦가을(10월)까지 활동하며 9월에 가장 높은 발생을 합니다.",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "모기 생활사: 흰줄숲모기는 알로 겨울을 나고 3월 말 유충으로 깨어나 5월부터 성충, 10월까지 활동하며 9월에 가장 많음",
+        "source": "질병관리본부, 정책브리핑 「“지카 바이러스 예방, 고인물 제거가 가장 효과적”」, 2016.02.17",
+        "link": "https://www.korea.kr/news/issueQAView.do?newsId=148809572",
+        "quote": "흰줄숲모기는 겨울에 알로 월동을 하고 봄(3월말)에 알에서 깨어나(유충), 5월부터 성충 모기가 되어 늦가을(10월)까지 활동하며 9월에 가장 높은 발생을 합니다."
+      },
+      {
+        "type": "연구",
+        "point": "국내 실험(2025): 흰줄숲모기 휴면란은 0~-10℃에 1~24시간 노출된 모든 조건에서 비휴면란보다 부화율이 높았고, -6℃ 이하에서 차이가 유의했음. 추운 지역까지 퍼진 이유로 추정",
+        "source": "경북대·국립생태원, 「Study of Aedes albopictus Hatching Rate by Low-Temperature Stress」, Entomological Research, 2025.02",
+        "link": "https://research.knu.ac.kr/en/publications/study-of-aedes-albopictus-hatching-rate-by-low-temperature-stress/",
+        "quote": "When exposed to low temperatures for 1–24 h at a temperature of 0°C to −10°C, the diapause eggs had a hatching rate higher than that of nondiapause eggs in all sections."
+      },
+      {
+        "type": "연구",
+        "point": "서울 기상관측 25개 지점 자료로 만든 9개 열섬 조건에서 흰줄숲모기 알을 부화시킨 결과, 도시열섬 강도가 셀수록 부화율이 높아짐",
+        "source": "경북대 류지훈·최광식, 「도시열섬 현상에 의한 기온차이가 흰줄숲모기 부화율에 미치는 영향」, 한국응용곤충학회지, 2024.03.01",
+        "link": "https://koreascience.kr/article/JAKO202410357933482.pub",
+        "quote": "The results revealed an increase in hatching rates correlating with the intensity of the urban heat island effect."
+      },
+      {
+        "type": "현황",
+        "point": "2026년 서울 유문등 53곳에서 흰줄숲모기 성충은 5월 5주에 처음 3마리 집계됨(4월~5월 4주는 0마리). 표의 네 번째 숫자가 흰줄숲모기",
+        "source": "서울특별시 감염병관리과, 「2026년 서울시 유문등 채집모기 현황(53개소)」, 수정일 2026.12.01",
+        "link": "https://news.seoul.go.kr/welfare/?p=567077",
+        "quote": "5월 4주 117 - 1 - 45 163\n5월 5주 125 - - 3 58 186"
+      }
+    ],
     "verdict": "확정",
-    "note": "2016년 자료.",
+    "note": "기존 자료는 2016년. 3월 말 부화 시점을 직접 잰 최근 국내 자료는 찾지 못함. 두 논문은 실험실 부화 결과로 실제 3월 부화 시기를 관찰한 것이 아님. 유문등은 낮에 활동하는 흰줄숲모기가 적게 잡히는 장비라 첫 채집 주는 참고용.",
     "target": "공동주택·학교·공원 인접 시설 관리자",
     "keywords": "모기 유충, 고인물, 봄 방역"
-  },
-  {
-    "id": "2603-bedbug-size",
-    "month": 3,
-    "month_reason": "이사·기숙사 입소가 몰리는 새 학기",
-    "product": "bedbug",
-    "topic": "빈대 성충은 5~6mm, 납작한 몸으로 틈에 숨는다",
-    "keypoint": "빈대 식별: 성충은 약 5~6mm로 상하로 납작한 달걀형이며 진한 갈색, 2~3곳을 연달아 물어 자국이 일렬·원형으로 남음",
-    "evidence": "질병관리청, 정책브리핑 「침대 속 흡혈귀 빈대, 바로 알고 미리 예방하세요!」, 2023.11.06",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148922221",
-    "quote": "성충은 약 5~6mm, 상하로 납작하게 눌린 난형이며 진한 갈색을 띰",
-    "verdict": "확정",
-    "note": "2월 빈대 주제와 같은 출처. 둘 중 하나만 발행 권장.",
-    "target": "기숙사·고시원·숙박업소",
-    "keywords": "빈대, 이사철, 기숙사",
-    "season_fit": false,
-    "season_note": "빈대 생김새 정보는 계절과 무관. '이사철·기숙사'는 원문 근거 없는 연결이고 2월 빈대 주제와 출처도 같음."
   }
 ]

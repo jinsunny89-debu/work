@@ -3,13 +3,49 @@
     "id": "2601-purifier-pm",
     "month": 1,
     "month_reason": "한파로 창문을 닫고 지내는 시간이 가장 긴 달",
-    "product": "air",
-    "topic": "집에서 공기청정기를 쓰면 실내 미세먼지 80~93% 감소",
-    "keypoint": "공기청정기 효과 수치: 국립환경과학원에 따르면 주택에서 공기청정기를 쓰면 실내 미세먼지 농도를 약 80~93% 줄일 수 있음",
-    "evidence": "정책브리핑 「실내생활 늘어나는 겨울철, 공기질 관리 어떻게?」(자료제공 국립환경과학원), 2022.12.20",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148909591",
-    "quote": "국립환경과학원에 따르면 주택에서 공기청정기를 사용하면 실내 미세먼지 농도를 약 80~93% 감소시킬 수 있다.",
+    "product": "pantheon",
+    "product_reason": "미세먼지 감소 폭을 다루는 주제라 공기청정기 제품에 직접 연결",
+    "topic": "공기청정기의 미세먼지 감소폭, 자료에 따라 30~93%",
+    "prev_topic": "집에서 공기청정기를 쓰면 실내 미세먼지 80~93% 감소",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "공기청정기 효과 수치: 국립환경과학원에 따르면 주택에서 공기청정기를 쓰면 실내 미세먼지 농도를 약 80~93% 줄일 수 있음",
+        "source": "정책브리핑 「실내생활 늘어나는 겨울철, 공기질 관리 어떻게?」(자료제공 국립환경과학원), 2022.12.20",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148909591",
+        "quote": "국립환경과학원에 따르면 주택에서 공기청정기를 사용하면 실내 미세먼지 농도를 약 80~93% 감소시킬 수 있다."
+      },
+      {
+        "type": "연구",
+        "point": "호주 빅토리아주 10가구에 헤파 공기청정기를 두고 소각 연기가 유입되는 기간을 2~4주 측정한 결과, 집에 따라 실내 초미세먼지(PM2.5) 감소폭이 30~74%로 두 배 넘게 차이 남",
+        "source": "Wheeler AJ 외(호주), 「Evaluating portable air cleaner effectiveness in residential settings to reduce exposures to biomass smoke resulting from prescribed burns」, Public Health Research & Practice, 2024.04.04",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/37517813/",
+        "quote": "Depending on the house, the use of HEPA cleaners resulted in a reduction in indoor PM2.5 concentrations of 30-74%."
+      },
+      {
+        "type": "연구",
+        "point": "2018년 초까지의 가정 사용 연구를 종합하면 헤파 등 고효율 이동식 공기청정기의 미세먼지 노출 감소폭은 대체로 50% 안팎 이상. 반면 가스상 오염물질은 연구가 매우 적고 일관된 감소가 확인되지 않음",
+        "source": "미국 환경보호청(EPA), 「Residential Air Cleaners: A Technical Summary, 3rd Edition」, 2018.07",
+        "link": "https://www.epa.gov/sites/default/files/2018-07/documents/residential_air_cleaners_-_a_technical_summary_3rd_edition.pdf",
+        "quote": "Most studies have reported reductions in PM exposures with the use of high-efficiency particulate air (HEPA) or other high-efficiency portable air cleaners on the order of approximately 50 percent or higher."
+      },
+      {
+        "type": "연구",
+        "point": "같은 공기청정기도 집의 기밀도에 따라 성능이 달라짐. 2009년 지은 대전 아파트(85㎡) 거실에서는 밀폐 챔버 성능의 60~70%, 2018년 준공한 세종 새 아파트(72㎡)에서는 약 90% 수준",
+        "source": "한방우(한국기계연구원), 정책브리핑 「미세먼지 제거 공기청정기 올바른 사용법은」, 2018.10.27",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148854835",
+        "quote": "2009년 건축된 전용면적 85㎡인 대전의 한 아파트 거실에서는 공기청정기 성능이 외기 농도에 큰 영향을 받아 밀폐 챔버 성능 대비 대략 60~70% 수준을 나타내었고 2018년 초에 준공된 전용면적 72㎡인 세종의 새 아파트의 거실에서는 기밀도가 상대적으로 우수하여 약 90% 수준을 나타내었다."
+      },
+      {
+        "type": "현황",
+        "point": "2026년 한국소비자원 시험에서 공기청정기 호환필터 20개 가운데 미세먼지 제거성능이 정품필터에 준한 제품은 8개. 10개는 보통, 2개는 미흡",
+        "source": "한국소비자원·공정거래위원회, 정책브리핑 「공기청정기 호환필터 20종 품질 비교정보 제공」, 2026.07.28",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=156772414",
+        "quote": "8개 제품이 정품필터에 준하는 미세먼지 제거성능을 보여 상대적으로 우수했습니다. 10개 제품은 보통, 2개 제품은 상대적으로 미흡, 제품별 차이가 있었습니다."
+      }
+    ],
     "verdict": "확정",
+    "note": "기존 제목의 80~93%만 쓰면 과장으로 읽힐 수 있음. 해외 실제 주택 연구는 30~74%, 미국 EPA 종합은 대체로 50% 안팎 이상. 주택 기밀도·풍량·용량·외부 농도와 측정 대상(PM2.5, 입자 수)이 자료마다 다름. 호주 연구는 10가구 소규모이며 산불 예방 소각 연기 조건. 특정 제품 효능으로 연결하지 말 것.",
     "target": "가정, 어린이집, 사무실",
     "keywords": "공기청정기, 겨울 실내 공기질, 미세먼지"
   },
@@ -17,29 +53,114 @@
     "id": "2601-humid-mold",
     "month": 1,
     "month_reason": "난방과 결로로 실내 습도가 들쭉날쭉한 시기",
-    "product": "disinfect",
-    "topic": "습도 60% 넘는 집은 공기 중 곰팡이가 2.7배",
-    "keypoint": "습도와 부유곰팡이: 실내 습도 60% 이상 주택은 그 이하 주택보다 총부유세균 평균 1.3배, 총부유곰팡이 2.7배 높음 (국립환경과학원 조사)",
-    "evidence": "국립환경과학원 생활환경연구과, 정책브리핑 부처 브리핑 「가정집 70%가 총부유세균 유지기준 초과」, 2011.06.14",
-    "link": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=148713682",
-    "quote": "실내 습도가 60% 이상인 주택에 있어서는 그 이하인 주택보다 총부유세균의 평균 농도가 1.3배, 총부유곰팡이의 경우에는 2.7배가 높아서",
+    "product": "truesal",
+    "product_reason": "부유 곰팡이 저감 시험을 거친 공기청정기로 연결(습도를 낮추는 제품은 아님)",
+    "topic": "습도 60% 넘는 집은 공기 중 곰팡이가 2.7배, 습기·곰팡이 있는 집은 호흡기·천식 증상이 30~50% 많다",
+    "merged": [
+      {
+        "id": "2601-humid-mold",
+        "topic": "습도 60% 넘는 집은 공기 중 곰팡이가 2.7배"
+      },
+      {
+        "id": "2601b-damp-mold",
+        "topic": "습기와 곰팡이가 있는 집은 호흡기·천식 증상이 30~50% 많다"
+      }
+    ],
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "습도와 부유곰팡이: 실내 습도 60% 이상 주택은 그 이하 주택보다 총부유세균 평균 1.3배, 총부유곰팡이 2.7배 높음 (국립환경과학원 조사)",
+        "source": "국립환경과학원 생활환경연구과, 정책브리핑 부처 브리핑 「가정집 70%가 총부유세균 유지기준 초과」, 2011.06.14",
+        "link": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=148713682",
+        "quote": "실내 습도가 60% 이상인 주택에 있어서는 그 이하인 주택보다 총부유세균의 평균 농도가 1.3배, 총부유곰팡이의 경우에는 2.7배가 높아서"
+      },
+      {
+        "type": "연구",
+        "point": "국내 50가구를 측정한 2013년 연구에서 아토피 아동이 있는 집의 부유진균 평균은 78.42CFU/㎥, 없는 집은 54.34CFU/㎥. 차이는 통계적으로 경계 수준(p=0.051).",
+        "source": "조용민 외(고려대), 「가정 내 부유 진균의 농도와 관련 요인」, 한국환경보건학회지 39(5):438-446, 2013",
+        "link": "https://koreascience.kr/article/JAKO201333651338642.pdf",
+        "quote": "The GM of airborne fungi concentration in atopy homes was 78.42 CFU/m3.\nThis was higher than non-atopy homes’ 54.34 CFU/m3 (p-value=0.051)."
+      },
+      {
+        "type": "현황",
+        "point": "경기도 조사(2017년 6~12월, 128곳)에서 어린이집의 61%가 공기 중 곰팡이 권고기준 500CFU/㎥를 넘었고, 월별로는 9월이 가장 높고 12월이 가장 낮았음.",
+        "source": "경기일보(경기도보건환경연구원 조사), 「경기도내 어린이집 61% ‘공기 중 곰팡이’ 기준치 초과」, 2018.05.24",
+        "link": "https://www.kyeonggi.com/article/201805240988920",
+        "quote": "어린이집의 61%, 의료기관·노인요양시설의 50%가 각각 기준치를 초과"
+      },
+      {
+        "type": "기존",
+        "point": "곰팡이와 호흡기 건강: 건물의 습기·곰팡이는 여러 호흡기·천식 관련 건강 문제가 약 30~50% 늘어나는 것과 관련 (연구별 오즈비 1.34~1.75를 합산한 메타분석)",
+        "source": "Fisk WJ 외(미국 로런스버클리 국립연구소), 「Meta-analyses of the associations of respiratory health effects with dampness and mold in homes」, Indoor Air 17(4):284-296, 2007",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/17661925/",
+        "quote": "Based on the results of the meta-analyses, building dampness and mold are associated with approximately 30-50% increases in a variety of respiratory and asthma-related health outcomes."
+      },
+      {
+        "type": "연구",
+        "point": "새로 생긴 천식을 추적한 연구 16편을 합친 2012년 메타분석에서 위험 추정치는 눈에 보이는 곰팡이 1.29, 곰팡이 냄새 1.73으로 냄새 쪽이 더 높았음.",
+        "source": "Quansah R 외(핀란드 오울루대), 「Residential dampness and molds and the risk of developing asthma」, PLoS One, 2012.11.07",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/23144822/",
+        "quote": "visible mold (random-effects model; EE 1.29, 95% CI 1.04-1.60, 30.30 (12), P = 0.001), and mold odor (random-effects model; EE 1.73, 95% CI 1.19-2.50"
+      },
+      {
+        "type": "연구",
+        "point": "국내 주택 바닥먼지의 곰팡이 오염지수(ERMI)는 침수주택 19.6, 누수·결로 주택 7.5, 피해가 없는 주택 0.8.",
+        "source": "국립환경과학원 외, 「DNA 기반 곰팡이 평가기법을 활용한 주택의 실내 곰팡이 노출수준 평가」, 한국산업보건학회지 28(4):382-392, 2018",
+        "link": "https://koreascience.kr/article/JAKO201810537994976.pdf",
+        "quote": "The ERMI values were found to be 19.6 (-6.9-58.8) for flooded houses, 7.5 (-29.2-48.3) for leaks/condensation, and 0.8 (-29.2-37.9) for non-damaged dwellings."
+      },
+      {
+        "type": "연구",
+        "point": "수도권 아파트의 곰팡이 핀 표면을 DNA로 분석하니 알레르기 관련 속이 여럿 나왔고, 클라도스포륨이 평균 41%로 가장 많았음. 닫힌 베란다와 다른 실내 공간의 곰팡이 구성도 달랐음.",
+        "source": "An C, Yamamoto N(서울대 보건대학원), 「Fungal compositions and diversities on indoor surfaces with visible mold growths…」, Indoor Air, 2015.11.20",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/26509799/",
+        "quote": "the most abundant Cladosporium with a mean relative abundance of 41%"
+      }
+    ],
     "verdict": "확정",
-    "note": "2011년 조사 자료.",
-    "target": "가정, 공동주택 관리자",
-    "keywords": "실내 곰팡이, 결로, 습도 60%, 부유세균"
+    "note": "기존 근거는 2011년 조사, 경기도 조사는 2017년 측정이라 연도를 함께 표기할 것. 경기도 조사에서 곰팡이는 12월이 가장 낮아 ‘겨울에 곰팡이가 많다’로 쓰면 안 됨. 2013년 연구는 1회 측정이며 눈에 보이는 곰팡이·누수 흔적과 공기 중 농도 사이에는 연관이 없었음. 평균은 기하평균. 2025~2026년 전국 수치는 찾지 못함. / 기존 근거는 초록(PubMed) 기준. 연관성(오즈비) 분석이며 인과를 확정한 수치는 아님. 2007년 자료. 메타분석 두 편은 대상(호흡기·천식 증상 전반 / 새로 생긴 천식)이 달라 수치를 섞어 쓰지 말 것. 2012년 분석에서 ‘물 피해’만으로는 유의하지 않았음. ERMI는 집마다 편차가 크고 공기 중 곰팡이 농도와의 상관은 낮음(R=0.038).",
+    "target": "가정, 공동주택 관리자, 어린이집",
+    "keywords": "실내 곰팡이, 결로, 습도 60%, 부유세균, 곰팡이, 천식, 호흡기"
   },
   {
     "id": "2601-old-house",
     "month": 1,
     "month_reason": "실내 체류 시간이 긴 겨울, 주택 노후도에 따른 공기질 차이",
-    "product": "air",
+    "product": "air_steril",
+    "product_reason": "공기 중 부유세균 주제라 공기살균기로 연결",
     "topic": "1990년 이전에 지은 집은 공기 중 세균·곰팡이가 1.4배",
-    "keypoint": "오래된 집일수록: 1990년 이전 건축 주택이 2006년 이후 건축 주택보다 부유세균·부유곰팡이 농도가 평균 1.4배 높음",
-    "evidence": "국립환경과학원 생활환경연구과, 정책브리핑 부처 브리핑 「가정집 70%가 총부유세균 유지기준 초과」, 2011.06.14",
-    "link": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=148713682",
-    "quote": "1990년 이전에 지어진 주택이 2006년 이후에 건축된 주택보다 부유세균이나 부유곰팡이의 농도가 평균 1.4배 높은 것으로 조사가 되어서",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "오래된 집일수록: 1990년 이전 건축 주택이 2006년 이후 건축 주택보다 부유세균·부유곰팡이 농도가 평균 1.4배 높음",
+        "source": "국립환경과학원 생활환경연구과, 정책브리핑 부처 브리핑 「가정집 70%가 총부유세균 유지기준 초과」, 2011.06.14",
+        "link": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=148713682",
+        "quote": "1990년 이전에 지어진 주택이 2006년 이후에 건축된 주택보다 부유세균이나 부유곰팡이의 농도가 평균 1.4배 높은 것으로 조사가 되어서"
+      },
+      {
+        "type": "연구",
+        "point": "유럽 22개 지역 7,127가구 조사에서 오래된 건물일수록 습기와 곰팡이가 많았음(P<.001). 조사원이 직접 점검한 3,118가구에서는 19%에 습기, 14%에 곰팡이",
+        "source": "Norbäck D 외(유럽 ECRHS II), 「Building dampness and mold in European homes in relation to climate, building characteristics and socio-economic status」, Indoor Air, 2017.03.20",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/28190279/",
+        "quote": "Older buildings had more dampness and mold (P<.001)."
+      },
+      {
+        "type": "연구",
+        "point": "집 안의 습기·곰팡이는 여러 호흡기·천식 관련 증상이 약 30~50% 많은 것과 관련(기존 연구를 종합한 메타분석)",
+        "source": "Fisk WJ 외(미국), 「Meta-analyses of the associations of respiratory health effects with dampness and mold in homes」, Indoor Air, 2007.08.01",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/17661925/",
+        "quote": "building dampness and mold are associated with approximately 30-50% increases in a variety of respiratory and asthma-related health outcomes."
+      },
+      {
+        "type": "연구",
+        "point": "수도권 아파트 실내공기 조사에서 배양된 부유세균의 49.0~61.3%가 포도상구균류. 황색포도상구균은 조사한 모든 가구의 공기에서 4~140CFU/㎥ 검출",
+        "source": "Moon KW 외(한국), 「Seasonal evaluation of bioaerosols from indoor air of residential apartments within the metropolitan area in South Korea」, Environmental Monitoring and Assessment, 2014",
+        "link": "https://link.springer.com/article/10.1007/s10661-013-3521-8",
+        "quote": "Among Staphylococcus, S. aureus were detected in 100 % of households' indoor air ranging from 4 to 140 CFU/m3"
+      }
+    ],
     "verdict": "확정",
-    "note": "2011년 조사 자료.",
+    "note": "2011년 발표 자료(2009~2010년 조사). 최근 국내 자료는 이번 조사에서 찾지 못함. 유럽 연구는 부유세균 농도가 아니라 습기·곰팡이 유무를 본 것이고, 메타분석은 건축 연도가 아니라 습기·곰팡이와 증상의 관련성을 본 것이라 인과로 쓰지 말 것. 국내 아파트 연구는 건축 연도별 비교가 아니며 황색포도상구균 검출이 감염을 뜻하지 않음. 계절성은 없음.",
     "target": "노후 주택·빌라 거주 가정",
     "keywords": "노후 주택, 부유세균, 실내 공기질",
     "season_fit": false,
@@ -49,44 +170,122 @@
     "id": "2601-class-co2",
     "month": 1,
     "month_reason": "겨울방학 학원 수업 집중기, 창문 닫힌 교실",
-    "product": "air",
-    "topic": "대부분 학교 교실 CO₂ 평균이 1,000ppm을 넘었다",
-    "keypoint": "환기 부족 교실: 초·중·고 교실 측정 결과 대부분 학교의 평균 CO₂ 농도가 1,000ppm을 넘었고, 환기량은 권장 4.9 ACH에 못 미치는 약 3 ACH",
-    "evidence": "최영태 외, 「초·중·고등학교의 이산화탄소 농도 및 환기량 평가」, 한국환경보건학회지, 2020.06.30",
-    "link": "https://koreascience.kr/article/JAKO202019550426541.page?lang=ko",
-    "quote": "The average CO2 concentration measured in most schools exceeded 1000 ppm. / Compared to the recommended ventilation rate of 4.9 ACH, the roughly 3 ACH calculated in this study indicates that most schools possessed insufficient ventilation.",
+    "product": "screen",
+    "product_reason": "CO₂는 환기로 낮춰야 하므로, 창문을 열 때 쓰는 미세먼지 차단 방충망으로 연결",
+    "topic": "창문 닫고 잔 침실 CO₂ 2,585ppm, 대부분 학교 교실도 평균 1,000ppm을 넘었다",
+    "merged": [
+      {
+        "id": "2601-class-co2",
+        "topic": "대부분 학교 교실 CO₂ 평균이 1,000ppm을 넘었다"
+      },
+      {
+        "id": "2601b-bedroom-co2",
+        "topic": "창문 닫고 잔 침실 CO₂는 2,585ppm, 열고 잔 침실은 660ppm"
+      }
+    ],
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "환기 부족 교실: 초·중·고 교실 측정 결과 대부분 학교의 평균 CO₂ 농도가 1,000ppm을 넘었고, 환기량은 권장 4.9 ACH에 못 미치는 약 3 ACH",
+        "source": "최영태 외, 「초·중·고등학교의 이산화탄소 농도 및 환기량 평가」, 한국환경보건학회지, 2020.06.30",
+        "link": "https://doi.org/10.5668/JEHS.2020.46.3.344",
+        "quote": "The average CO2 concentration measured in most schools exceeded 1000 ppm.\nCompared to the recommended ventilation rate of 4.9 ACH, the roughly 3 ACH calculated in this study indicates that most schools possessed insufficient ventilation."
+      },
+      {
+        "type": "사례",
+        "point": "대만 대학 결핵 집단발생(환자 27명, 접촉자 1,665명) 뒤 환기 설비를 고쳐 최고 CO₂를 약 3,204ppm에서 600ppm 안팎으로 낮추자, 이후 평균 5.9년 추적에서 새 접촉자의 2차 발병이 0으로 줄어듦",
+        "source": "Du CR 외(대만), 「Effect of ventilation improvement during a tuberculosis outbreak in underventilated university buildings」, Indoor Air, 2020",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7217216/",
+        "quote": "Ventilation engineering decreased the maximum CO2 levels from 3204 ± 50 ppm to 591‐603 ppm. Thereafter, the secondary attack rate of new contacts in university dropped to zero (mean follow‐up duration: 5.9 years)."
+      },
+      {
+        "type": "연구",
+        "point": "이탈리아 마르케주 교실 1만여 곳 비교에서 기계환기 교실(316곳) 학생의 코로나19 감염 상대위험이 자연환기만 하는 교실보다 최소 74% 낮음",
+        "source": "Buonanno G 외(이탈리아), 「Increasing ventilation reduces SARS-CoV-2 airborne transmission in schools」, Frontiers in Public Health, 2022.12.09",
+        "link": "https://www.frontiersin.org/articles/10.3389/fpubh.2022.1087087/full",
+        "quote": "the relative risk of infection of students decreased at least by 74% compared with a classroom with only natural ventilation"
+      },
+      {
+        "type": "연구",
+        "point": "성인 22명 실험에서 CO₂ 1,000ppm일 때 600ppm보다 의사결정 능력 9개 항목 중 6개가 유의하게 낮아짐",
+        "source": "Satish U 외(미국), 「Is CO2 an Indoor Pollutant?」, Environmental Health Perspectives, 2012.12",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3548274/",
+        "quote": "Relative to 600 ppm, at 1,000 ppm CO2, moderate and statistically significant decrements occurred in six of nine scales of decision-making performance."
+      },
+      {
+        "type": "기존",
+        "point": "침실 환기와 수면: 기숙사 학생 14명 실험에서 창문을 열면 평균 CO₂가 2,585ppm에서 660ppm으로 낮아졌고, CO₂가 낮을 때 수면의 질과 다음 날 집중력이 유의하게 좋아짐",
+        "source": "Strøm-Tejsen P 외(덴마크 공과대학), 「The effects of bedroom air quality on sleep and next-day performance」, Indoor Air 26(5):679-686, 2016.10",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/26452168/",
+        "quote": "bedroom ventilation was changed by opening a window (the resulting average CO2 level was 2585 or 660 ppm).\nObjectively measured sleep quality and the perceived freshness of bedroom air improved significantly when the CO2 level was lower, as did next-day reported sleepiness and ability to concentrate and the subjects' performance of a test of logical thinking."
+      },
+      {
+        "type": "연구",
+        "point": "건강한 성인 17명을 5일간 측정. 창문이나 방문을 연 밤의 평균 CO₂는 717ppm, 모두 닫은 밤은 1,150ppm. 창문 대신 방문만 열어도 \"열림\" 조건에 포함",
+        "source": "Mishra AK 외(네덜란드), 「Window/door opening-mediated bedroom ventilation and its impact on sleep quality of healthy, young adults」, Indoor Air, 2017.11.21",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/29164702/",
+        "quote": "Average CO2 level for the Open conditions was 717 ppm (SD = 197 ppm) and for Closed conditions was 1150 ppm (SD = 463 ppm)."
+      },
+      {
+        "type": "연구",
+        "point": "침실 29곳에서 참가자 몰래 환기량을 바꾼 4주 실험. 환기량 차이가 뚜렷했던 23개 침실에서 환기가 적은 주에 깊은 잠이 유의하게 짧았으나 인지능력은 차이 없음",
+        "source": "Fan X 외, 「A single-blind field intervention study of whether increased bedroom ventilation improves sleep quality」, Science of the Total Environment, 2023.05.02",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/37142023/",
+        "quote": "the deep sleep was significantly shorter in the low ventilation rate condition. No differences in cognitive performance between conditions were observed."
+      },
+      {
+        "type": "연구",
+        "point": "65세 이상 16명 실험에서 환기를 늘리자 깊은 잠이 10.3분, 렘수면이 3.7분 늘어남",
+        "source": "Yan Y 외, 「Experimental study of the negative effects of raised bedroom temperature and reduced ventilation on the sleep quality of elderly subjects」, Indoor Air, 2022.11.01",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/36437666/",
+        "quote": "Improving the ventilation increased the duration of deep sleep and REM sleep by 10.3 min and 3.7 min, respectively."
+      }
+    ],
     "verdict": "확정",
-    "note": "원문 페이지는 영문 초록만 제공.",
-    "target": "학교·학원·스터디카페 운영자",
-    "keywords": "교실 이산화탄소, 환기, 학원 공기질"
-  },
-  {
-    "id": "2601-legionella-incub",
-    "month": 8,
-    "month_reason": "냉각탑·급수시설 가동이 최고조인 한여름, 레지오넬라 집단발생 시기",
-    "product": "air",
-    "topic": "레지오넬라증, 감기처럼 지나가는 ‘폰티악열’은 하루 이틀 만에 증상",
-    "keypoint": "레지오넬라증 두 얼굴: 폐렴형 잠복기는 2~10일(평균 7일), 독감형(폰티악열)은 24~48시간(평균 36시간)",
-    "evidence": "질병관리청 「레지오넬라증」 정책정보 페이지, 최종검토일 2026.09.29",
-    "link": "https://www.kdca.go.kr/kdca/3496/subview.do",
-    "quote": "폐렴형(레지오넬라증) : 2∼10일, 평균 7일 / 독감형(폰티악열) : 24-48시간, 평균 36시간",
-    "verdict": "확정",
-    "note": "12월 가습기 위생 주제와 이어서 쓰기 좋음.",
-    "target": "사무실·요양시설·어린이집",
-    "keywords": "레지오넬라, 가습기, 폰티악열",
-    "season_note": "1월 → 8월 이동: 1월(가습기)보다 레지오넬라 집단발생이 많은 여름~초가을(질병관리청 레지오넬라증 페이지의 '집단발생은 여름~초가을')에 맞음. 가습기 위생은 12월 주제가 이미 다룸."
+    "note": "기존 koreascience 링크 대신 같은 논문의 DOI 주소로 교체(열림 확인, 인용문 일치). 순천향대 ScholarWorks(https://scholarworks.bwise.kr/sch/handle/2021.sw.sch/3477)에서도 같은 초록 확인. 공개 페이지는 영문 초록 중심. 측정은 여름·가을·겨울 6개월이며 겨울만의 값이 아님. 대만·이탈리아 연구는 결핵·코로나19 사례로, CO₂ 자체가 병을 일으킨다는 뜻이 아니라 환기 상태의 지표. 이탈리아 수치는 관찰연구의 상대위험. 미국 실험은 22명 대상이며 환기량은 그대로 두고 CO₂만 넣은 조건. 2025~2026년 국내 교실 자료는 이번 조사에서 찾지 못함. / 초록(PubMed) 기준. 1인 기숙사 방에서 14명(1차)·16명(2차)을 대상으로 1주씩 비교한 소규모 연구. 2차 실험은 환기팬 사용(2,395ppm vs 835ppm). 다음 날 집중력은 자료끼리 다름: 덴마크 2016년 연구는 개선, 2023년 29개 침실 연구는 인지능력 차이 없음. 수면 개선은 CO₂만의 효과가 아니라 환기 전체(온도·습도·냄새 포함)의 결과로 볼 것. 네덜란드 연구의 \"열림\"은 창문 또는 방문. 65세 이상 연구는 27·30℃ 여름 조건의 실험실 침실.",
+    "target": "학교·학원·스터디카페 운영자, 가정, 어린이집, 기숙사·숙박시설",
+    "keywords": "교실 이산화탄소, 환기, 학원 공기질, 침실 환기, 이산화탄소, 수면, 겨울 실내 공기"
   },
   {
     "id": "2601-condensation",
     "month": 1,
     "month_reason": "실내외 기온차가 가장 큰 시기",
-    "product": "disinfect",
-    "topic": "실내외 온도 차가 15도를 넘으면 창에 물방울이 맺힌다",
-    "keypoint": "결로 조건: 실내외 온도 차이가 15도 이상이거나 내부 습도가 상당히 높으면 결로가 생김",
-    "evidence": "특허청, 정책브리핑 「결로방지 위한 실내 습도 관리 꿀팁」, 2021.01.06",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148882240",
-    "quote": "실내, 외 온도 차이가 15도 이상이거나 내부 습도가 상당히 높을 경우에 물방울이 맺혀 습기가 차는 것이죠!",
+    "product": "dehumid",
+    "product_reason": "결로·습기 주제라 제습제로 연결(옷장·수납공간용, 창문 결로 자체를 막는 제품은 아님)",
+    "topic": "실내외 온도 차 15도부터 결로 주의, 아파트 하자 판정의 9.9%도 결로",
+    "prev_topic": "실내외 온도 차가 15도를 넘으면 창에 물방울이 맺힌다",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "결로 조건: 실내외 온도 차이가 15도 이상이거나 내부 습도가 상당히 높으면 결로가 생김",
+        "source": "특허청, 정책브리핑 「결로방지 위한 실내 습도 관리 꿀팁」, 2021.01.06",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148882240",
+        "quote": "실내, 외 온도 차이가 15도 이상이거나 내부 습도가 상당히 높을 경우에 물방울이 맺혀 습기가 차는 것이죠!"
+      },
+      {
+        "type": "현황",
+        "point": "2021년부터 2026년 2월까지 공동주택 하자심사에서 실제 하자로 판정된 유형 가운데 결로가 9.9%로, 기능 불량·들뜸·균열에 이어 네 번째이며 누수(7.6%)보다 많음.",
+        "source": "뉴시스(국토교통부 발표), 「하자 많은 20대 건설사 공개…」, 2026.03.29",
+        "link": "https://www.newsis.com/view/NISX20260329_0003568081",
+        "quote": "균열(11.1%), 결로(9.9%), 누수(7.6%)"
+      },
+      {
+        "type": "사례",
+        "point": "2025년 10월 하자 판정 누적 1위 건설사는 5년간 1,413건 중 90% 이상이 2개 단지의 창틀(샤시) 결로 하자였고 보수를 마쳤다고 설명.",
+        "source": "매일신문, 「공동주택 하자 최다 건설사…」(건설사명 생략), 2025.10.20",
+        "link": "https://www.imaeil.com/page/view/2025102008184143219",
+        "quote": "90% 이상이 … 2개 단지에서 2023년 이전 샤시결로 하자에서 발생"
+      },
+      {
+        "type": "연구",
+        "point": "누수·결로 주택의 공기 중 곰팡이는 566CFU/㎥로 일반주택(378CFU/㎥)의 약 1.5배. 기준(500CFU/㎥) 초과 비율은 누수·결로 주택 45%, 일반주택 20%.",
+        "source": "국립환경과학원 외, 「DNA 기반 곰팡이 평가기법을 활용한 주택의 실내 곰팡이 노출수준 평가」, 한국산업보건학회지 28(4):382-392, 2018",
+        "link": "https://koreascience.kr/article/JAKO201810537994976.pdf",
+        "quote": "기준농도(500 CFU/㎥)를 초과하는 주택 또한 침수주택 55%, 누수/결로 45%, 일반주택 20% 순"
+      }
+    ],
     "verdict": "확정",
+    "note": "15도는 정책브리핑 카드의 간이 기준이며, 원문은 ‘15도 이상이거나 내부 습도가 상당히 높을 경우’이고 창문이라고 특정하지 않음. 실제 결로는 실내 습도와 표면 온도로 정해짐. 건설사·단지 이름은 콘텐츠에 쓰지 말 것(인용문에서는 … 로 생략함). 누수·결로 주택과 일반주택의 농도 차는 통계적으로 유의하지 않았음(P=0.056). 1.5배는 566÷378 계산값.",
     "target": "가정, 공동주택 관리자",
     "keywords": "결로, 겨울 곰팡이, 창문 물방울"
   },
@@ -94,62 +293,122 @@
     "id": "2601-flu-peak",
     "month": 1,
     "month_reason": "독감이 연말~연초에 정점을 찍는 패턴",
-    "product": "disinfect",
-    "topic": "독감은 연말 52주차 전후에 가장 많다",
-    "keypoint": "독감 정점 시기: 2023-2024절기 52주차 73.9명(외래환자 1,000명당)으로 최고, 2022-2023절기는 49주차 약 61.3명·52주차 약 60.7명으로 급증 후 감소",
-    "evidence": "질병관리청 「인플루엔자」 정책정보 페이지, 최종검토일 2026.01.05",
-    "link": "https://www.kdca.go.kr/kdca/3495/subview.do",
-    "quote": "2023-2024절기에는 52주차에 73.9명으로 가장 높은 발생률을 기록했으며 이후 감소하였다. / 2022-2023절기에는 49주차에 약 61.3명, 52주차에 약 60.7명으로 환자 수가 급증한 후 빠르게 감소하였다.",
+    "product": "virus",
+    "product_reason": "독감 유행 시기·전염기간 주제라 바이러스 관리 서비스로 연결",
+    "topic": "독감 정점은 해마다 다르고, 전염은 증상 하루 전부터 시작된다",
+    "merged": [
+      {
+        "id": "2601-flu-peak",
+        "topic": "독감 정점은 해마다 다르다: 지난 절기는 11월, 그 전 절기는 1월 첫 주"
+      },
+      {
+        "id": "2601b-flu-presymptom",
+        "topic": "독감은 증상 하루 전부터 옮기지만, 바이러스 배출은 발병 첫 2~3일에 몰린다"
+      }
+    ],
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "질병관리청 절기별 그래프 설명(2019-2020~2024-2025절기): 최근 절기일수록 정점이 뚜렷하고 환자가 겨울철 49~2주차에 집중됨",
+        "source": "질병관리청 「인플루엔자」 정책정보 페이지, 최종검토일 2026.01.05",
+        "link": "https://www.kdca.go.kr/kdca/3495/subview.do",
+        "quote": "그래프 전체적으로 최근 절기일수록 환자 발생 정점이 뚜렷하게 형성되고 있으며, 겨울철(49~2주차)에 집중적으로 발생하는 특징이 나타난다."
+      },
+      {
+        "type": "현황",
+        "point": "절기별 정점 주차가 매번 다름: 2025-2026절기 47주차 70.9명, 2024-2025절기 1주차 99.8명, 2023-2024절기 49주차 61.3명, 2022-2023절기 53주차 60.7명(외래환자 1,000명당)",
+        "source": "질병관리청 보도자료 「2026-2027절기 인플루엔자 유행주의보 발령」 붙임1 절기별 유행주의보 발령 및 해제 현황, 2026.09.11",
+        "link": "https://www.kdca.go.kr/bbs/kdca/42/309662/download.do",
+        "quote": "70.9(47주) 52.6(6주)\n99.8(1주) 21.6(15주)\n61.3(49주)\n60.7(53주) 25.7(20, 21주)"
+      },
+      {
+        "type": "현황",
+        "point": "2025-2026절기는 겨울과 봄 두 번 유행했고, 시작과 정점이 전년보다 약 1~2개월 빨랐음. 유행주의보는 2025.10.17~2026.5.14 31주간",
+        "source": "질병관리청 보도참고자료 「2025-2026절기 인플루엔자 유행주의보 해제」, 2026.05.15",
+        "link": "https://www.kdca.go.kr/bbs/kdca/41/311082/artclView.do",
+        "quote": "이번 절기 인플루엔자 유행은 겨울철과 봄철 두 번의 유행을 보이는 연례적인 유행 양상을 보였고, 유행의 시작과 정점은 전년 대비 약 1~2개월 빨랐으며, 전체 유행 기간은 전년보다 5주 길게 유지되었다"
+      },
+      {
+        "type": "현황",
+        "point": "2026-2027절기는 47주차(11.15~11.21) 기준 외래환자 1,000명당 41.1명으로 5주 연속 증가 중이며 아직 정점이 확인되지 않음",
+        "source": "질병관리청 「2026년 감염병 표본감시 주간소식지 47주차」, 2026.11.25 (2026.11.27 수정)",
+        "link": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsSn=1010&q_bbsDocNo=20261125170119381&q_clsfNo=2",
+        "quote": "의원급 의료기관의 외래환자 1,000명당 인플루엔자 의사환자(ILI) 수는 41.1명으로, 최근 5주 연속 증가"
+      },
+      {
+        "type": "기존",
+        "point": "전염기간: 인플루엔자는 증상이 시작되기 1일 전부터 발병 후 5~7일까지 전염력이 있고, 소아·면역저하자는 바이러스 배출이 10일 이상 가는 경우도 있음",
+        "source": "질병관리청 「인플루엔자」 정책정보 페이지(잠복기 및 전염기간), 최종검토일 2026.01.05",
+        "link": "https://www.kdca.go.kr/kdca/3495/subview.do",
+        "quote": "1~4일(평균 2일) 증상시작 1일 전부터 발병 후 5~7일까지 * 단, 소아나 면역저하자에서는 바이러스 배출기간이 10일 이상의 경우도 발생"
+      },
+      {
+        "type": "연구",
+        "point": "2008년 홍콩 지역사회 추적 조사: 전염력 중 증상 전에 해당하는 몫은 1~8%로 추정되고, 바이러스 배출은 대부분 발병 후 첫 2~3일에 몰림",
+        "source": "Lau LL 외, 「Viral shedding and clinical illness in naturally acquired influenza virus infections」, Journal of Infectious Diseases, 2010.05 (홍콩)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3060408",
+        "quote": "Most viral shedding occurred during the first 2-3 days after illness onset, and we estimated that 1%-8% of infectiousness occurs prior to illness onset."
+      },
+      {
+        "type": "연구",
+        "point": "건강한 자원자 1,280명을 다룬 감염 실험 56건 종합: 바이러스 배출은 노출 후 0.5~1일 사이 급증해 2일째 정점, 평균 4.8일 지속. 감염자 중 증상이 나타난 비율은 66.9%",
+        "source": "Carrat F 외, 「Time lines of infection and disease in human influenza: a review of volunteer challenge studies」, American Journal of Epidemiology, 2008.04 (프랑스 등)",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/18230677/",
+        "quote": "Viral shedding increased sharply between 0.5 and 1 day after challenge and consistently peaked on day 2.\nThe frequency of symptomatic infection was 66.9% (95% confidence interval: 58.3, 74.5)."
+      },
+      {
+        "type": "연구",
+        "point": "2017~2020년 가구 내 전파 연구: 증상이 있던 가족 접촉자 105명 중 63명은 증상 전 배출량이 전체의 10% 미만. 5세 미만은 배출 정점이 더 높고 기간도 더 긺",
+        "source": "Morris SE 외, 「Influenza virus shedding and symptoms: Dynamics and implications from a multiseason household transmission study」, PNAS Nexus, 2024.09 (미국)",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/39246667/",
+        "quote": "On average, children <5 years experienced greater peak shedding, longer durations of shedding, and elevated ILI symptom scores compared with other age groups.\nMost individuals (63/105) shed <10% of their total shed virus before symptom onset"
+      }
+    ],
     "verdict": "확정",
+    "note": "기존 근거 수치 오류: 질병청 정책정보 페이지의 그래프 설명은 2023-2024절기 정점을 52주 73.9명, 2022-2023절기를 49주 61.3명·52주 60.7명으로 적었으나, 질병청 2026.09.11 보도자료 표에서는 61.3명(49주)이 2023-2024절기, 60.7명(53주)이 2022-2023절기임. 페이지 설명의 절기 표기가 어긋난 것으로 보여 73.9명은 쓰지 않음. 최근 네 절기 정점이 47주·49주·53주·1주로 흩어져 있어 \"52주차 전후에 가장 많다\"는 제목을 변경. 2026-2027절기는 표본감시 의원이 300곳에서 800곳으로 늘어 이전 절기와 수치를 단순 비교하지 않는 것이 안전. 1월 발행 전 최신 주차로 갱신. / 증상 전 전파는 가능하지만 전체 전염력에서 차지하는 몫은 작다는 연구가 많아, \"증상 전에 주로 옮긴다\"로 쓰지 말 것. 실험 감염은 건강한 성인 대상이라 소아·고령자와 다를 수 있음. 전염기간만 다루고 절기별 정점 수치는 2601-flu-peak에서 사용.",
     "target": "사무실·학원·다중이용시설",
-    "keywords": "독감 정점, 인플루엔자, 연말연시"
-  },
-  {
-    "id": "2601-hand-bacteria",
-    "month": 1,
-    "month_reason": "노로·독감 동시 유행기",
-    "product": "handwash",
-    "topic": "손을 안 씻으면 세균 64마리가 3시간 뒤 26만 마리",
-    "keypoint": "손 세균 증식: 손을 씻지 않으면 세균 수가 1시간 64마리에서 3시간 뒤 약 26만 마리로 늘어남",
-    "evidence": "질병관리본부, 정책브리핑 「감염병 50∼70% 손씻기만으로 충분히 예방」, 2014.07.11",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148781222",
-    "quote": "참고로 손을 씻지 않을 경우 세균 수는 1시간 64마리에서 3시간이 경과하면 약 26만마리로 늘어난다.",
-    "verdict": "확정",
-    "note": "2014년 자료, 원 실험 출처는 기사에 없음.",
-    "target": "외식업장, 어린이집, 공용 화장실 관리자",
-    "keywords": "손씻기, 손 세균, 손세정기",
-    "season_fit": false,
-    "season_note": "손 세균 증식 수치는 계절과 무관한 상시 정보. 원문도 '전국민 손씻기 운동'(7월) 기사."
+    "keywords": "독감 정점, 인플루엔자, 연말연시, 독감, 전염기간, 증상 전 전파"
   },
   {
     "id": "2601-perfringens-winter",
     "month": 1,
     "month_reason": "겨울 곰국·찜 등 대량 조리 음식 보관",
     "product": "food",
-    "topic": "끓인 국도 안심 못 한다, 겨울철 퍼프린젠스 식중독",
-    "keypoint": "퍼프린젠스 보관 수칙: 최근 5년('16~'20) 봄·가을에 많지만 겨울에도 발생, 따뜻한 음식은 60℃ 이상·찬 음식은 5℃ 이하 보관, 육류는 중심 75℃ 1분 이상",
-    "evidence": "식품의약품안전처, 정책브리핑 「추운 겨울철에도 ‘퍼프린젠스 식중독’ 주의하세요~」, 2022.01.25",
-    "link": "https://www.korea.kr/news/healthView.do?newsId=148898476",
-    "quote": "최근 5년간(’16~’20) 계절별 퍼프린젠스 식중독 발생 현황에 따르면 일반적으로 봄철과 가을철에 많이 발생한다. / 따뜻하게 먹는 음식은 60℃ 이상, 차갑게 먹는 음식은 5℃ 이하에서 보관",
+    "topic": "퍼프린젠스는 겨울에도 온다, 미국은 11·12월 최다",
+    "prev_topic": "끓인 국도 안심 못 한다, 겨울철 퍼프린젠스 식중독",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "퍼프린젠스 보관 수칙: 최근 5년('16~'20) 봄·가을에 많지만 겨울에도 발생, 따뜻한 음식은 60℃ 이상·찬 음식은 5℃ 이하 보관, 육류는 중심 75℃ 1분 이상",
+        "source": "식품의약품안전처, 정책브리핑 「추운 겨울철에도 ‘퍼프린젠스 식중독’ 주의하세요~」, 2022.01.25",
+        "link": "https://www.korea.kr/news/healthView.do?newsId=148898476",
+        "quote": "최근 5년간(’16~’20) 계절별 퍼프린젠스 식중독 발생 현황에 따르면 일반적으로 봄철과 가을철에 많이 발생한다.\n따뜻하게 먹는 음식은 60℃ 이상, 차갑게 먹는 음식은 5℃ 이하에서 보관"
+      },
+      {
+        "type": "연구",
+        "point": "미국에서 1998~2010년 확인된 퍼프린젠스 집단발생은 289건, 환자 15,208명. 연중 발생했지만 11월과 12월에 가장 많았다.",
+        "source": "Grass·Gould·Mahon(미국 CDC), 「Epidemiology of foodborne disease outbreaks caused by Clostridium perfringens, United States, 1998–2010」, Foodborne Pathogens and Disease, 2013",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4595929",
+        "quote": "Outbreaks occurred year round, with the largest number in November and December."
+      },
+      {
+        "type": "연구",
+        "point": "미국 실험에서 돼지고기 분쇄육을 54.4℃에서 7.2℃까지 20시간에 걸쳐 천천히 식히자 퍼프린젠스균이 2.8 log CFU/g 늘었다.",
+        "source": "Márquez González(미국 텍사스 A&M대), 퍼프린젠스 아포의 내열성·냉각 중 증식에 관한 학위논문, 2008",
+        "link": "https://tdl-ir.tdl.org/items/e5ddf0bf-c84e-40cf-98bf-6b3a09f8650c",
+        "quote": "Temperature abuse during cooling of GP resulted in 2.8 log CFU/g increase of C.\nperfringens counts."
+      },
+      {
+        "type": "현황",
+        "point": "2025년 국내 퍼프린젠스 집단발생은 17건·928명으로 2024년 15건·554명보다 건수와 환자가 모두 늘었다(잠정).",
+        "source": "질병관리청, 「2025년도 감염병 역학조사 연보」, 2026(발행일 미표기)",
+        "link": "https://www.kdca.go.kr/bbs/kdca/55/308296/download.do",
+        "quote": "클로스트리듐 퍼프린젠스 17 928 15 554"
+      }
+    ],
     "verdict": "확정",
+    "note": "국내 식약처 집계는 봄·가을에 많고 겨울은 여름보다 많은 정도다. 11·12월 최다는 미국 1998~2010년 자료이므로 국내 통계처럼 쓰지 않는다. 냉각 실험은 아포를 접종한 돼지고기 분쇄육의 실험실 결과. 2.8 log는 약 630배(환산값). 2025년 집계는 질병관리청 17건·928명, 식약처 16건·953명으로 다르다(집계 체계 차이).",
     "target": "음식점·단체급식소",
     "keywords": "퍼프린젠스, 대량조리, 겨울 식중독"
-  },
-  {
-    "id": "2601-roach-breed",
-    "month": 1,
-    "month_reason": "난방으로 따뜻한 실내에서 겨울에도 번식",
-    "product": "pest",
-    "topic": "바퀴벌레 암컷 한 마리가 1년에 수백 마리로",
-    "keypoint": "바퀴 번식력: 암컷 한 마리가 알을 40개 이상 낳고 1년에 수백 마리로 늘어날 수 있으며, 얇은 몸으로 작은 틈새에 숨어 발견이 어려움",
-    "evidence": "서울특별시 감염병관리과 「[바퀴벌레 편] 더욱 안전하고 청결한 시설만들기」(수정일 2026.07.23)",
-    "link": "https://news.seoul.go.kr/welfare/archives/567139",
-    "quote": "번식력 : 암컷 한 마리가 40개 이상의 알을 낳으며, 1년에 수백 마리로 증식할 수 있습니다.",
-    "verdict": "확정",
-    "note": "원 발행일 표기 없음(수정일만 있음).",
-    "target": "음식점·급식소·공동주택",
-    "keywords": "바퀴벌레, 겨울 해충, 해충방제",
-    "season_fit": false,
-    "season_note": "바퀴 번식력은 연중 정보이고 원문에 계절 언급 없음. 여름 해충 주제로 쓰려면 별도 계절 근거 필요."
   }
 ]

@@ -4,12 +4,47 @@
     "month": 11,
     "month_reason": "신증후군출혈열 정점",
     "product": "pest",
-    "topic": "신증후군출혈열, 2024년 373명",
-    "keypoint": "신증후군출혈열 현황: 2024년 373명 신고, 전남·충남·전북·경남·경기 순",
-    "evidence": "질병관리청 국가건강정보포털 「신증후군출혈열(한타바이러스감염증)」(업데이트 2026.04.15)",
-    "link": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5279",
-    "quote": "2024년 환자수는 373명이 신고되었으며, 지역별로 전남, 충남, 전북, 경남, 경기 순으로 많이 발생하였습니다.",
+    "topic": "신증후군출혈열, 2025년 환자는 230명으로 줄었지만 사망은 3명 그대로",
+    "prev_topic": "신증후군출혈열, 2024년 373명",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "신증후군출혈열 현황: 2024년 373명 신고, 전남·충남·전북·경남·경기 순",
+        "source": "질병관리청 국가건강정보포털 「신증후군출혈열(한타바이러스감염증)」(업데이트 2026.04.15)",
+        "link": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5279",
+        "quote": "2024년 환자수는 373명이 신고되었으며, 지역별로 전남, 충남, 전북, 경남, 경기 순으로 많이 발생하였습니다."
+      },
+      {
+        "type": "현황",
+        "point": "2025년 신증후군출혈열 환자는 230명으로 2024년(373명)보다 38.3% 줄었지만 사망자는 3명으로 같았음",
+        "source": "디지털데일리(질병관리청 「2025 감염병 신고 현황 연보」 인용), 2026.10.03",
+        "link": "https://www.ddaily.co.kr/page/view/2026100211282276335",
+        "quote": "같은 기간 사망자는 3명으로 전년과 같았다."
+      },
+      {
+        "type": "현황",
+        "point": "2015~2024년 연간 환자 수는 270명(2020년)에서 631명(2017년) 사이를 오르내림",
+        "source": "질병관리청 「설치류매개감염병관리」 정책정보 페이지",
+        "link": "https://www.kdca.go.kr/kdca/3397/subview.do",
+        "quote": "신증후군출혈열 384 575 631 433 399 270 310 302 452 373"
+      },
+      {
+        "type": "연구",
+        "point": "2001~2017년 국내 환자 7,048명 분석에서 70세 이상 비율이 16.4%에서 43.9%로 증가",
+        "source": "Park 외(한국), BMC Infectious Diseases 19:153, 2019.02.13",
+        "link": "https://link.springer.com/article/10.1186/s12879-019-3794-9",
+        "quote": "the proportion of patients aged ≥70 years increased gradually from 16.4% in 2001 to 43.9% in 2017."
+      },
+      {
+        "type": "연구",
+        "point": "국내 환자의 75% 이상이 10~12월 유행기에 발생. 서울바이러스 감염은 계절을 덜 탐",
+        "source": "Song 외(고려대·한국), Journal of Korean Medical Science 21(4), 2006",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2729880/",
+        "quote": "The majority of cases (more than 75% of patients) occur during the major epidemic period. Seoul virus infection is less seasonal in occurrence."
+      }
+    ],
     "verdict": "확정",
+    "note": "2025년 수치는 연보를 인용한 기사 기준. 연보 원문은 열지 못함.",
     "target": "농촌 시설·창고",
     "keywords": "신증후군출혈열 통계"
   },
@@ -18,140 +53,221 @@
     "month": 11,
     "month_reason": "노로바이러스 유행 시작",
     "product": "handwash",
-    "topic": "노로바이러스, 감염 1~2일 만에 구토·설사",
-    "keypoint": "노로 증상: 감염 1~2일 안에 구토·설사, 복통·오한·발열·메스꺼움·근육통 동반 가능",
-    "evidence": "질병관리청 국가건강정보포털 이달의 건강정보 「겨울철 노로바이러스 감염, 개인위생부터 철저히!」, 2024.12",
-    "link": "https://health.kdca.go.kr/healthinfo/biz/health/ntcnInfo/healthSourc/thtimtCntnts/thtimtCntntsView.do?thtimt_cntnts_sn=80",
-    "quote": "감염 1~2일 안에 구토와 설사를 하고, 복통, 오한, 발열, 메스꺼움, 근육통이 있을 수 있습니다.",
+    "topic": "노로바이러스, 감염 실험 16명 중 7명은 증상 전부터 배출했고, 배출은 중앙값 28일 이어졌다",
+    "merged": [
+      {
+        "id": "2611-noro-start",
+        "topic": "노로 감염 실험, 16명 중 7명은 증상이 나타나기 전부터 바이러스를 배출했다"
+      },
+      {
+        "id": "2611-noro-dehyd",
+        "topic": "노로 증상은 1~2일, 대변 속 바이러스 배출은 중앙값 28일"
+      }
+    ],
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "노로 증상: 감염 1~2일 안에 구토·설사, 복통·오한·발열·메스꺼움·근육통 동반 가능",
+        "source": "질병관리청 국가건강정보포털 이달의 건강정보 「겨울철 노로바이러스 감염, 개인위생부터 철저히!」, 2024.12",
+        "link": "https://health.kdca.go.kr/healthinfo/biz/health/ntcnInfo/healthSourc/thtimtCntnts/thtimtCntntsView.do?thtimt_cntnts_sn=80",
+        "quote": "감염 1~2일 안에 구토와 설사를 하고, 복통, 오한, 발열, 메스꺼움, 근육통이 있을 수 있습니다."
+      },
+      {
+        "type": "연구",
+        "point": "노로 잠복기의 중앙값은 1.2일(95% 신뢰구간 1.1~1.2일). 로타(2.0일)나 사포(1.7일)보다 짧음. 발표 문헌을 모아 분석한 결과.",
+        "source": "Lee RM 외(미국), 「Incubation periods of viral gastroenteritis: a systematic review」, BMC Infectious Diseases 13:446, 2013 (미국)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3849296",
+        "quote": "1.2 days (95% CI 1.1-1.2 days) for norovirus genogroups I and II, 1.7 days (95% CI 1.5-1.8 days) for sapovirus, and 2.0 days (95% CI 1.4-2.4 days) for rotavirus"
+      },
+      {
+        "type": "연구",
+        "point": "성인 16명 감염 실험에서 7명은 증상이 시작되기 3~14시간 전 대변에서 이미 바이러스가 검출됨.",
+        "source": "Atmar RL 외(미국 베일러의대 등), 「Norwalk Virus Shedding after Experimental Human Infection」, Emerging Infectious Diseases 14(10), 2008.10 (미국)",
+        "link": "https://wwwnc.cdc.gov/eid/article/14/10/08-0117_article",
+        "quote": "Norwalk virus was detected in fecal samples of 7 participants 3–14 hours before onset of any clinical signs or symptoms."
+      },
+      {
+        "type": "현황",
+        "point": "2025년 11월 23~29일(48주) 노로 환자는 127명으로 전년 같은 기간(80명)보다 58.8% 많았고 4주 연속 증가.",
+        "source": "세계일보(질병관리청 표본감시 인용), 「겨울마다 찾아오는 공포…이 바이러스 환자 59% 늘었다」, 2025.12.08",
+        "link": "https://www.segye.com/newsView/20251208515072",
+        "quote": "지난해 같은 기간(11월 5주·80명)보다 58.8% 증가한 것으로 나타났다"
+      },
+      {
+        "type": "기존",
+        "point": "노로 회복: 대부분 2~3일이면 회복되지만 구토·설사로 인한 탈수 주의",
+        "source": "질병관리청 국가건강정보포털 이달의 건강정보 「겨울철 노로바이러스 감염, 개인위생부터 철저히!」, 2024.12",
+        "link": "https://health.kdca.go.kr/healthinfo/biz/health/ntcnInfo/healthSourc/thtimtCntnts/thtimtCntntsView.do?thtimt_cntnts_sn=80",
+        "quote": "대부분 2~3일이 지나면 자연스럽게 회복되지만, 구토와 설사로 인한 탈수 증상에 주의해야 합니다."
+      },
+      {
+        "type": "연구",
+        "point": "감염 실험에서 증상은 1~2일로 끝났지만 바이러스 배출은 중앙값 28일(13~56일) 이어짐. 16명 중 11명(69%)은 증상이 사라진 뒤에 대변 속 농도가 가장 높았음.",
+        "source": "Atmar RL 외(미국 베일러의대 등), 「Norwalk Virus Shedding after Experimental Human Infection」, Emerging Infectious Diseases 14(10), 2008.10 (미국)",
+        "link": "https://wwwnc.cdc.gov/eid/article/14/10/08-0117_article",
+        "quote": "The highest fecal concentrations of virus were detected in 11 (69%) participants after their clinical signs had resolved.\nlasted a median of 28 days after inoculation (range 13–56 days)"
+      },
+      {
+        "type": "연구",
+        "point": "미국 요양시설 308곳의 노로 유행 407건 분석에서 유행 기간의 전체 입원율은 1.09배, 사망률은 1.11배(계절 보정). 사망 증가는 유행 첫 주에 집중.",
+        "source": "Trivedi TK 외(미국 CDC), 「Hospitalizations and mortality associated with norovirus outbreaks in nursing homes, 2009-2010」, JAMA 308(16), 2012.10 (미국)",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/23079758/",
+        "quote": "The cohort consisted of 308 nursing homes that reported 407 norovirus outbreaks to NORS.\n(seasonally adjusted RR, 1.11; 95% CI, 1.05-1.18)"
+      },
+      {
+        "type": "연구",
+        "point": "미국 고령층의 노로 질병 부담은 연간 환자 370만 명, 입원 3만9천 명, 사망 960명으로 추정.",
+        "source": "Cardemil CV, Parashar UD, Hall AJ(미국 CDC), 「Norovirus Infection in Older Adults」, 2017.09.12 온라인 (미국)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6546097",
+        "quote": "In older adults, it is responsible for an estimated 3.7 million illnesses; 320,000 outpatient visits; 69,000 emergency department visits; 39,000 hospitalizations; and 960 deaths annually in the United States."
+      },
+      {
+        "type": "현황",
+        "point": "노로는 감염 후 면역이 유지되는 기간이 최대 18개월 정도로 짧아 한 번 앓았어도 다시 걸릴 수 있음.",
+        "source": "질병관리청, 보도참고자료 「동절기 장관감염증 환자 증가 올바른 손씻기 등 예방수칙 준수 필요」, 2025.02.10",
+        "link": "https://www.kdca.go.kr/bbs/kdca/42/240111/download.do",
+        "quote": "감염 후 면역을 유지하는 기간이 최대 18개월 정도로 짧아 과거에 노로바이러스감염증에 걸렸더라도 다시 재감염될 수 있어"
+      }
+    ],
     "verdict": "확정",
-    "target": "외식업장·어린이집",
-    "keywords": "노로바이러스, 겨울 시작"
-  },
-  {
-    "id": "2611-noro-dehyd",
-    "month": 11,
-    "month_reason": "노로 유행 초기",
-    "product": "handwash",
-    "topic": "노로, 2~3일이면 낫지만 탈수가 문제",
-    "keypoint": "노로 회복: 대부분 2~3일이면 회복되지만 구토·설사로 인한 탈수 주의",
-    "evidence": "질병관리청 국가건강정보포털 이달의 건강정보 「겨울철 노로바이러스 감염, 개인위생부터 철저히!」, 2024.12",
-    "link": "https://health.kdca.go.kr/healthinfo/biz/health/ntcnInfo/healthSourc/thtimtCntnts/thtimtCntntsView.do?thtimt_cntnts_sn=80",
-    "quote": "대부분 2~3일이 지나면 자연스럽게 회복되지만, 구토와 설사로 인한 탈수 증상에 주의해야 합니다.",
-    "verdict": "확정",
-    "target": "어린이집·요양시설",
-    "keywords": "노로바이러스, 탈수"
+    "note": "증상 전 배출은 성인 16명에게 노워크바이러스를 접종한 실험의 유전자 검사(RT-PCR) 결과로, 검출이 곧 전염력을 뜻하지는 않음. 세계일보 수치는 2025년 48주. 2026년 11월 주차별 환자 수는 발행 직전 질병관리청 표본감시 주간소식지로 갱신 권장. / 28일은 감염 실험에서 접종 후 유전자(RT-PCR)가 검출된 기간(13~56일)이며 그 기간 내내 전염된다는 뜻은 아님. 항원 검사로는 중앙값 7일. 요양시설 연구는 미국 자료이고 모든 원인 입원·사망의 동반 증가를 본 관찰연구라 탈수나 노로가 직접 원인이라고 쓰지 않음. 면역 18개월은 “최대 18개월 정도”로 표기.",
+    "target": "외식업장·어린이집, 어린이집·요양시설",
+    "keywords": "노로바이러스, 겨울 시작, 탈수"
   },
   {
     "id": "2611-bedbug-molit",
     "month": 11,
     "month_reason": "빈대가 이슈가 됐던 늦가을(2023)",
-    "product": "bedbug",
-    "topic": "빈대 출현에 역사 청소를 주 2회로 늘렸다",
-    "keypoint": "교통시설 빈대 대응: 국토교통부가 11.13~12.8 4주간 빈대 집중 점검·방역, 역사 청소 주 1회에서 주 2회 추가",
-    "evidence": "국토교통부, 정책브리핑 「혹시 빈대를 발견했다면?」, 2023.11.20",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148922795",
-    "quote": "11.13(월)~12.8.(금) 4주간 빈대 집중 점검 및 방역 실시합니다. / 주 1회 실시 역사 청소 → 주 2회 추가 실시",
+    "product": "bedbug_check",
+    "product_reason": "빈대 점검 결과를 다룬 주제라 빈대 진단으로 연결",
+    "topic": "빈대 집중 점검 4주, 14만여 시설에서 36건 확인",
+    "prev_topic": "빈대 출현에 역사 청소를 주 2회로 늘렸다",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "교통시설 빈대 대응: 국토교통부가 11.13~12.8 4주간 빈대 집중 점검·방역, 역사 청소 주 1회에서 주 2회 추가",
+        "source": "국토교통부, 정책브리핑 「혹시 빈대를 발견했다면?」, 2023.11.20",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148922795",
+        "quote": "11.13(월)~12.8.(금) 4주간 빈대 집중 점검 및 방역 실시합니다.\n주 1회 실시 역사 청소 → 주 2회 추가 실시"
+      },
+      {
+        "type": "현황",
+        "point": "4주 집중 점검 결과 전국 14만여 시설 중 98.3%를 점검해 빈대 발생 36건을 확인하고 방제",
+        "source": "이투데이(정부합동대응회의 결과), 2023.12.12",
+        "link": "https://www.etoday.co.kr/news/view/2311141",
+        "quote": "98.3% 점검을 완료했고 총 36건의 발생사례 확인"
+      },
+      {
+        "type": "사례",
+        "point": "2023년 11월 초까지 코레일 7건, 서울교통공사 3건의 빈대 민원이 있었지만 현장 확인에서 빈대는 발견되지 않음",
+        "source": "서울신문, 2023.11.07",
+        "link": "https://m.seoul.co.kr/news/2023/11/07/20231107500212",
+        "quote": "현장 확인 결과 실제로 빈대는 발견되지 않았으며"
+      },
+      {
+        "type": "현황",
+        "point": "서울교통공사는 3호선 직물 의자 340칸 중 220칸을 2024년 약 30억 원을 들여 강화플라스틱으로 바꾸기로 하고, 나머지 직물 의자 1,220여 칸은 2029년까지 교체 예정",
+        "source": "서울교통공사, 「서울 지하철 3호선 전동차, 내년까지 직물형 의자 강화플라스틱으로 교체」(수정일 2024.08.09)",
+        "link": "https://news.seoul.go.kr/traffic/archives/512740",
+        "quote": "나머지 1,220여 칸의 직물 소재 의자는 신조전동차 교체계획 등에 따라 점진적으로 ’29년까지 모두 교체될 예정이다."
+      }
+    ],
     "verdict": "확정",
+    "note": "2023년 대응 사례. 36건은 집중 점검 대상 시설에서 나온 건수로 전체 신고·발생 건수와 다름(12월 4~10일 한 주 발생은 47건). 의자 교체는 2024년 계획이며 완료 여부는 확인하지 못함. 2025~2026년 빈대 신고 통계는 찾지 못함.",
     "target": "대중교통·숙박시설 관리자",
-    "keywords": "빈대, 교통시설",
-    "note": "2023년 대응 사례."
-  },
-  {
-    "id": "2611-bedbug-months",
-    "month": 11,
-    "month_reason": "겨울 실내 빈대",
-    "product": "bedbug",
-    "topic": "빈대는 피를 먹지 않고도 몇 달을 산다",
-    "keypoint": "빈대 생존: 피를 먹지 않고도 몇 달 동안 살 수 있음, 암수 모두 1주일에 1~2회 흡혈",
-    "evidence": "질병관리청 「빈대 정보집 제2판」, 2023.11",
-    "link": "https://www.kdca.go.kr/bbs/kdca/49/246745/download.do",
-    "quote": "",
-    "verdict": "확인 필요",
-    "target": "숙박업소·고시원",
-    "keywords": "빈대 생존",
-    "note": "PDF 원문을 이 환경에서 열지 못함. 검색 요약에서만 확인.",
-    "season_fit": false,
-    "season_note": "빈대 생존 기간은 계절과 무관한 생태 정보."
+    "keywords": "빈대, 교통시설"
   },
   {
     "id": "2611-winter-mosq",
     "month": 11,
     "month_reason": "겨울에도 아파트에 모기",
-    "product": "pest",
-    "topic": "겨울 아파트 모기는 빨간집모기·지하집모기",
-    "keypoint": "겨울 모기: 겨울철 아파트에서 보이는 모기는 빨간집모기와 지하집모기(정화조·지하 공간)",
-    "evidence": "질병관리본부, 정책브리핑 「“지카 바이러스 예방, 고인물 제거가 가장 효과적”」, 2016.02.17",
-    "link": "https://www.korea.kr/news/issueQAView.do?newsId=148809572",
-    "quote": "겨울철 아파트에서 발견되는 모기는 빨간집모기와 지하집모기로 지카바이러스를 옮길 수 없는 모기입니다.",
+    "product": "drain_trap",
+    "product_reason": "지하·정화조에서 생긴 모기가 배수구로 올라오는 길을 막는 서비스로 연결",
+    "topic": "아파트 지하 모기 유충, 11월 하순에 가장 많았던 해도 있다",
+    "prev_topic": "겨울 아파트 모기는 빨간집모기·지하집모기",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "겨울 모기: 겨울철 아파트에서 보이는 모기는 빨간집모기와 지하집모기(정화조·지하 공간)",
+        "source": "질병관리본부, 정책브리핑 「“지카 바이러스 예방, 고인물 제거가 가장 효과적”」, 2016.02.17",
+        "link": "https://www.korea.kr/news/issueQAView.do?newsId=148809572",
+        "quote": "겨울철 아파트에서 발견되는 모기는 빨간집모기와 지하집모기로 지카바이러스를 옮길 수 없는 모기입니다."
+      },
+      {
+        "type": "연구",
+        "point": "국내 아파트 지하 물웅덩이를 2년간 조사(1993.6~1995.5)한 결과 첫해 25,237마리가 나왔고 대부분 지하집모기. 유충 밀도는 여름이 아니라 11월 하순에 가장 높았음",
+        "source": "Sohn Seok Rak, 「Seasonal prevalence of the Culex pipiens group larvae occurring in a puddle in the basement of an apartment building」, Entomological Research, 2007",
+        "link": "https://agris.fao.org/search/en/records/65dec9660f3e94b9e5d158c2",
+        "quote": "density began to increase from the cooler late September, peaked in late November, and was maintained at a high level until the third week of December."
+      },
+      {
+        "type": "연구",
+        "point": "2003년 부산 정화조 조사에서 한겨울인 1월에도 빨간집모기군 유충이 355mL 국자 한 번에 평균 25.4마리, 2월 28.9마리 나옴",
+        "source": "고신대 이동규, 「한반도 동남부 지역 정화조 내의 빨간집모기군 발생과 방충망 설치에 의한 방제효과」, 한국응용곤충학회지, 2006.04.01",
+        "link": "https://koreascience.kr/article/JAKO200622219606611.do",
+        "quote": "월별 평균 서식밀도는 1월과 2월에 각각 평균 25.4 마리/dip과 28.9 마리/dip였고"
+      },
+      {
+        "type": "연구",
+        "point": "미국 샌프란시스코만 지역 조사: 지하집모기 계통이 섞인 빨간집모기 가계의 95%에서 암컷이 피를 먹지 않고도 부화 가능한 알을 낳음",
+        "source": "미국 Strickman·Fonseca, 「Autogeny in Culex pipiens complex mosquitoes from the San Francisco Bay Area」, Am J Trop Med Hyg, 2012.10",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3516326",
+        "quote": "Females in 95% of the families produced fertile egg rafts without access to blood (= autogeny) after mating in stenogamous conditions."
+      },
+      {
+        "type": "사례",
+        "point": "서울 마포구는 2025년 12월~2026년 3월 300세대 미만 공동주택과 2,000㎡ 미만 건물 290곳을 대상으로 겨울 모기 유충 방제를 추진",
+        "source": "한국경제, 「겨울에도 모기가 '윙윙'…마포구, 월동모기 겨울 방제 나섰다」, 2025.12.05",
+        "link": "https://www.hankyung.com/article/202512055319i",
+        "quote": "300세대 미만 공동주택과 2000㎡ 미만 사무실·복합건물 290곳을 대상으로 집중 방제를 벌인다."
+      }
+    ],
     "verdict": "확정",
+    "note": "기존 자료는 2016년. 아파트 지하 조사는 1990년대 1개 건물 자료로, 이듬해(더 더운 해)에는 7월 셋째 주에 정점이었으므로 \"항상 11월\"로 쓰지 말 것. 마포구 기사의 \"유충 1마리 제거=성충 500마리 감소\"는 구청 설명일 뿐 연구 근거를 찾지 못해 제외. 무흡혈 산란은 미국 개체군 결과.",
     "target": "아파트·건물 관리자",
-    "keywords": "겨울 모기, 지하집모기",
-    "note": "2016년 자료."
-  },
-  {
-    "id": "2611-rat-system",
-    "month": 11,
-    "month_reason": "겨울 전 쥐 관리 정비",
-    "product": "pest",
-    "topic": "서울시, 25개 자치구 쥐 통합관리 추진",
-    "keypoint": "도심 설치류 통합관리: 25개 자치구별 표준화된 조사·모니터링 방법 운용 제안",
-    "evidence": "서울특별시 감염병관리과 「[2025년 12월호] 서울시 쥐 발생 민원 증가와 대책」(수정일 2026.04.07)",
-    "link": "https://news.seoul.go.kr/welfare/archives/575944",
-    "quote": "서울시 전역을 도심 설치류 통합관리 시스템을 도입하여 25개 자치구별로 표준화된 조사 및 모니터링 방법을 운용하고",
-    "verdict": "확정",
-    "target": "상가·재래시장 관리자",
-    "keywords": "쥐 통합관리",
-    "note": "전문가 기고 내 제안 문장.",
-    "season_fit": false,
-    "season_note": "서울시 쥐 통합관리 제안은 정책 소식이라 계절 이슈가 아님."
-  },
-  {
-    "id": "2611-plague",
-    "month": 11,
-    "month_reason": "쥐 관리 경각심",
-    "product": "pest",
-    "topic": "흑사병, 지금도 중국·몽골에서 매년 1~5명",
-    "keypoint": "흑사병: 중국과 몽골에서 매년 1~5명씩 발생",
-    "evidence": "서울특별시 감염병관리과 「[2025년 12월호] 서울시 쥐 발생 민원 증가와 대책」(수정일 2026.04.07)",
-    "link": "https://news.seoul.go.kr/welfare/archives/575944",
-    "quote": "흑사병의 경우 중국과 몽고에서 매년 1-5명씩 발생하고 있어",
-    "verdict": "확정",
-    "target": "음식점·창고",
-    "keywords": "흑사병, 쥐 매개 감염병",
-    "note": "전문가 기고 내 문장. 과도한 불안 조장 주의.",
-    "season_fit": false,
-    "season_note": "흑사병 해외 발생은 계절 이슈가 아니고 불안 조장 우려도 있음."
+    "keywords": "겨울 모기, 지하집모기"
   },
   {
     "id": "2611-vent-3x",
     "month": 11,
     "month_reason": "창문을 닫기 시작하는 늦가을",
-    "product": "air",
-    "topic": "공기청정기를 켜도 하루 3번 30분은 환기",
-    "keypoint": "공기청정기와 환기: 전문가들은 하루 3회 30분씩 환기를 권장",
-    "evidence": "한방우(한국기계연구원), 정책브리핑 「미세먼지 제거 공기청정기 올바른 사용법은」, 2018.10.27",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148854835",
-    "quote": "전문가들은 하루 3회 30분씩 환기를 권장하고 있다.",
+    "product": "screen",
+    "product_reason": "환기가 필요하다는 주제라, 창문을 열 때 쓰는 미세먼지 차단 방충망으로 연결",
+    "topic": "공기청정기는 실내에 쌓이는 이산화탄소를 없애지 못한다",
+    "prev_topic": "공기청정기를 켜도 하루 3번 30분은 환기",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "공기청정기와 환기: 전문가들은 하루 3회 30분씩 환기를 권장. 공기청정기는 실내에 쌓이는 이산화탄소를 처리하지 못함",
+        "source": "한방우(한국기계연구원), 정책브리핑 「미세먼지 제거 공기청정기 올바른 사용법은」, 2018.10.27",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148854835",
+        "quote": "전문가들은 하루 3회 30분씩 환기를 권장하고 있다.\n또한 공기청정기로는 실내에 누적되는 이산화탄소를 처리할 수가 없으므로 공기청정기를 사용하더라도 주기적인 환기는 꼭 필요하다."
+      },
+      {
+        "type": "연구",
+        "point": "공기청정기 CO₂ 센서로 본 국내 7,500가구의 실내 평균은 849ppm(실외 407ppm), 추정 환기량은 시간당 0.71회. 시간대로는 오전 10시에 가장 낮고 21시에 가장 높음",
+        "source": "박진현 외(대구가톨릭대), 「시간활동양상 및 이산화탄소 농도를 이용한 한국 주택 환기량 추정」, 한국환경보건학회지 45권 1호, 2019",
+        "link": "https://koreascience.kr/article/JAKO201912964892974.pdf",
+        "quote": "Indoor and outdoor CO2 concentrations were 849 ppm and 407 ppm, respectively. The ventilation rate in Korean residential houses calculated by the mass balance model were 42.1 m3 /h and 0.71 air change per hour."
+      },
+      {
+        "type": "연구",
+        "point": "환기량은 그대로 두고 CO₂만 2,500ppm으로 높인 실험(22명)에서 의사결정 능력 9개 항목 중 7개가 크게 낮아짐. 반면 한 가지에 집중하는 항목은 오히려 올라감",
+        "source": "Satish U 외(미국), 「Is CO2 an Indoor Pollutant?」, Environmental Health Perspectives, 2012.12",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3548274/",
+        "quote": "At 2,500 ppm, large and statistically significant reductions occurred in seven scales of decision-making performance (raw score ratios, 0.06–0.56), but performance on the focused activity scale increased."
+      },
+      {
+        "type": "기준",
+        "point": "미국 환경보호청 안내: 필터는 대개 입자용과 가스용이 따로이며, 입자 필터 하나만 있는 제품도 있음. 어떤 공기청정기도 모든 오염물질을 없애지는 못함",
+        "source": "미국 환경보호청(EPA), 「Guide to Air Cleaners in the Home」, 2026.12.02 확인",
+        "link": "https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home",
+        "quote": "No air cleaner or filter will eliminate all of the air pollutants in your home. Note that most filters are designed to filter either particles or gases."
+      }
+    ],
     "verdict": "확정",
+    "note": "질병관리청 호흡기 수칙(2시간마다 10분)과 기준 다름. 기존 제목이 일반 수칙이라 같은 원문의 앞 문장으로 새 제목을 닮(인용문에도 추가). 주택 환기량 연구는 공기청정기 보유 7,500가구의 센서값과 생활시간 통계로 추정한 연평균이며 겨울만의 값이 아님. 미국 실험은 22명 대상, 순수 CO₂를 주입한 조건이고 2,500ppm은 일반 가정 평균(849ppm)보다 훨씬 높은 농도.",
     "target": "가정, 사무실",
-    "keywords": "환기, 공기청정기",
-    "note": "질병관리청 호흡기 수칙(2시간마다 10분)과 기준 다름."
-  },
-  {
-    "id": "2611-hw-33",
-    "month": 11,
-    "month_reason": "노로·독감 시즌 시작",
-    "product": "handwash",
-    "topic": "용변 후 비누로 손 씻는 사람 33%(2014)",
-    "keypoint": "비누 손씻기 비율: 2014년 질병관리본부 발표에서 용변 후 비누로 손 씻는 사람 33%",
-    "evidence": "질병관리본부, 정책브리핑 「감염병 50∼70% 손씻기만으로 충분히 예방」, 2014.07.11",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148781222",
-    "quote": "이 중 비누로 손을 씻는 사람의 비율은 33%에 불과한 것으로 나타났다.",
-    "verdict": "확정",
-    "target": "공용 화장실 관리자",
-    "keywords": "손씻기, 비누",
-    "note": "2014년 자료. 최신(2023년 25.4%)은 2월 주제 참고.",
-    "season_fit": false,
-    "season_note": "손씻기 비율 통계는 계절과 무관(원문 2014년 7월 기사)."
+    "keywords": "환기, 공기청정기"
   }
 ]

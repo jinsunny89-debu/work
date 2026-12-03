@@ -3,28 +3,98 @@
     "id": "2607-campy-43",
     "month": 7,
     "month_reason": "삼계탕 등 닭요리가 많은 복날",
-    "product": "food",
+    "product": "kitchen_clean",
+    "product_reason": "생닭을 씻을 때 물이 튀는 싱크대 주변 세정으로 연결",
     "topic": "캠필로박터 식중독의 43%가 7~8월",
-    "keypoint": "생닭 식중독: 캠필로박터 식중독 전체 발생의 43%가 7~8월에 집중, 중심온도 75℃ 1분 이상 가열",
-    "evidence": "식품의약품안전처, 정책브리핑 「생닭 조리·보관 시 캠필로박터균 조심하세요!」, 2017.07.07",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148839251",
-    "quote": "특히, 전체 발생건수의 43%가 7~8월에 집중됐다. / 조리할 때에는 속까지 완전히 익도록 충분히 가열 조리(중심온도 75℃ 1분 이상)해야 한다.",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "생닭 식중독: 캠필로박터 식중독 전체 발생의 43%가 7~8월에 집중, 중심온도 75℃ 1분 이상 가열",
+        "source": "식품의약품안전처, 정책브리핑 「생닭 조리·보관 시 캠필로박터균 조심하세요!」, 2017.07.07",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148839251",
+        "quote": "특히, 전체 발생건수의 43%가 7~8월에 집중됐다.\n조리할 때에는 속까지 완전히 익도록 충분히 가열 조리(중심온도 75℃ 1분 이상)해야 한다."
+      },
+      {
+        "type": "현황",
+        "point": "2016~2020년 캠필로박터 식중독 60건 2,023명 중 7월이 816명(40.3%)으로 최다. 장소는 학교 급식소 760명(37.6%)이 음식점 207명(10.2%)보다 많음",
+        "source": "파이낸셜뉴스(식약처 발표 보도), 2021.07.05",
+        "link": "https://www.fnnews.com/news/202107051048062998",
+        "quote": "초복이 시작되는 7월에 816명(40.3%, 25건)으로 가장 많이 발생했다."
+      },
+      {
+        "type": "사례",
+        "point": "2017년 7월 서울 의무경찰 부대 급식 집단감염(257명 중 55명)에서 위험도가 가장 높게 나온 음식은 반계탕(3.96배)이 아니라 수박(5.75배). 고기 세척 싱크대 배수관 고장이 확인돼 생닭발 교차오염이 원인일 수 있다고 봄",
+        "source": "Kang 외, 「Campylobacter jejuni Foodborne Infection Associated with Cross-contamination: Outbreak in Seoul in 2017」, Infection & Chemotherapy, 2019.03 (한국)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6446008",
+        "quote": "watermelon (relative risk [RR], 5.75; 95% confidence interval [CI], 2.14–15.43), half-cut chicken soup (RR, 3.96; 95% CI, 1.49–10.54)"
+      },
+      {
+        "type": "사례",
+        "point": "2024년 7월 대구 한 기관 직원식당 집단감염(165명 중 24명). 다음 날 쓸 닭곰탕용 생닭을 손질하던 시간에 만든 특식에서 교차오염된 것으로 확정. 잠복기 평균 70시간 11분",
+        "source": "질병관리청, 「2025년도 감염병 역학조사 연보」 중 대구광역시 ○○구 캠필로박터 제주니균 유행 역학조사 보고서, 2026년 게시",
+        "link": "https://www.kdca.go.kr/bbs/kdca/55/308296/download.do",
+        "quote": "해당 특식을 만드는 과정에서 다음 날 제공될 닭곰탕의 생닭 손질이 함께 이루어졌다. 이에 조리과정에서의 Campylobacter jejuni균 교차오염으로 유행으로 확정한다."
+      },
+      {
+        "type": "연구",
+        "point": "수도꼭지 아래에서 생닭을 씻으면 튄 물방울을 통해 닭 표면의 세균이 옮겨감. 수도꼭지가 높을수록 물 흐름이 불안정해져 더 튈 수 있음",
+        "source": "Carmody 외, 「Chickensplash! Exploring the health concerns of washing raw chicken」, Physics of Fluids, 2022.03 (미국)",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/35392485/",
+        "quote": "Here, we use large agar plates to confirm that bacteria can be transferred from the surface of raw chicken through splashing.\nUsing high-speed imaging to explore splashing causes, we find that increasing faucet height leads to a flow instability that can increase splashing."
+      }
+    ],
     "verdict": "확정",
+    "note": "기존 43%는 2017년 자료. 대안 제목: \"닭곰탕 생닭 손질하던 날, 볶음밥에서 번진 캠필로박터\". 수박 5.75배는 단변량 상대위험도이고 식품에서 균이 검출된 것은 아님. Chickensplash 실험에서는 식중독균 자체는 확인되지 않았고 같은 속의 세균이 옮겨감.",
     "target": "삼계탕집·치킨집·급식소",
-    "keywords": "캠필로박터, 생닭, 복날",
-    "note": "2017년 자료."
+    "keywords": "캠필로박터, 생닭, 복날"
   },
   {
     "id": "2607-sonbogu",
     "month": 7,
     "month_reason": "여름 식중독 성수기",
-    "product": "food",
-    "topic": "식중독 예방 5대 수칙 ‘손보구가세’",
-    "keypoint": "손보구가세: 손씻기·보관온도·구분사용·가열조리·세척소독 5대 수칙, 조리 음식은 가능한 2시간 이내 섭취",
-    "evidence": "식품의약품안전처, 정책브리핑 「식중독 위험높은 여름…‘손보구가세’ 실천으로 건강 지키세요」, 2025.07.18",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148946244",
-    "quote": "'손보구가세'는 손씻기, 보관온도, 구분사용, 가열조리, 세척·소독 등 5대 예방수칙의 앞글자로 만든 식중독 예방 실천 구호다.",
+    "product": "food_sanitizer",
+    "product_reason": "세제로 씻은 도마·칼의 살균소독 단계로 연결",
+    "topic": "물로만 헹군 도마, 닭의 살모넬라가 상추로 옮겨갔다",
+    "prev_topic": "식중독 예방 5대 수칙 ‘손보구가세’",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "손보구가세: 손씻기·보관온도·구분사용·가열조리·세척소독 5대 수칙, 조리 음식은 가능한 2시간 이내 섭취",
+        "source": "식품의약품안전처, 정책브리핑 「식중독 위험높은 여름…‘손보구가세’ 실천으로 건강 지키세요」, 2025.07.18",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148946244",
+        "quote": "'손보구가세'는 손씻기, 보관온도, 구분사용, 가열조리, 세척·소독 등 5대 예방수칙의 앞글자로 만든 식중독 예방 실천 구호다."
+      },
+      {
+        "type": "연구",
+        "point": "미국 실험에서 닭을 썬 도마·칼을 씻지 않거나 물로만 씻고 상추를 썰면 살모넬라가 옮겨갔다(전이율 0.02~75%). 세제와 뜨거운 물로 꼼꼼히 씻으면 1 log 미만으로 검출됐다.",
+        "source": "Ravishankar 외(미국 애리조나대), 「Assessing the cross contamination and transfer rates of Salmonella enterica from chicken to lettuce under different food-handling scenarios」, 2010",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/20630321/",
+        "quote": "In scenario 2, fewer organisms (0.5-2.4 logs CFU/g or cm(2)) were transferred. The transfer rates in both scenarios ranged from 0.02 to 75%."
+      },
+      {
+        "type": "사례",
+        "point": "2017년 9월 서울 중랑구의 한 바자회에서 237명(발병률 79.2%)이 장염비브리오 식중독에 걸렸다. 전 재료인 오징어와 김밥용 달걀지단을 같은 도마·칼로 손질한 것이 원인으로 추정됐다.",
+        "source": "Jung SW(서울시), 「A foodborne outbreak of gastroenteritis caused by Vibrio parahaemolyticus associated with cross-contamination from squid in Korea」, Epidemiology and Health, 2018",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6367201",
+        "quote": "A total of 237 individuals, including 6 food handlers, were affected (prevalence, 79.2%).\nsquid, an ingredient of Korean pancake, and egg sheets, an ingredient of kimbap, were prepared using the same cutting board and knife"
+      },
+      {
+        "type": "연구",
+        "point": "국내 가정 냉장고 25대를 재 보니 문 보관 칸 평균은 5.06℃로 5℃를 넘었고, 내부 보관함은 3.41℃였다.",
+        "source": "한국식품위생안전성학회지, 「가정용 식품 냉장고와 냉동고의 내부 온도 분포 실태 조사」, 2023",
+        "link": "https://koreascience.kr/article/JAKO202332472161643.page?lang=ko",
+        "quote": "공간 위치별 온도 분포는 문 보관 칸 5.06±1.69℃, 내부벽면 4.18±1.19℃, 내부 보관함 3.41±1.36℃"
+      },
+      {
+        "type": "연구",
+        "point": "뉴질랜드 실험에서 씻은 뒤 말리지 않은 손으로 식품을 만지면 세균 약 31,000개가 옮겨갔고, 천 수건 10초와 온풍 20초로 말리면 655개로 줄었다.",
+        "source": "Patrick 외(뉴질랜드), 「Residual moisture determines the level of touch-contact-associated bacterial transfer following hand washing」, Epidemiology and Infection, 1997",
+        "link": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/096E367EA0A0363A4BD750AE8A174DE2/S0950268897008261a.pdf/residual-moisture-determines-the-level-of-touch-contact-associated-bacterial-transfer-following-hand-washing.pdf",
+        "quote": "microbial numbers in\nthe order of 68000, 31000 and 1900 respectively translocated to these representative surfaces."
+      }
+    ],
     "verdict": "확정",
+    "note": "전이율 0.02~75%는 도마·칼을 씻지 않은 경우와 물로만 씻은 경우를 합친 범위이며, 물 세척 단독 값이 아니다. 닭에 균을 접종한 실험. 기존 소재(손보구가세)의 '구분사용·세척소독·손씻기·보관온도' 항목별 근거로 쓴다. 젖은 손 실험은 일반 세균 수 기준이며 식중독 발생을 본 것이 아니다.",
     "target": "음식점·급식소",
     "keywords": "손보구가세, 식중독 수칙"
   },
@@ -33,55 +103,163 @@
     "month": 7,
     "month_reason": "살모넬라 성수기 시작",
     "product": "food",
-    "topic": "살모넬라 식중독의 52%가 7~9월",
-    "keypoint": "살모넬라 계절성: 2020년부터 5년간 204건·7,788명, 그중 7~9월이 약 52%(107건, 4,542명)",
-    "evidence": "식품의약품안전처, 정책브리핑 「여름철 ‘살모넬라’ 식중독 52% 발생…달걀 등 각별한 관리 필요」, 2025.07.11",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148945885",
-    "quote": "특히 7월부터 9월까지 여름철 살모넬 식중독 발생건수는 전체 건수의 약 52%(107건, 4542명)를 차지하는 것으로 분석됐다.",
+    "topic": "살모넬라 식중독의 52%는 7~9월, 63%는 음식점에서",
+    "merged": [
+      {
+        "id": "2607-salmo-52",
+        "topic": "살모넬라 식중독의 52%가 7~9월"
+      },
+      {
+        "id": "2607-salmo-place",
+        "topic": "살모넬라 식중독 63%는 음식점에서"
+      }
+    ],
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "살모넬라 계절성: 2020년부터 5년간 204건·7,788명, 그중 7~9월이 약 52%(107건, 4,542명)",
+        "source": "식품의약품안전처, 정책브리핑 「여름철 ‘살모넬라’ 식중독 52% 발생…달걀 등 각별한 관리 필요」, 2025.07.11",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148945885",
+        "quote": "특히 7월부터 9월까지 여름철 살모넬 식중독 발생건수는 전체 건수의 약 52%(107건, 4542명)를 차지하는 것으로 분석됐다."
+      },
+      {
+        "type": "현황",
+        "point": "2026년 7월 병원급 210곳 표본감시에서 살모넬라균 신고환자는 1주 111명, 2주 99명, 3주 124명, 4주 176명. 7월 첫 주와 넷째 주 사이 약 1.6배",
+        "source": "질병관리청, 「본격적인 무더위, 장관감염증 예방에 각별한 주의 필요!」, 2026.07.31",
+        "link": "https://www.kdca.go.kr/bbs/kdca/42/312034/artclView.do",
+        "quote": "살모넬라균 (7월1주) 111명 → (7월2주) 99명 → (7월3주) 124명 → (7월4주) 176명"
+      },
+      {
+        "type": "연구",
+        "point": "액란(깬 달걀물)에 살모넬라를 넣고 일정 온도로 보관하면 증식 시작까지 15℃에서는 약 15.9시간, 25℃에서는 약 5.5시간. 25℃의 시간당 증식 속도(0.864 log)는 15℃(0.041 log)의 약 21배",
+        "source": "「Investigation of Salmonella enteritidis Growth under Varying Temperature Conditions in Liquid Whole Egg」, Foods, 2024 (한국)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11475776",
+        "quote": "At 15 °C, the isothermal condition exhibited a lag time of 15.932±1.880 h with a specific growth rate of 0.041±0.001 log CFU/g\n25 Isothermal 5.548 ± 0.165 0.864 ± 0.065"
+      },
+      {
+        "type": "사례",
+        "point": "2026년 5~6월 달걀말이·구운란 등을 만드는 알가공업체 239곳 전수 점검에서 7곳 적발, 이 중 3곳이 자가품질검사 미실시. 수거한 알가공품 233건은 모두 적합",
+        "source": "식품의약품안전처(KDI 경제교육·정보센터 게재), 「알가공품 제조업체 점검 결과…7곳 적발」, 2026.06.29",
+        "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=283406",
+        "quote": "지난 5월부터 6월까지 달걀말이, 달걀 샐러드, 구운란 등을 생산하는 알가공업체 239곳을 전수 점검함.\n주요 위반사항은 ▲자가품질검사 미실시(3곳) ▲위생교육 미이수(2곳), ▲영업자 준수사항 위반(2곳) 등이며"
+      },
+      {
+        "type": "기존",
+        "point": "살모넬라 발생 장소: 음식점 129건(63%), 집단급식소 35건(17%), 즉석판매제조·가공업 10건(5%) 순",
+        "source": "식품의약품안전처, 정책브리핑 「여름철 ‘살모넬라’ 식중독 52% 발생…달걀 등 각별한 관리 필요」, 2025.07.11",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148945885",
+        "quote": "살모넬라 식중독이 발생한 장소는 음식점 129건(63%), 집단급식소 35건(17%), 즉석판매제조·가공업 10건(5%) 순으로 나타났으며"
+      },
+      {
+        "type": "현황",
+        "point": "2025년 전체 식중독 319건 중 음식점이 192건(60%), 3,850명. 음식점 비율은 2021년 49%에서 2025년 60%로 올라감",
+        "source": "식품의약품안전처, 「2025년 식중독 통계 발표, 살모넬라 지속 증가에 따른 예방 당부」(보도자료 PDF), 2026.08.07",
+        "link": "https://www.mfds.go.kr/brd/m_99/down.do?brd_id=ntc0021&seq=50257&data_tp=A&file_seq=2",
+        "quote": "시설별로는 음식점(192건, 3,850명)에서 가장 많이 발생하였으며\n연도별 음식점 발생 비율(건수, %) : (’21) 49 → (’22) 58 → (’23) 56 → (’24) 58 → (’25) 60"
+      },
+      {
+        "type": "사례",
+        "point": "2026년 5월 냉면 전문점에서 살모넬라 의심사례가 이어져 식약처가 업계와 간담회를 엶. 공유된 교차오염 사례는 달걀물 묻은 집게를 완성 음식에도 사용, 덜 익은 육전 제공, 남은 달걀물 재사용 등",
+        "source": "식품의약품안전처, 「식약처, 여름철 달걀 조리식품 살모넬라 식중독 주의 당부」(보도참고 PDF), 2026.05.21",
+        "link": "https://www.mfds.go.kr/brd/m_99/down.do?brd_id=ntc0021&seq=50005&data_tp=A&file_seq=2",
+        "quote": "가열 전 달걀물이 묻은 집게를 조리 완제품에도 혼용 사용 ▲충분히 익지 않은 육전 제공 ▲남은 달걀물의 재사용"
+      },
+      {
+        "type": "사례",
+        "point": "2026년 7월 13~17일 삼계탕·냉면·치킨 배달 음식점과 김밥·토스트 등 달걀을 주재료로 쓰는 음식점 4,915곳 점검에서 58곳 적발",
+        "source": "식품의약품안전처, 「삼계탕·냉면·치킨 등 배달 음식점 점검...58곳 적발」, 2026.08.18",
+        "link": "https://www.mfds.go.kr/brd/m_1256/view.do?seq=83",
+        "quote": "달걀 주재료 사용 음식점 총 4,915곳 대상 지방정부와 함께 집중점검 결과(7.13~17), 「식품위생법」 위반 58곳 적발"
+      }
+    ],
     "verdict": "확정",
-    "target": "음식점·김밥·도시락 업체",
-    "keywords": "살모넬라, 달걀"
-  },
-  {
-    "id": "2607-salmo-place",
-    "month": 7,
-    "month_reason": "여름 외식 증가",
-    "product": "food",
-    "topic": "살모넬라 식중독 63%는 음식점에서",
-    "keypoint": "살모넬라 발생 장소: 음식점 129건(63%), 집단급식소 35건(17%), 즉석판매제조·가공업 10건(5%) 순",
-    "evidence": "식품의약품안전처, 정책브리핑 「여름철 ‘살모넬라’ 식중독 52% 발생…달걀 등 각별한 관리 필요」, 2025.07.11",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148945885",
-    "quote": "살모넬라 식중독이 발생한 장소는 음식점 129건(63%), 집단급식소 35건(17%), 즉석판매제조·가공업 10건(5%) 순으로 나타났으며",
-    "verdict": "확정",
-    "target": "음식점 사업주",
-    "keywords": "살모넬라, 음식점 위생"
+    "note": "52%는 2020~2024년 발생 건수 기준(107/204건). 질병청 표본감시는 병원급 신고 환자, 식약처 통계는 식중독 사건 환자라 두 숫자를 이어 붙이지 않기. 2026년 값은 잠정. 액란 실험은 약 5 log의 균을 일부러 넣은 실험실 조건이며 표의 두 번째 인용문은 Table 1의 25℃ 행(지연시간 h, 증식속도). 알가공품 233건은 전부 적합이므로 \"오염 적발\"로 쓰지 않기. / 63%는 살모넬라만(2020~2024년 129/204건), 60%는 2025년 전체 식중독 기준이라 구분해서 표기. 58곳은 식품위생법 위반 전체이며 살모넬라 검출 업소 수가 아님. 냉면 전문점 건은 \"의심사례\" 표현 유지.",
+    "target": "음식점·김밥·도시락 업체, 음식점 사업주",
+    "keywords": "살모넬라, 달걀, 음식점 위생"
   },
   {
     "id": "2607-summer-40",
     "month": 7,
     "month_reason": "여름 식중독 집중기",
-    "product": "food",
-    "topic": "식중독 환자 40%가 여름 석 달에",
-    "keypoint": "여름 집중: 최근 5년('14~'18) 여름(6~8월) 연평균 113건, 전체 식중독 환자의 평균 40%가 이 기간에 발생",
-    "evidence": "식품의약품안전처, 정책브리핑 「여름철, 4가지 식중독의 원인·예방법」, 2019.08.12",
-    "link": "https://www.korea.kr/news/healthView.do?newsId=148863628",
-    "quote": "최근 5년간(‘14~18년) 식중독 발생 현황을 분석해보면 여름철(6~8월)은 연간 평균 113건(전체 563건)이며, 전체 식중독 환자의 평균 40%가 이 기간에 발생했다.",
+    "product": "exam",
+    "product_reason": "여름 식중독 성수기의 식품 미생물 검사로 연결",
+    "topic": "10년간 식중독 환자 57%가 6~9월에 나왔다",
+    "prev_topic": "식중독 환자 40%가 여름 석 달에",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "여름 집중: 최근 5년('14~'18) 여름(6~8월) 연평균 113건, 전체 식중독 환자의 평균 40%가 이 기간에 발생",
+        "source": "식품의약품안전처, 정책브리핑 「여름철, 4가지 식중독의 원인·예방법」, 2019.08.12",
+        "link": "https://www.korea.kr/news/healthView.do?newsId=148863628",
+        "quote": "최근 5년간(‘14~18년) 식중독 발생 현황을 분석해보면 여름철(6~8월)은 연간 평균 113건(전체 563건)이며, 전체 식중독 환자의 평균 40%가 이 기간에 발생했다."
+      },
+      {
+        "type": "현황",
+        "point": "2015~2024년 식중독 환자 63,979명 중 57%인 36,536명이 6~9월에 나왔다. 2020~2024년에는 8월보다 7월 환자가 많았다.",
+        "source": "세계일보(식약처 인용), 「식중독 환자 절반 여름에 발생… 최근엔 7월이 ‘최다’」, 2026.06.28",
+        "link": "https://www.segye.com/newsView/20260628508220",
+        "quote": "6만3979명 중 57%인 3만6536명이 6∼9월에 발생했다."
+      },
+      {
+        "type": "현황",
+        "point": "6~9월 환자 비중은 2023년 52%, 2024년 56%, 2025년 52%(잠정)로 해마다 절반을 넘었다.",
+        "source": "머니투데이(식약처 인용), 「식중독 환자 5년새 2배↑…환자 몰리는 6~9월 '감염 주의보'」, 2026.07.22",
+        "link": "https://www.mt.co.kr/thebio/2026/07/22/2026072209144650887",
+        "quote": "2023년 52%(4533명) △2024년 56%(4255명) △2025년 52%(4964명·잠정 수치)"
+      },
+      {
+        "type": "현황",
+        "point": "2025년 6~8월 식중독은 107건, 환자 3,551명으로 전체의 34%와 36%를 차지했다. 다만 전년 대비 증가 폭은 겨울이 가장 컸다(712명→1,625명).",
+        "source": "푸드투데이(식약처 발표), 「지난해 식중독 환자 9780명 ‘28% 급증’…살모넬라 최다」, 2026.08.07",
+        "link": "https://www.foodtoday.or.kr/news/article.html?no=207005",
+        "quote": "6~8월에 107건, 3551명이 발생해 전체의 34%와 36%를 각각 차지했다."
+      }
+    ],
     "verdict": "확정",
+    "note": "기존 근거는 2019년 발표 자료. 기존 40%는 2014~2018년 6~8월 석 달, 57%는 2015~2024년 6~9월 넉 달 기준이라 추세 비교에 쓰지 않는다. 2025년 6~8월 비중은 36%. 2025년 6~9월 52%는 잠정치 기준.",
     "target": "음식점·급식소",
-    "keywords": "여름 식중독 통계",
-    "note": "2019년 발표 자료."
+    "keywords": "여름 식중독 통계"
   },
   {
     "id": "2607-aircon-clean",
     "month": 7,
     "month_reason": "에어컨 상시 가동",
-    "product": "air",
-    "topic": "에어컨 청소, 물·베이킹소다·세제·식초 1:1:1:0.5",
-    "keypoint": "에어컨 세척: 물·베이킹소다·세제·식초를 1:1:1:0.5로 섞어 분무 후 5분 대기",
-    "evidence": "문화체육관광부 국민소통실, 정책브리핑 「여름철 필수품 ‘냉방기기 3총사’ 관리법」, 2019.07.26",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148863182",
-    "quote": "우선 물, 베이킹소다, 세제, 식초를 1:1:1:0.5의 비율로 넣고 섞어준다. / 그리고 분무기를 사용해 물을 뿌려준 뒤 5분간 기다린다.",
+    "product": "aircon_clean",
+    "product_reason": "에어컨 필터·냉각핀 청소 주제라 에어컨 클리닝으로 연결",
+    "topic": "에어컨 필터와 냉각핀을 청소하자 곰팡이 수가 약 70% 줄었다",
+    "prev_topic": "에어컨 청소, 물·베이킹소다·세제·식초 1:1:1:0.5",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "에어컨 필터는 1~2주 사이에 청소. 먼지를 청소기로 빨아들인 뒤 물로 씻되, 솔로 문지르면 필터 성능이 떨어질 수 있음.",
+        "source": "문화체육관광부 국민소통실, 정책브리핑 「여름철 필수품 ‘냉방기기 3총사’ 관리법」, 2019.07.26",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148863182",
+        "quote": "필터에 먼지가 쌓이면 호흡기 건강에도 해로울 뿐만 아니라 냉방 효율 또한 떨어지기 때문에 1~2주 사이에 필터 청소를 해주는 것이 가장 좋다.\n솔로 세척할 시 필터 성능이 떨어질 수 있으니 주의해야 한다."
+      },
+      {
+        "type": "연구",
+        "point": "2005년 조사에서 가정용 에어컨의 먼지걸름필터와 열교환기(냉각핀)를 청소하자 곰팡이 수가 약 70% 줄었음. 주부 205명 중 84.9%는 필터를 청소하지 않거나 한 달 이상에 한 번 청소.",
+        "source": "한국소비자보호원(현 한국소비자원), 「에어컨에서 기회감염균 및 알레르기 유발균 다량 검출」(인천 보건환경연구원 게시), 2005.07.25",
+        "link": "https://www.incheon.go.kr/ecopia/EC050201/1512518",
+        "quote": "먼지걸름필터와 열교환기(냉각핀)을 청소하였을 때 약 70%의 곰팡이수가 감소하는 것으로 나타나"
+      },
+      {
+        "type": "연구",
+        "point": "에어컨 증발기와 같은 알루미늄 실험에서 항균제는 떠다니는 세균을 15분 안에 99.9% 줄였지만 표면에 붙은 생물막은 제거하지 못함. 생물막은 걷어내도 여름철 조건(26℃, 습도 70%)과 영양분이 맞으면 다시 생김.",
+        "source": "박상준 외(FITI시험연구원·서울시립대), 「알루미늄 표면에 생물막의 형성인자 및 항균제에 의한 생물막 제거효과 분석」, Korean Chem. Eng. Res. 53(6):730-739, 2015.12",
+        "link": "https://www.kiche.or.kr/journal/kcer/fulltext/53/6/730/8cf9d531",
+        "quote": "항균제의 항균 활성은 부유성 세균에 대해 15분 이내에 99.9%의 균 감소율을 보였지만, 항균제의 생물막 제거효과는 없었다."
+      },
+      {
+        "type": "연구",
+        "point": "폴란드 승용차 35대에서 에어컨 소독 방식 4가지를 비교하니 방식과 관계없이 미생물 농도가 줄었고, 오존과 소독제를 함께 쓴 방식과 초음파로 소독제를 분무한 방식의 효율이 가장 높았음.",
+        "source": "Gołofit-Szymczak M 외(폴란드), 「Impact of air-conditioning system disinfection on microbial contamination of passenger cars」, Air Quality, Atmosphere & Health, 2019",
+        "link": "https://link.springer.com/article/10.1007/s11869-019-00731-7",
+        "quote": "Regardless of the disinfection method, after the AC service, a decrease in microbial concentrations was observed."
+      }
+    ],
     "verdict": "확정",
+    "note": "기존 오류 정정: ‘물·베이킹소다·세제·식초 1:1:1:0.5’는 원문에서 에어컨이 아니라 제습기 물통 세척법이고, ‘분무 후 5분 대기’는 선풍기 외관 청소법(신문지) 문장임. 에어컨 청소법으로 쓰면 안 됨. 기존 근거는 같은 기사의 에어컨 필터 부분으로 바꿔 넣음. 2005년 실험이므로 연도를 표기하고, 냉각핀 청소는 전원을 끄고 제품 설명서를 따르도록 안내할 것. 차량·알루미늄 실험은 가정용 에어컨에서 잰 값이 아니며 특정 세척 제품·서비스의 효과 근거로 쓰지 말 것.",
     "target": "가정, 소규모 사무실",
     "keywords": "에어컨 청소, 곰팡이"
   },
@@ -90,27 +268,82 @@
     "month": 7,
     "month_reason": "수족구 정점기",
     "product": "disinfect",
-    "topic": "7월 수족구, 3주 만에 2.2배",
-    "keypoint": "수족구 7월 동향: 27주차 의사환자 분율 1,000명당 19.4명으로 24주차 8.9명 대비 약 2.2배, 0~6세는 27.2명",
-    "evidence": "질병관리청 보도참고자료(수족구병 27주차 동향), 발표일 원문 확인 필요",
-    "link": "https://kdca.go.kr/bbs/kdca/42/308285/download.do",
-    "quote": "",
-    "verdict": "확인 필요",
+    "topic": "2026년 수족구, 7월 넷째 주 정점…12주 새 1.1명에서 36.1명으로",
+    "prev_topic": "7월 수족구, 3주 만에 2.2배",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "수족구 7월 동향: 2026년 27주차 의사환자 분율은 외래환자 1,000명당 19.4명으로 24주차 8.9명 대비 약 2.2배, 0~6세는 27.2명",
+        "source": "질병관리청 감염병관리과, 보도참고자료 「최근 한 달간 수족구병 2배 이상 증가, 수족구병 환자는 집에서 쉬게 해주세요!」, 2026.07.10",
+        "link": "https://kdca.go.kr/bbs/kdca/42/308285/download.do",
+        "quote": "27주차 수족구병 의사환자분율*은 1,000명 당 19.4명으로 24주차 8.9명 대비 약 2.2배 높게 나타났으며, 특히, 0~6세가 1,000명 당 27.2명으로 높았다."
+      },
+      {
+        "type": "현황",
+        "point": "2026년 30주(7.19~7.25) 수족구 의사환자분율은 1,000명당 36.1명, 0~6세 48.3명. 19주 1.1명에서 약 33배로 늘어남.",
+        "source": "질병관리청 감염병관리과, 보도참고자료 「수족구병 유행 지속, 아프면 어린이집·유치원 등원하지 마세요!」, 2026.08.03",
+        "link": "https://www.kdca.go.kr/bbs/kdca/41/312083/artclView.do",
+        "quote": "30주(7.19.~7.25.)차 수족구병 의사환자분율*은 외래환자 1,000명 당 36.1명이며, 특히, 0~6세가 1,000명 당 48.3명으로 올해 들어 가장 높은 수치를 보였다."
+      },
+      {
+        "type": "현황",
+        "point": "28~37주 가운데 30주(36명)가 가장 높았고 이후 줄었지만 33주 31.8명, 37주(9.6~9.12)에도 15.0명.",
+        "source": "질병관리청, 「감염병 표본감시 주간소식지」 2026년 37주(9.6~9.12), 2026.09 (경기도교육청 게시본)",
+        "link": "https://www.goe.go.kr/resource/goe/na/bbs_1931/2026/09/e9f5deb4-0f3c-4597-9676-83307e596094.pdf",
+        "quote": "전체 26.4 31 36 34.5 32.4 31.8 28.7 22.6 18.6 15.0"
+      },
+      {
+        "type": "연구",
+        "point": "중국 EV71 유행 4건 조사에서 환자 집 검체 170개 중 25개(14.71%)가 양성이고, 그중 13개(52%)가 장난감. 유치원 환경 검체는 49개 중 3개(6.12%) 양성.",
+        "source": "중국 연구진, 수족구병 유행 4건의 EV71 환경검체 조사, Experimental and Therapeutic Medicine, 2018 (중국, DOI 10.3892/etm.2018.6484)",
+        "link": "https://www.spandidos-publications.com/10.3892/etm.2018.6484/download",
+        "quote": "Most of the 25 positive specimens were detected in toys and stationery, of which 13 were toys (52.00%) and 6 were stationery (24.00%)."
+      }
+    ],
+    "verdict": "확정",
+    "note": "기존 근거의 빈 원문을 채움: 2026.07.10 보도참고자료(2026년 27주). 수치 모두 원문과 일치. 36.1명은 8월 3일 발표값, 37주 주간소식지에는 30주 36명으로 표기(0~6세 48.3명→48명). 정점은 28~37주 표에서 가장 높은 주를 말하며 38주 이후는 확인하지 못함. 장난감 조사는 중국 EV71 환자 집의 검체 170개 기준 유전자 검출로 감염력과 다름. 분율은 외래환자 1,000명당 의사환자 수이며 인구 대비가 아님.",
     "target": "어린이집·유치원",
-    "keywords": "수족구, 여름",
-    "note": "PDF 원문을 이 환경에서 열지 못함. 수치·연도는 검색 요약에서만 확인."
+    "keywords": "수족구, 여름"
   },
   {
     "id": "2607-vibrio-para",
     "month": 7,
     "month_reason": "여름 회·해산물 소비",
-    "product": "food",
+    "product": "sanitizer70",
+    "product_reason": "회를 다룬 칼·도마의 살균소독으로 연결",
     "topic": "장염비브리오, 먹고 평균 12시간 뒤 증상",
-    "keypoint": "장염비브리오: 급성 위장염으로 잠복시간 3~40시간, 평균 12시간",
-    "evidence": "식품의약품안전처, 정책브리핑 「여름철, 4가지 식중독의 원인·예방법」, 2019.08.12",
-    "link": "https://www.korea.kr/news/healthView.do?newsId=148863628",
-    "quote": "장염비브리오 장관감염증은 급성 위장염으로 잠복시간은 3~40시간으로 평균 12시간이다.",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "장염비브리오: 급성 위장염으로 잠복시간 3~40시간, 평균 12시간",
+        "source": "식품의약품안전처, 정책브리핑 「여름철, 4가지 식중독의 원인·예방법」, 2019.08.12",
+        "link": "https://www.korea.kr/news/healthView.do?newsId=148863628",
+        "quote": "장염비브리오 장관감염증은 급성 위장염으로 잠복시간은 3~40시간으로 평균 12시간이다."
+      },
+      {
+        "type": "사례",
+        "point": "2017년 9월 서울 중랑구 바자회에서 약 299명 중 237명이 장염비브리오로 발병. 의심 음식은 회가 아니라 김밥으로, 오징어와 김밥용 달걀지단을 같은 도마·칼로 손질. 평균 잠복기 7시간(4~36시간)",
+        "source": "Jung, 「A foodborne outbreak of gastroenteritis caused by Vibrio parahaemolyticus associated with cross-contamination from squid in Korea」, Epidemiology and Health, 2018.11 (한국)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6367201",
+        "quote": "In-depth investigation found that squid, an ingredient of Korean pancake, and egg sheets, an ingredient of kimbap, were prepared using the same cutting board and knife\nThe average incubation period of the epidemic after starting the bazaar was 7 hours."
+      },
+      {
+        "type": "연구",
+        "point": "장염비브리오는 37℃ 배양에서 11~13분마다, 빠를 때는 9~10분마다 두 배로 증식. 실험실 대장균(약 20분)보다 빠름",
+        "source": "Katoh, 「On the Generation Time of Vibrio parahaemolyticus Fujino」, 일본세균학잡지 20(2-3), 1965 (일본)",
+        "link": "https://www.jstage.jst.go.jp/article/jsb1944/20/2-3/20_2-3_94/_article/-char/en",
+        "quote": "was demonstrated to have a generation time of 11-13min. (sometimes 9-10min.) when cultivated at 37°C"
+      },
+      {
+        "type": "연구",
+        "point": "2021~2022년 국내에서 팔린 광어·우럭 회 500건 중 장염비브리오 17개 균주 분리. 17개 중 10개(58.8%)가 암피실린 내성",
+        "source": "「Antibiotic Resistance and Characteristics of Vibrio parahaemolyticus Isolated from Seafood Distributed in South Korea from 2021 to 2022」, Microorganisms, 2025 (한국)",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/40732075/",
+        "quote": "A total of 500 fish samples were analyzed, from which 17 V. parahaemolyticus isolates were obtained."
+      }
+    ],
     "verdict": "확정",
+    "note": "잠복기는 자료마다 다름: 식약처 3~40시간(평균 12시간), 2017년 서울 사례 4~36시간(평균 7시간). 대안 제목: \"회를 안 먹어도 장염비브리오, 원인은 김밥이었다\". 서울 사례에서 남은 김밥과 조리환경 검체에서는 균이 나오지 않아 \"추정\" 표현 유지. 암피실린 내성 수치는 카드에 꼭 쓸 필요 없음. 증식 속도는 염분을 맞춘 배양액 조건. 2025~2026년 환자 통계는 이번 조사에서 추가하지 못함.",
     "target": "횟집·해산물 음식점",
     "keywords": "장염비브리오, 회"
   },
@@ -118,30 +351,85 @@
     "id": "2607-water-sep",
     "month": 7,
     "month_reason": "휴가철 수인성 감염병",
-    "product": "handwash",
-    "topic": "물·음식 감염병, 초여름부터 9월까지 위험",
-    "keypoint": "수인성·식품매개감염병 시기와 수칙: 여름이 시작될 때부터 9월까지 발생 가능성이 높고, 흐르는 물에 30초 이상 비누로 손 씻기",
-    "evidence": "질병관리청, 정책브리핑 카드뉴스 「여름철 식탁 위 감염병 주의!」, 2026.06.30",
-    "link": "https://www.korea.kr/multi/visualNewsView.do?newsId=148967346",
-    "quote": "수인성·식품매개감염병은 여름이 시작되는 시기부터 9월까지 발생 가능성이 높아집니다. / 흐르는 물에 30초 이상 비누로 손 씻기",
+    "product": "hand_dryer",
+    "product_reason": "젖은 손이 세균을 더 옮긴다는 주제라 손 건조기로 연결",
+    "topic": "씻고 안 말린 손, 피부에 닿자 세균 6만8천 개가 옮겨갔다",
+    "prev_topic": "물·음식 감염병, 초여름부터 9월까지 위험",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "수인성·식품매개감염병 시기와 수칙: 여름이 시작될 때부터 9월까지 발생 가능성이 높고, 흐르는 물에 30초 이상 비누로 손 씻기",
+        "source": "질병관리청, 정책브리핑 카드뉴스 「여름철 식탁 위 감염병 주의!」, 2026.06.30",
+        "link": "https://www.korea.kr/multi/visualNewsView.do?newsId=148967346",
+        "quote": "수인성·식품매개감염병은 여름이 시작되는 시기부터 9월까지 발생 가능성이 높아집니다.\n흐르는 물에 30초 이상 비누로 손 씻기"
+      },
+      {
+        "type": "연구",
+        "point": "씻은 뒤 말리지 않은 손이 피부에 닿으면 세균 약 68,000개가 옮겨갔다. 천 수건 10초와 온풍 20초로 말리면 140개로 99.8% 줄었다.",
+        "source": "Patrick 외(뉴질랜드), 「Residual moisture determines the level of touch-contact-associated bacterial transfer following hand washing」, Epidemiology and Infection, 1997",
+        "link": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/096E367EA0A0363A4BD750AE8A174DE2/S0950268897008261a.pdf/residual-moisture-determines-the-level-of-touch-contact-associated-bacterial-transfer-following-hand-washing.pdf",
+        "quote": "A 10 s cloth towel–20 s air\ntowel protocol reduced the bacterial numbers translocating to skin, food and utilities on touch\ncontact to 140, 655 and 28 respectively"
+      },
+      {
+        "type": "현황",
+        "point": "2026년 7월 넷째 주까지 세균성 장관감염증 신고 환자는 6,820명으로 전년 같은 기간 5,523명보다 23.5% 많았다. 캄필로박터균 환자는 한 주 새 178명에서 365명으로 늘었다.",
+        "source": "질병관리청, 「본격적인 무더위, 장관감염증 예방에 각별한 주의 필요!」, 2026.07.31",
+        "link": "https://www.kdca.go.kr/bbs/kdca/42/312034/artclView.do",
+        "quote": "올해 7월 넷째 주 세균성 장관감염증 신고환자 수는 전년 누적 동기간 대비 23.5%(5,523명→6,820명) 증가한 것으로 나타났다."
+      },
+      {
+        "type": "현황",
+        "point": "2023~2024년 수인성·식품매개감염병 355건 중 70.7%(251건)가 5~9월에 발생했다.",
+        "source": "뉴시스(질병관리청 인용), 「수인성 감염병 70%가 5~9월에 발생」, 2025.08.06",
+        "link": "https://mobile.newsis.com/view/NISX20250806_0003280394",
+        "quote": "355건 가운데 70.7%(251건)가 늦봄인 5월부터 9월에 발생"
+      }
+    ],
     "verdict": "확정",
+    "note": "6월 '장출혈성대장균' 주제와 같은 출처(기존 근거). 손 건조 실험은 1997년 뉴질랜드의 일반 세균 수 실험으로 감염 예방 효과를 본 것이 아니다. 제품 효능 근거로 쓰지 않는다. 355건(2023~2024년)은 기사 수치로, 질병관리청 집단발생 통계(2023년 601건, 2024년 537건)와 집계 범위가 달라 함께 쓰지 않는다.",
     "target": "휴게소·리조트·캠핑장 화장실",
-    "keywords": "수인성 감염병, 손씻기",
-    "note": "6월 '장출혈성대장균' 주제와 같은 출처."
+    "keywords": "수인성 감염병, 손씻기"
   },
   {
     "id": "2607-aircon-temp",
     "month": 7,
     "month_reason": "냉방 가동 최고조",
     "product": "air",
-    "topic": "냉방 실내온도 25~28℃, 바깥과 차이는 5~8℃",
-    "keypoint": "냉방 적정 온도: 실내 온도 25~28℃, 실내외 온도 차이 5~8℃ 유지, 1시간에 한 번 환기(어려우면 2~3시간마다 20분)",
-    "evidence": "하이닥, 정책브리핑 「두통에 으슬으슬 추운 냉방병의 예방법」, 2015.07.13",
-    "link": "https://www.korea.kr/news/healthView.do?newsId=148797890",
-    "quote": "실내 온도를 25~28℃, 실내 온도 차이를 5~8℃ 정도로 유지한다. / 1시간에 한 번 정도는 환기를 시키되, 힘들 경우 2~3시간마다 20분씩 환기를 시킨다.",
+    "topic": "사무실 온도 기준은 ‘평균 남성’의 대사율로 만들어졌다",
+    "prev_topic": "냉방 실내온도 25~28℃, 바깥과 차이는 5~8℃",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "냉방 적정 온도: 실내 온도 25~28℃, 실내외 온도 차이 5~8℃ 유지, 1시간에 한 번 환기(어려우면 2~3시간마다 20분)",
+        "source": "하이닥, 정책브리핑 「두통에 으슬으슬 추운 냉방병의 예방법」, 2015.07.13",
+        "link": "https://www.korea.kr/news/healthView.do?newsId=148797890",
+        "quote": "실내 온도를 25~28℃, 실내 온도 차이를 5~8℃ 정도로 유지한다.\n1시간에 한 번 정도는 환기를 시키되, 힘들 경우 2~3시간마다 20분씩 환기를 시킨다."
+      },
+      {
+        "type": "연구",
+        "point": "실내 온도 기준은 1960년대 모델에 바탕을 두며, 핵심값인 대사율이 ‘평균 남성’ 기준이라 여성의 대사율을 최대 35% 높게 잡을 수 있음.",
+        "source": "Kingma B, van Marken Lichtenbelt W(네덜란드), 「Energy consumption in buildings and female thermal demand」, Nature Climate Change, 2015.08.03",
+        "link": "https://www.nature.com/articles/nclimate2741",
+        "quote": "Standard values for one of its primary variables—metabolic rate—are based on an average male, and may overestimate female metabolic rate by up to 35% (ref. 3)."
+      },
+      {
+        "type": "연구",
+        "point": "독일 실험에서 실내 온도가 1℃ 오를 때 여성의 수학 정답 수는 1.76% 늘었고, 남성의 감소(0.63%)는 통계적으로 유의하지 않았음.",
+        "source": "Chang TY, Kajackaite A(미국·독일), 「Battle for the thermostat」, PLoS One 14(5):e0216362, 2019.05.22",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6530830/",
+        "quote": "a one-degree Celsius increase in ambient temperature is associated with 0.17 (1.76%) increase in the number of math questions correctly answered by women"
+      },
+      {
+        "type": "연구",
+        "point": "서울 사무실에서 근무자 62명에게 여름 40일간 하루 5회 물은 결과, 만족한다고 답한 때의 실내 온도는 평균 26.3℃.",
+        "source": "공효주 외(경희대), 「온열환경기준에 따른 여름철 사무실의 열쾌적성 평가」, 한국생태환경건축학회논문집 11(3), 2011.06",
+        "link": "https://koreascience.kr/article/JAKO201130360544641.pdf",
+        "quote": "재실자가 만족하는 실내온도는 평균 26.30도로 권장냉방온도에 적합한 것으로 나타났다."
+      }
+    ],
     "verdict": "확정",
+    "note": "기존 근거는 2015년 자료이고 원문 표현은 ‘실내 온도 차이를 5~8℃’로 되어 있음(문맥상 실내외 차이). 대사율 연구는 유럽 기준 모델 이야기이며 국내 권장온도를 검증한 것이 아님. 온도·성적 실험은 대학생 대상 단시간 과제로 사무직 생산성으로 확대하지 말 것. 국내 설문은 한 건물 62명.",
     "target": "사무실·매장",
-    "keywords": "냉방 온도, 환기",
-    "note": "2015년 자료."
+    "keywords": "냉방 온도, 환기"
   }
 ]

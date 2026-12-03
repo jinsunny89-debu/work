@@ -4,85 +4,220 @@
     "month": 8,
     "month_reason": "해수 온도가 가장 높은 8~9월",
     "product": "food",
-    "topic": "비브리오패혈증, 걸리면 사망률 50% 이상",
-    "keypoint": "비브리오패혈증: 간질환·면역저하 고위험군에서 매년 100명 미만 발생, 발생하면 사망률 50% 이상",
-    "evidence": "질병관리청 국가건강정보포털 「비브리오 패혈증」(업데이트 2026.04.06)",
-    "link": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5372",
-    "quote": "국내에서는 간질환을 갖고 있거나 면역저하 상태에 있는 고위험군에서 매년 100명 미만의 환자가 지속적으로 발생하고 있습니다. / 일단 발생할 경우 사망률이 50％ 이상인 매우 심각하고 위중한 질환이므로 발생하지 않도록 예방하는 것이 매우 중요합니다.",
+    "topic": "비브리오패혈증 2025년 68명 중 26명 사망, 얼린 바지락을 끓여 먹고 걸린 사례도 있다",
+    "merged": [
+      {
+        "id": "2608-vibrio-50",
+        "topic": "비브리오패혈증, 2025년 환자 68명 중 26명이 숨졌다"
+      },
+      {
+        "id": "2608-vibrio-85",
+        "topic": "얼린 바지락을 끓여 먹고도 비브리오패혈증, 손질 과정이 변수"
+      }
+    ],
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "비브리오패혈증: 간질환·면역저하 고위험군에서 매년 100명 미만 발생, 발생하면 사망률 50% 이상",
+        "source": "질병관리청 국가건강정보포털 「비브리오 패혈증」(업데이트 2026.04.06)",
+        "link": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5372",
+        "quote": "국내에서는 간질환을 갖고 있거나 면역저하 상태에 있는 고위험군에서 매년 100명 미만의 환자가 지속적으로 발생하고 있습니다.\n일단 발생할 경우 사망률이 50％ 이상인 매우 심각하고 위중한 질환이므로 발생하지 않도록 예방하는 것이 매우 중요합니다."
+      },
+      {
+        "type": "현황",
+        "point": "2025년 비브리오패혈증 환자 68명 중 26명 사망(잠정, 약 38%). 환자는 9월 25명, 8월 18명, 10월 17명 순",
+        "source": "질병관리청, 「올해 첫 비브리오패혈증 환자 발생, 해산물 섭취 주의하세요!」(보도참고자료 PDF), 2026.04.24",
+        "link": "https://www.kdca.go.kr/bbs/kdca/42/306581/download.do",
+        "quote": "’25년 68(26) 0 0 0 0 1 2(1) 2(2) 18(9) 25(5) 17(8) 3(1) 0"
+      },
+      {
+        "type": "연구",
+        "point": "2023년 환자 69명 중 27명 사망(치명률 39.1%). 환자의 91.3%가 8~10월에 집중됐고, 5명(7.4%)은 음식이 아니라 상처가 바닷물에 닿아 감염된 것으로 추정",
+        "source": "질병관리청, 「2023년 비브리오패혈증 환자 및 사망자의 역학적 특성」, 주간 건강과 질병, 2024 (한국)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12480332",
+        "quote": "In 2023, there were 69 patients with V. vulnificus sepsis (patients or probable patients) and 27 deaths, with a fatality rate of 39.1%.\nthere were also five (7.4%) cases presumed to have been infected after wounded skin was exposed to seawater"
+      },
+      {
+        "type": "연구",
+        "point": "2003~2016년 국내 환자 761명 분석: 96.1%가 기저질환이 있었고 가장 많은 것은 간경변(56.3%). 치명률은 48.9%",
+        "source": "「Epidemiologic Characteristics and Case Fatality Rate of Vibrio vulnificus Infection: Analysis of 761 Cases From 2003 to 2016 in Korea」, J Korean Med Sci, 2022 (한국)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8901877",
+        "quote": "Of the patients, 96.1% had underlying diseases, the most common of which was liver cirrhosis (56.3%). The case fatality rate was 48.9%."
+      },
+      {
+        "type": "기존",
+        "point": "어패류 처리: 흐르는 물에 씻은 뒤 85℃ 이상 가열하고 다시 흐르는 수돗물에 씻어 섭취",
+        "source": "질병관리청 국가건강정보포털 「비브리오 패혈증」(업데이트 2026.04.06)",
+        "link": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5372",
+        "quote": "어패류는 흐르는 물에 깨끗이 씻은 후 85℃ 이상으로 가열 처리하고, 다시 흐르는 수돗물에 깨끗이 씻은 후 섭취합니다."
+      },
+      {
+        "type": "사례",
+        "point": "2025년 5월 확진된 충남 70대 환자는 2024년 직접 캐서 영하 24℃에 얼려 둔 바지락을 끓여 먹음. 함께 먹은 가족은 감염되지 않았고, 질병청은 해동·손질 중 손과 조리도구를 통한 교차오염 가능성을 배제할 수 없다고 봄",
+        "source": "파이낸셜뉴스(질병관리청 역학조사 보도), 2026.04.06",
+        "link": "https://www.fnnews.com/news/202604060715126128",
+        "quote": "해동수나 식재료 자체에 잔존하던 균이 조리 도구 또는 손을 통해 감염으로"
+      },
+      {
+        "type": "기준",
+        "point": "조개는 껍질이 열렸다고 바로 먹는 것이 아니라 열린 뒤 5분 더 끓이고, 찔 때는 9분 이상 더 익히는 것이 질병청 기준",
+        "source": "질병관리청, 「올해 첫 비브리오패혈증 환자 발생, 해산물 섭취 주의하세요!」, 2026.04.24",
+        "link": "https://www.kdca.go.kr/bbs/kdca/42/310858/artclView.do",
+        "quote": "어패류는 껍질이 열리고 나서 5분동안 더 끓이고, 증기로 익히는 경우에는 9분이상 더 요리해야 함"
+      },
+      {
+        "type": "연구",
+        "point": "미국 걸프만 굴의 속살 온도를 50℃ 넘게 1~4분 유지한 상업용 열처리에서 비브리오패혈균과 총세균이 1~4 log(10분의 1~1만분의 1 수준) 감소. 감소 폭이 넓어 85℃ 기준과는 차이가 있음",
+        "source": "「Effects of a commercial heat-shock process on Vibrio vulnificus in the American oyster」, Journal of Food Protection, 1999 (미국)",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/10571315/",
+        "quote": "After 1 to 4 min at internal oyster meat temperatures exceeding 50 degrees C, shellstock oysters were shucked, chilled, washed, and packed. V. vulnificus and total bacterial levels in Gulf Coast oysters were significantly reduced from 1 to 4 logs in the finished product."
+      }
+    ],
     "verdict": "확정",
-    "target": "횟집·수산물 취급 매장",
-    "keywords": "비브리오패혈증, 어패류"
-  },
-  {
-    "id": "2608-vibrio-85",
-    "month": 8,
-    "month_reason": "해산물 성수기",
-    "product": "food",
-    "topic": "어패류는 85℃ 이상 가열한 뒤 다시 씻기",
-    "keypoint": "어패류 처리: 흐르는 물에 씻은 뒤 85℃ 이상 가열하고 다시 흐르는 수돗물에 씻어 섭취",
-    "evidence": "질병관리청 국가건강정보포털 「비브리오 패혈증」(업데이트 2026.04.06)",
-    "link": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5372",
-    "quote": "어패류는 흐르는 물에 깨끗이 씻은 후 85℃ 이상으로 가열 처리하고, 다시 흐르는 수돗물에 깨끗이 씻은 후 섭취합니다.",
-    "verdict": "확정",
-    "target": "음식점 주방",
-    "keywords": "어패류 가열, 비브리오"
+    "note": "기존 근거의 \"사망률 50% 이상\"은 질병청 일반 설명이고, 최근 국내 실측은 더 낮음: 2021~2025년 284명 중 114명 사망(약 40%, 표 합산), 2025년 약 38%. 카드에는 연도가 있는 실측값 사용 권장. 2025년은 잠정통계. 첫 인용문은 월별 표의 행으로 \"환자(사망)\", 1월부터 12월 순. 8월은 정점의 시작이고 환자 최다 달은 9월. 48.9%는 2011~2016년 신고 325명으로 계산한 값. / 충남 사례는 간염·간경변·간암 수술 이력이 있는 고위험군 1명. \"끓여도 소용없다\"로 쓰지 않기(가열 부족인지 교차오염인지 확정되지 않음). 기존 근거의 \"가열 뒤 다시 씻기\"는 질병청 국가건강정보포털에 있는 문장이지만, 같은 질병청의 2026.04.24 보도자료 수칙에는 가열 뒤 다시 씻으라는 내용이 없어 제목에서 뺌. 굴 열처리 연구는 껍데기 까기용 공정으로 조리 기준이 아님.",
+    "target": "횟집·수산물 취급 매장, 음식점 주방",
+    "keywords": "비브리오패혈증, 어패류, 어패류 가열, 비브리오"
   },
   {
     "id": "2608-je-death",
     "month": 8,
     "month_reason": "일본뇌염 매개모기 최다 시기",
-    "product": "pest",
-    "topic": "일본뇌염, 세계적으로 해마다 68,000명",
-    "keypoint": "일본뇌염 세계 현황: WHO 자료로 매년 68,000여 명 발생, 그중 약 13,600~20,400명 사망",
-    "evidence": "질병관리청 국가건강정보포털 「일본뇌염」(업데이트 2025.04.09)",
-    "link": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6247",
-    "quote": "세계보건기구의 자료에 따르면 전 세계적으로 매년 68,000여 명의 환자가 발생하고 있으며, 그 중 약 13,600~20,400명이 사망하는 것으로 나타났습니다.",
+    "product": "screen",
+    "product_reason": "모기가 실내로 들어오는 길을 막는 방충망으로 연결",
+    "topic": "일본뇌염, WHO 새 추정은 매년 약 10만 명",
+    "prev_topic": "일본뇌염, 세계적으로 해마다 68,000명",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "일본뇌염 세계 현황: WHO 자료로 매년 68,000여 명 발생, 그중 약 13,600~20,400명 사망",
+        "source": "질병관리청 국가건강정보포털 「일본뇌염」(업데이트 2025.04.09)",
+        "link": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6247",
+        "quote": "세계보건기구의 자료에 따르면 전 세계적으로 매년 68,000여 명의 환자가 발생하고 있으며, 그 중 약 13,600~20,400명이 사망하는 것으로 나타났습니다."
+      },
+      {
+        "type": "현황",
+        "point": "WHO 최신 설명자료(2024)는 문헌·모형 추정치로 매년 약 10만 명 발생, 약 2만 5천 명 사망을 제시. 감염 약 250건 중 1건이 중증으로 진행",
+        "source": "WHO, 「Japanese encephalitis」 Fact sheet, 2024.08.06",
+        "link": "https://www.who.int/news-room/fact-sheets/detail/japanese-encephalitis",
+        "quote": "A literature review and modelling study estimates about 100 000 clinical cases (95% CI: 61 720–157 522) of JE globally each year, with approximately 25 000 deaths (95% CI: 14 550–46 031).\napproximately 1 in 250 infections results in severe clinical illness."
+      },
+      {
+        "type": "사례",
+        "point": "호주는 직전 10년간 신고가 15명뿐이었는데 2022년 4월 28일까지 37명(사망 3명) 발생. 4개 주 돼지농장 73곳에서도 바이러스 검출",
+        "source": "WHO, 「Japanese encephalitis - Australia」 Disease Outbreak News, 2022.04.28",
+        "link": "https://www.who.int/emergencies/disease-outbreak-news/item/2022-DON365",
+        "quote": "The number of JE cases and deaths reported in 2022 is unusually high as compared to only 15 cases notified in Australia in the ten years prior to this outbreak."
+      },
+      {
+        "type": "현황",
+        "point": "호주는 2024~25년 여름에도 9명이 발생해 5명이 숨졌고, 돼지농장 20곳 이상이 감염",
+        "source": "호주 CSIRO, 「The science behind Japanese encephalitis virus」, 2025.12.19",
+        "link": "https://www.csiro.au/en/news/all/articles/2025/december/science-explainer-japanese-encephalitis",
+        "quote": "in the 2024-25 summer, Australia had nine human cases, including five deaths, as well as over 20 infected pig farms."
+      },
+      {
+        "type": "사례",
+        "point": "중국 우한에서 2025년 10월 생후 21일 신생아가 일본뇌염 바이러스 5형에 감염돼 발병, 11월 7일 사망. 2009년 이후 중국 본토 감시에서는 1형만 나오고 있었음",
+        "source": "중국 Zou 외, 「Human Infection with Japanese Encephalitis Virus Genotype V, China, 2025」, Emerging Infectious Diseases, 2026.10",
+        "link": "https://wwwnc.cdc.gov/eid/article/32/10/25-1876_article",
+        "quote": "We report a fatal case of JEV GV infection, highlighting the persistent and evolving threat posed by this genotype."
+      }
+    ],
     "verdict": "확정",
+    "note": "국가건강정보포털의 68,000명·13,600~20,400명은 WHO의 예전 추정, 2024년 WHO 설명자료는 약 10만 명·2만 5천 명(신뢰구간 넓음). 둘 다 신고 수가 아닌 추정치라 증가 추세로 해석하면 안 됨. 호주 2022년 유행의 최종 집계는 CSIRO 기준 41명·사망 6명. 신생아 사망 사례는 카드에서 공포 조장이 되지 않게 주의. 5월 일본뇌염 항목과 첫 근거 출처가 같음.",
     "target": "공동주택·축사 인근",
-    "keywords": "일본뇌염, 모기 방제",
-    "note": "5월 일본뇌염 주제와 같은 출처."
-  },
-  {
-    "id": "2608-salmo-sep",
-    "month": 8,
-    "month_reason": "늦여름까지 살모넬라 지속",
-    "product": "food",
-    "topic": "살모넬라는 9월 말까지 이어진다",
-    "keypoint": "살모넬라 지속: 과거 5년 발생 경향으로 볼 때 9월 말까지 살모넬라균감염증 발생이 이어질 것으로 예상",
-    "evidence": "질병관리청, 정책브리핑 「Q&A로 알아보는 ‘살모넬라감염증’」, 2021.08.24",
-    "link": "https://www.korea.kr/news/healthView.do?newsId=148892024",
-    "quote": "특히 올해 8~9월 평균기온은 평년 대비 비슷하거나 높을 것으로 예상되며*, 과거 5년 발생경향을 고려했을 때 9월말까지 살모넬라균감염증의 발생이 지속될 것으로 예상된다고 밝혔다.",
-    "verdict": "확정",
-    "target": "음식점·급식소",
-    "keywords": "살모넬라, 늦여름",
-    "note": "2021년 자료."
+    "keywords": "일본뇌염, 모기 방제"
   },
   {
     "id": "2608-campy-trend",
     "month": 8,
     "month_reason": "여름 닭요리 소비",
-    "product": "food",
-    "topic": "캠필로박터 식중독 환자, 4년 새 231명→831명",
-    "keypoint": "캠필로박터 증가: 2013년 6건(231명)→2016년 15건(831명)",
-    "evidence": "식품의약품안전처, 정책브리핑 「생닭 조리·보관 시 캠필로박터균 조심하세요!」, 2017.07.07",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148839251",
-    "quote": "캠필로박터 식중독 발생건수(환자 수)는 2013년 6건(231명), 2014년 18건(490명), 2015년 22건(805명), 2016년 15건(831명)으로 꾸준히 증가하는 추세다.",
+    "product": "kitchen_clean",
+    "product_reason": "생닭을 다룬 주방의 세정으로 연결",
+    "topic": "캠필로박터 환자, 2026년 7월 한 달 새 116명에서 365명으로",
+    "prev_topic": "캠필로박터 식중독 환자, 4년 새 231명→831명",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "캠필로박터 증가: 2013년 6건(231명)→2016년 15건(831명)",
+        "source": "식품의약품안전처, 정책브리핑 「생닭 조리·보관 시 캠필로박터균 조심하세요!」, 2017.07.07",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148839251",
+        "quote": "캠필로박터 식중독 발생건수(환자 수)는 2013년 6건(231명), 2014년 18건(490명), 2015년 22건(805명), 2016년 15건(831명)으로 꾸준히 증가하는 추세다."
+      },
+      {
+        "type": "현황",
+        "point": "2026년 7월 병원급 표본감시에서 캠필로박터균 환자는 1주 116명에서 4주 365명으로 증가. 넷째 주는 전주(178명) 대비 105% 증가",
+        "source": "질병관리청, 「본격적인 무더위, 장관감염증 예방에 각별한 주의 필요!」, 2026.07.31",
+        "link": "https://www.kdca.go.kr/bbs/kdca/42/312034/artclView.do",
+        "quote": "캄필로박터균 (7월1주) 116명 → (7월2주) 139명 → (7월3주) 178명 → (7월4주) 365명"
+      },
+      {
+        "type": "연구",
+        "point": "건강보험 청구자료(2016~2020년) 분석에서 코로나19 첫해 세균성·바이러스성 장염은 줄었지만 캠필로박터 장염은 모든 연령대에서 증가. 어린이·청소년에서 두드러짐",
+        "source": "Cho 외, 「Epidemiologic and Clinical Features of Campylobacter Enteritis Before and During COVID-19 in Korea」, J Korean Med Sci, 2023 (한국)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9988435",
+        "quote": "However, unlike other causes of enteritis, even after COVID-19, Campylobacter enteritis increased in all age groups."
+      },
+      {
+        "type": "현황",
+        "point": "2025년 식중독 통계에서 캠필로박터 제주니는 16건. 2016년 15건과 비슷한 건수로, 식중독 사건 수는 계속 늘기만 한 것은 아님",
+        "source": "푸드투데이(식약처 2025년 식중독 통계 보도), 2026.08.07",
+        "link": "https://www.foodtoday.or.kr/news/article.html?no=207005",
+        "quote": "캠필로박터 제주니와 클로스트리디움 퍼프린젠스가 각각 16건으로 집계됐다."
+      }
+    ],
     "verdict": "확정",
+    "note": "기존 근거는 2017년 자료이며 \"꾸준히 증가\"는 2013~2016년 환자 수 기준(건수는 2015년 22건에서 2016년 15건으로 감소). 식중독 사건 통계(2016년 15건 831명, 2025년 16건 432명: 식약처 2026.08.07 보도자료 표)로는 장기 증가라고 말하기 어려움. 질병청 병원 표본감시는 최근 10년 증가세로 봄. 2026년 값은 잠정통계.",
     "target": "치킨·삼계탕 업장",
-    "keywords": "캠필로박터 추이",
-    "note": "2017년 자료."
+    "keywords": "캠필로박터 추이"
   },
   {
     "id": "2608-flood",
     "month": 8,
     "month_reason": "태풍·집중호우 시기",
-    "product": "food",
-    "topic": "물에 잠겼던 식품은 버리기",
-    "keypoint": "침수 대응: 가열하지 않는 채소는 염소 소독액(100ppm)에 5분 이상 담근 뒤 3회 이상 헹구고, 조리 음식은 2시간 이내 섭취",
-    "evidence": "식품의약품안전처, 정책브리핑 「식약처 “침수 의심 식품 폐기해야…식중독 각별히 주의”」, 2022.08.10",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148904584",
-    "quote": "샐러드와 생채 무침 등 가열 조리하지 않는 채소는 염소 소독액(100ppm)에서 5분 이상 담근 후 3회 이상 수돗물로 충분히 헹군 다음 조리한다.",
+    "product": "disinfect",
+    "product_reason": "침수된 시설의 청소·소독 주제라 살균소독 서비스로 연결",
+    "topic": "홍수·태풍 2주 뒤, 세균성이질 발생률 3.1배",
+    "prev_topic": "물에 잠겼던 식품은 버리기",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "침수 대응: 침수됐거나 침수가 의심되는 식품은 폐기, 가열하지 않는 채소는 염소 소독액(100ppm)에 5분 이상 담근 뒤 3회 이상 헹구고, 조리 음식은 2시간 이내 섭취",
+        "source": "식품의약품안전처, 정책브리핑 「식약처 “침수 의심 식품 폐기해야…식중독 각별히 주의”」, 2022.08.10",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148904584",
+        "quote": "침수되었거나 침수가 의심되는 식품은 폐기해야 한다.\n샐러드와 생채 무침 등 가열 조리하지 않는 채소는 염소 소독액(100ppm)에서 5분 이상 담근 후 3회 이상 수돗물로 충분히 헹군 다음 조리한다."
+      },
+      {
+        "type": "연구",
+        "point": "2001~2009년 국내 홍수·태풍 65건을 분석한 결과, 재난 2주째 발생률은 재난 전보다 세균성이질 3.10배, 비브리오패혈증 2.49배 높았다.",
+        "source": "Na 외(한국), 「Incidences of Waterborne and Foodborne Diseases After Meteorologic Disasters in South Korea」, Annals of Global Health, 2016~2017",
+        "link": "https://annalsofglobalhealth.org/articles/713",
+        "quote": "the incidences of VVS and shigellosis were 2.49-fold (95% confidence interval, 1.47-4.22) and 3.10-fold (95% confidence interval, 1.21-7.92) higher, respectively, the second week after the disaster."
+      },
+      {
+        "type": "기준",
+        "point": "미국 버지니아주 보건부는 냉장고나 냉동고가 일부라도 홍수에 잠겼다면 안전하지 않으므로 기기 자체를 버리라고 안내한다.",
+        "source": "미국 버지니아주 보건부, 재난 시 식품안전 안내",
+        "link": "https://www.vdh.virginia.gov/environmental-health/food-safety-in-virginia/emergencies/",
+        "quote": "If your refrigerator or freezer was submerged by floodwaters — even partially — it is unsafe to use and must be discarded."
+      },
+      {
+        "type": "현황",
+        "point": "2025년 7월 식약처는 하수·하천이 범람하면 가축 분뇨나 퇴비가 흘러나와 지하수와 농작물을 오염시킬 수 있다고 밝혔다. 침수가 의심만 돼도 폐기 대상이다.",
+        "source": "SBS Biz(식약처 발표), 「집중호우 시기 식중독 '주의보'…\"식재료 관리 철저\"」, 2025.07.16",
+        "link": "https://biz.sbs.co.kr/amp/article/20000247125",
+        "quote": "접촉·침수가 의심되는 식품은 사용하거나 섭취하지 않고 즉시 폐기해야 합니다."
+      },
+      {
+        "type": "사례",
+        "point": "2026년 8월 집중호우 때 초등학교 급식소가 침수돼 진흙을 걷어낸 뒤에도 조리실 청소와 식기 교체가 끝날 때까지 급식을 만들지 못했다.",
+        "source": "YTN, 「침수된 식품은 다 폐기해야...수해 지역 감염병 주의」, 2026.08.23",
+        "link": "https://www.ytn.co.kr/_ln/0103_202608230526057040",
+        "quote": "당장 학생들의 점심을 지을 순 없습니다."
+      }
+    ],
     "verdict": "확정",
+    "note": "3.1배는 2001~2009년 국내 65개 홍수·태풍 전후 비교(95% 신뢰구간 1.21~7.92로 폭이 넓다). 같은 연구에서 장티푸스·파라티푸스는 유의하게 늘지 않았다. 감염병 증가 원인이 침수 식품이라고 밝힌 연구는 아니다. 기존 원문 문장에 침수 식품 폐기 문장이 없어 같은 페이지에서 보충했다.",
     "target": "침수 피해 음식점·가정",
     "keywords": "침수 식품, 집중호우"
   },
@@ -90,58 +225,208 @@
     "id": "2608-fp-2023",
     "month": 8,
     "month_reason": "9월 식중독 성수기 직전",
-    "product": "food",
-    "topic": "2023년 식중독 359건, 환자 8,789명",
-    "keypoint": "식중독 규모: 2023년 359건·8,789명으로 코로나19 시기 평균 대비 건수 약 1.5배, 환자 2배 이상",
-    "evidence": "식품의약품안전처, 정책브리핑 「‘9월 식중독 주의’…식품 상온 보관 등 부주의로 다수 발생」, 2024.08.22",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148932938",
-    "quote": "지난해 식중독 발생 건수는 359건, 환자수는 8789명으로 코로나19 유행 시기(2020~2022년)와 비교했을 때 평균 발생 건수는 약 1.5배, 환자수는 약 2배 이상 많이 발생한 것으로 나타났다.",
+    "product": "exam",
+    "product_reason": "식품 속 살모넬라를 검사하는 서비스로 연결",
+    "topic": "2025년 식중독 환자 9,780명 중 43%가 살모넬라, 9월에도 늘었다",
+    "merged": [
+      {
+        "id": "2608-fp-2023",
+        "topic": "2025년 식중독 환자 9,780명, 43%가 살모넬라"
+      },
+      {
+        "id": "2608-salmo-sep",
+        "topic": "살모넬라는 9월에도 늘었다, 2026년 37주 231명(전년 같은 주 191명)"
+      }
+    ],
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "식중독 규모: 2023년 359건·8,789명으로 코로나19 시기 평균 대비 건수 약 1.5배, 환자 2배 이상",
+        "source": "식품의약품안전처, 정책브리핑 「‘9월 식중독 주의’…식품 상온 보관 등 부주의로 다수 발생」, 2024.08.22",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148932938",
+        "quote": "지난해 식중독 발생 건수는 359건, 환자수는 8789명으로 코로나19 유행 시기(2020~2022년)와 비교했을 때 평균 발생 건수는 약 1.5배, 환자수는 약 2배 이상 많이 발생한 것으로 나타났다."
+      },
+      {
+        "type": "현황",
+        "point": "2025년 식중독은 319건, 9,780명으로 전년(265건, 7,624명)보다 늘었다. 살모넬라는 79건(25%)인데 환자는 4,248명(43%)이었다.",
+        "source": "식품의약품안전처, 「2025년 식중독 통계 발표, 살모넬라 지속 증가에 따른 예방 당부」, 2026.08.07",
+        "link": "https://www.mfds.go.kr/brd/m_99/down.do?brd_id=ntc0021&seq=50257&data_tp=A&file_seq=2",
+        "quote": "’25년 식중독 건수(319건) 및 환자수(9,780명) 전년(265건, 7,624명) 대비 증가\n살모넬라 식중독이 79건(25%), 4,248명(43%)으로"
+      },
+      {
+        "type": "현황",
+        "point": "2024년은 265건, 7,624명으로 전년보다 건수 26%, 환자 13%가 줄었지만 살모넬라 식중독 건수는 20% 늘었다.",
+        "source": "식품의약품안전처(KDI 경제정책자료 게시본), 「2024년 식중독 통계발표, 주요 원인균은 살모넬라」, 2025.08.29",
+        "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=270363",
+        "quote": "총 265건, 환자수 7,624명으로 전년 대비 발생건수(26%↓), 환자수(13%↓)가 모두 감소했으나"
+      },
+      {
+        "type": "현황",
+        "point": "질병관리청 표본감시의 장관감염증 환자는 2020년 14,087명에서 2025년 30,143명으로 2배 넘게 늘었다.",
+        "source": "머니투데이(질병관리청 인용), 「식중독 환자 5년새 2배↑…환자 몰리는 6~9월 '감염 주의보'」, 2026.07.22",
+        "link": "https://www.mt.co.kr/thebio/2026/07/22/2026072209144650887",
+        "quote": "2020년 1만4087명에서 2025년 3만143명으로 2배 넘게 늘었다."
+      },
+      {
+        "type": "기존",
+        "point": "살모넬라 지속: 과거 5년 발생 경향으로 볼 때 9월 말까지 살모넬라균감염증 발생이 이어질 것으로 예상",
+        "source": "질병관리청, 정책브리핑 「Q&A로 알아보는 ‘살모넬라감염증’」, 2021.08.24",
+        "link": "https://www.korea.kr/news/healthView.do?newsId=148892024",
+        "quote": "특히 올해 8~9월 평균기온은 평년 대비 비슷하거나 높을 것으로 예상되며*, 과거 5년 발생경향을 고려했을 때 9월말까지 살모넬라균감염증의 발생이 지속될 것으로 예상된다고 밝혔다."
+      },
+      {
+        "type": "현황",
+        "point": "2026년 37주(9.6~9.12) 표본감시에서 살모넬라균 신고는 231명으로 세균성 장관감염증의 48.2%. 전년 같은 주 191명보다 많았음. 캠필로박터균은 30주(7.19~7.25) 정점 뒤 감소",
+        "source": "질병관리청, 「감염병 표본감시 주간소식지(K-SenS) 2026년 37주」, 2026.09 (경기도교육청 게재)",
+        "link": "https://www.goe.go.kr/resource/goe/na/bbs_1931/2026/09/e9f5deb4-0f3c-4597-9676-83307e596094.pdf",
+        "quote": "(살모넬라균) 전주 대비 3.6% 증가하였으며, 최근 크게 증가하여 지속적인 모니터링 필요\n(캄필로박터균) 전주 대비 16.8% 감소하였으며, 30주(7.19.~7.25.) 정점 이후 감소 추세 지속"
+      },
+      {
+        "type": "현황",
+        "point": "2025년 식중독이 가장 많았던 달은 7·8월이 아니라 9월. 45건(14%), 1,475명(15%)이며 8월 42건, 7월 37건이 뒤를 이음(전체 식중독 기준)",
+        "source": "식품의약품안전처, 「2025년 식중독 통계 발표, 살모넬라 지속 증가에 따른 예방 당부」(보도자료 PDF), 2026.08.07",
+        "link": "https://www.mfds.go.kr/brd/m_99/down.do?brd_id=ntc0021&seq=50257&data_tp=A&file_seq=2",
+        "quote": "9월이 45건(14%), 환자수 1,475명(15%)으로 가장 많이 발생하였다.\n9월에 이어서는 8월(42건), 7월(37건), 1월(30건) 순으로 나타났다."
+      }
+    ],
     "verdict": "확정",
+    "note": "기존 제목의 2023년 통계(359건·8,789명)보다 최신인 2025년 확정 통계로 바꿨다. 건수는 2023년 359건 → 2024년 265건 → 2025년 319건, 환자는 8,789 → 7,624 → 9,780명. 질병관리청 표본감시 30,143명은 병원 신고 환자 기준이라 식약처 통계와 더하거나 비교하지 않는다. / 기존 근거는 2021년 전망 자료. 9월 최다는 2025년 전체 식중독 기준(살모넬라 단독 월별 수치 아님). 환자 수만 보면 8월 1,454명과 9월 1,475명으로 차이가 작음. K-SenS는 잠정통계.",
     "target": "음식점·급식소",
-    "keywords": "식중독 통계"
-  },
-  {
-    "id": "2608-rat-complaint",
-    "month": 8,
-    "month_reason": "여름 쓰레기 증가로 쥐 출몰",
-    "product": "pest",
-    "topic": "서울 쥐 민원, 2021년 대비 2.1배",
-    "keypoint": "도심 쥐 증가: 서울 전역 쥐 민원 건수가 2021년 기준으로 2.1배 증가했다는 보도",
-    "evidence": "서울특별시 감염병관리과 「[2025년 12월호] 서울시 쥐 발생 민원 증가와 대책」(수정일 2026.04.07)",
-    "link": "https://news.seoul.go.kr/welfare/archives/575944",
-    "quote": "최근 서울 전역에 쥐 민원 건수가 2021년 기준으로 2.1배 증가했다고 보도되었고",
-    "verdict": "확정",
-    "target": "상가·음식점·재래시장",
-    "keywords": "도심 쥐, 쥐 민원",
-    "note": "원문이 '보도되었다'로 인용한 수치. 원 통계 확인 권장.",
-    "season_fit": false,
-    "season_note": "쥐 민원 증가는 연도 비교 통계. '여름 쓰레기'는 원문 근거 없는 연결."
+    "keywords": "식중독 통계, 살모넬라, 늦여름"
   },
   {
     "id": "2608-legionella-tower",
     "month": 8,
     "month_reason": "냉각탑 가동 최고조",
     "product": "air",
-    "topic": "레지오넬라균은 25~45℃ 따뜻한 물을 좋아한다",
-    "keypoint": "레지오넬라 서식: 자연환경에도 있지만 건물 급수시설, 특히 25~45℃ 따뜻한 물에서 잘 자람",
-    "evidence": "질병관리청, 정책브리핑 「Q&A로 알아보는 ‘레지오넬라증’」, 2023.08.07",
-    "link": "https://www.korea.kr/news/healthView.do?newsId=148918621",
-    "quote": "레지오넬라균은 호수나 냇가 등 자연환경에도 있으나, 건물 내 급수시설, 특히 25도~45도의 따뜻한 물에서 잘 자라는 것으로 알려져 있습니다.",
+    "topic": "레지오넬라증 2025년 640명으로 41.6% 증가, 감기처럼 지나가는 ‘폰티악열’도 있다",
+    "merged": [
+      {
+        "id": "2608-legionella-tower",
+        "topic": "레지오넬라증 2025년 640명, 41.6% 증가… 부산 냉각탑수 15.4%에서 균 분리"
+      },
+      {
+        "id": "2601-legionella-incub",
+        "topic": "레지오넬라증, 감기처럼 지나가는 ‘폰티악열’은 하루 이틀 만에 증상"
+      }
+    ],
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "레지오넬라 서식: 자연환경에도 있지만 건물 급수시설, 특히 25~45℃ 따뜻한 물에서 잘 자람",
+        "source": "질병관리청, 정책브리핑 「Q&A로 알아보는 ‘레지오넬라증’」, 2023.08.07",
+        "link": "https://www.korea.kr/news/healthView.do?newsId=148918621",
+        "quote": "레지오넬라균은 호수나 냇가 등 자연환경에도 있으나, 건물 내 급수시설, 특히 25도~45도의 따뜻한 물에서 잘 자라는 것으로 알려져 있습니다."
+      },
+      {
+        "type": "현황",
+        "point": "2025년 국내 레지오넬라증 신고는 640명으로 2024년 452명보다 188명(41.6%) 늘었음. 질병관리청은 인공수계시설 노후화와 고위험군 확대를 원인으로 추정.",
+        "source": "질병관리청 보도자료, 「2025년에는 어떤 감염병이 유행했나?」, 2026.06.28",
+        "link": "https://www.kdca.go.kr/bbs/kdca/42/307995/download.do",
+        "quote": "레지오넬라증 452 0.88 640 1.25 188 41.6"
+      },
+      {
+        "type": "현황",
+        "point": "부산의 2024년 다중이용시설 물 검체 2,428건 중 285건(11.7%)에서 균이 분리됨. 욕조수 18.8%, 선박수 16.2%, 냉각탑수 15.4% 순이고 냉수는 2.6%.",
+        "source": "부산광역시 보건환경연구원, 「레지오넬라균 감시」, 보건환경연구원보 제34권, 2025",
+        "link": "https://www.busan.go.kr/humanframe/theme/ihe/assets/file/20250513busan_research_08.pdf",
+        "quote": "환경수계별 레지오넬라균의 분리율은 욕조수가 18.8%(52건)로 분리율이 가장 높았고, 선박수 16.2%(24건), 냉각탑수 15.4%(93건), 온수 14.6%(96건) 순으로"
+      },
+      {
+        "type": "사례",
+        "point": "2025년 여름 뉴욕 할렘에서 냉각탑과 연결된 집단발생으로 118명 확진, 7명 사망. 환자 균과 유전적으로 가까운 냉각탑 2곳 중 1곳은 등록되지 않은 설비였지만, 다른 1곳은 정기 점검 요건을 지킨 설비였음.",
+        "source": "미국 미네소타대 CIDRAP(뉴욕시 보건국 조사 소개), 2026.06.23",
+        "link": "https://www.cidrap.umn.edu/legionella/public-health-alerts-outbreak-legionnaires-disease-associated-cooling-tower-systems",
+        "quote": "118 confirmed cases and seven deaths linked to cooling towers in Harlem"
+      },
+      {
+        "type": "기준",
+        "point": "물을 아끼려고 배관 물은 두고 냉각탑 물만 갈면 유기물이 농축돼 오히려 균이 늘기 좋은 조건이 됨.",
+        "source": "질병관리청, 「2026년도 레지오넬라증 관리지침」, 2026",
+        "link": "https://kdca.go.kr/bbs/kdca/55/304993/download.do",
+        "quote": "특히 절수를 위하여 배관의 물을 교환하지 않고 냉각탑 물만 교환하여 가동하는 경우, 유기물질이 농축되기 때문에 레지오넬라균을 포함한 미생물 증식에 적당한 조건이 됨"
+      },
+      {
+        "type": "기존",
+        "point": "레지오넬라증 두 얼굴: 폐렴형 잠복기는 2~10일(평균 7일), 독감형(폰티악열)은 24~48시간(평균 36시간)",
+        "source": "질병관리청 「레지오넬라증」 정책정보 페이지, 최종검토일 2026.09.29",
+        "link": "https://www.kdca.go.kr/kdca/3496/subview.do",
+        "quote": "폐렴형(레지오넬라증) : 2∼10일, 평균 7일\n독감형(폰티악열) : 24-48시간, 평균 36시간"
+      },
+      {
+        "type": "사례",
+        "point": "2002년 미국 일리노이 호텔 집단발생에서 수영장·월풀 구역에 있던 투숙객은 63%(75명 중 47명), 가지 않은 사람은 3%(110명 중 3명)가 폰티악열 증상을 보임. 첫 신고자들은 퇴실 24~48시간 안에 증상을 알림.",
+        "source": "Huhn GD 외(미국 일리노이주 보건부), 「Outbreak of travel-related pontiac fever among hotel guests…」, Journal of Travel Medicine, 2005.07",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/16086890/",
+        "quote": "Among persons exposed to the swimming pool/whirlpool spa area, 63% (47 of 75) became ill versus 3% (3 of 110) of unexposed persons"
+      },
+      {
+        "type": "기준",
+        "point": "2026년 지침은 폰티악열 잠복기를 ‘몇 시간~최대 48시간’으로 적고, 레지오넬라 폐렴은 일부 유행에서 최대 16일까지 걸렸다고 설명. 발병률은 폰티악열 90% 이상, 폐렴형은 일반적으로 0.1~5%.",
+        "source": "질병관리청, 「2026년도 레지오넬라증 관리지침」, 2026",
+        "link": "https://kdca.go.kr/bbs/kdca/55/304993/download.do",
+        "quote": "레지오넬라 폐렴 : 2~10일 (일부 발병에서 최대 16일까지 소요)\n폰티악열(독감형) : 몇시간~최대48시간 (대부분 24~48시간)"
+      },
+      {
+        "type": "현황",
+        "point": "2026년 1~4월 국내 신고 환자는 247명으로 전년 같은 기간 158명보다 56.3% 많았고, 상반기 314명은 2000년 법정감염병 지정 이후 상반기 최다.",
+        "source": "세계일보(질병관리청 통계 인용), 「여름휴가서 돌아왔다면 고인 물부터 흘려보내야 한다…왜?」, 2026.08.05",
+        "link": "https://www.segye.com/newsView/20260805513517",
+        "quote": "상반기 기준으로는 314명이 신고돼 평년 동기 219명보다 43.4% 많았다"
+      }
+    ],
     "verdict": "확정",
-    "target": "대형 건물·호텔·목욕탕 관리자",
-    "keywords": "레지오넬라, 냉각탑"
+    "note": "국내 2025년 신고 수는 2026년 지침의 560명(잠정)과 6월 보도자료의 640명이 다름. 나중에 나온 640명을 사용. 부산 분리율은 2024년 검사 결과로 환자 통계(2025년)와 연도가 다르니 함께 쓸 때 구분할 것. 할렘 확진자는 뉴욕시 2025년 9월 발표 114명, 이후 논문 118명. / 12월 가습기 위생 주제와 이어서 쓰기 좋음. 잠복기는 질병청 정책정보 페이지(24~48시간)와 2026년 지침(몇 시간~48시간)의 표현이 조금 다름. 사람 간 전파는 보고된 바 없음. 국내 환자 수는 레지오넬라증 전체이며 폰티악열만 따로 집계한 수가 아님. 가정용·차량용 에어컨은 물을 쓰지 않아 감염과 무관하다는 전문의 설명(파이낸셜뉴스 2026.08.28)이 있어 집 에어컨과 연결하지 말 것.",
+    "target": "대형 건물·호텔·목욕탕 관리자, 사무실·요양시설·어린이집",
+    "keywords": "레지오넬라, 냉각탑, 가습기, 폰티악열"
   },
   {
     "id": "2608-malaria-travel",
     "month": 8,
     "month_reason": "여름휴가 해외여행",
-    "product": "pest",
-    "topic": "해외여행 중 말라리아 감염, 매년 1만 명 이상",
-    "keypoint": "여행자 말라리아: 매년 10,000명 이상이 해외여행 중 감염되고 열대열 말라리아 환자의 약 1%가 사망",
-    "evidence": "질병관리청 국가건강정보포털 「말라리아」(업데이트 2026.05.15)",
-    "link": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5245",
-    "quote": "전 세계적으로 매년 10,000명 이상이 해외여행 도중 말라리아에 감염되며, 그중 열대열 말라리아에 걸린 환자의 약 1%가 사망합니다.",
+    "product": "mosquito_repellent",
+    "product_reason": "여행지에서 모기에 물리지 않는 방법으로 연결(예방약을 대신하지 않음)",
+    "topic": "해외유입 말라리아 환자 71.5%, 예방약을 먹지 않았다",
+    "prev_topic": "해외여행 중 말라리아 감염, 매년 1만 명 이상",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "여행자 말라리아: 매년 10,000명 이상이 해외여행 중 감염되고 열대열 말라리아 환자의 약 1%가 사망",
+        "source": "질병관리청 국가건강정보포털 「말라리아」(업데이트 2026.05.15)",
+        "link": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5245",
+        "quote": "전 세계적으로 매년 10,000명 이상이 해외여행 도중 말라리아에 감염되며, 그중 열대열 말라리아에 걸린 환자의 약 1%가 사망합니다."
+      },
+      {
+        "type": "연구",
+        "point": "2009~2018년 국내 해외유입 말라리아 601명 중 71.5%가 예방약을 복용하지 않음. 치명률은 2.3%로 사망자는 모두 아프리카에서 열대열 말라리아에 걸린 여행자",
+        "source": "Jeon 외, 「Epidemiological characteristics of imported malaria related to international travel in the Republic of Korea from 2009 to 2018」, Scientific Reports, 2025.01.02",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11696162",
+        "quote": "Notably, 71.5% of the patients did not receive prophylactic chemotherapy, and 18% of those who did still developed malaria.\nThe case fatality rate was 2.3%, with all deaths occurring in travelers who contracted P. falciparum in Africa."
+      },
+      {
+        "type": "현황",
+        "point": "2025년 해외유입 환자 56명(잠정) 중 43명(76.8%)이 열대열 말라리아. 유입국은 남수단이 21명으로 가장 많음",
+        "source": "질병관리청, 「2026년도 말라리아 관리지침」, 2026",
+        "link": "https://www.kdca.go.kr/bbs/kdca/55/307327/download.do",
+        "quote": "2025년 해외유입 말라리아 환자 56명의 원충형은 열대열 43명(76.8%)"
+      },
+      {
+        "type": "현황",
+        "point": "2026년 해외유입 말라리아는 8월 22일까지 47명(잠정)으로 뎅기열(47명)과 같은 수. 연간으로는 2024년 54명, 2025년 56명",
+        "source": "질병관리청 보도자료, 「추석연휴 건강하게! 감염병 예방수칙은 철저하게!」, 2026.09.18 배포",
+        "link": "https://www.kdca.go.kr/bbs/kdca/42/309808/download.do",
+        "quote": "뎅기열 195 110 47\n(해외유입) 54 56 47"
+      },
+      {
+        "type": "사례",
+        "point": "스페인·기니를 여행하고 돌아온 부산 70대 남성이 2025년 8월 말 병원을 찾았으나 열대열 말라리아로 사망. 먹은 예방약은 아프리카에서 내성이 널리 퍼진 클로로퀸",
+        "source": "이투데이, 「\"예방약 먹었는데도 숨졌다\"… 잘못된 정보가 부른 '치명적 말라리아'」, 2025.09.10",
+        "link": "https://www.etoday.co.kr/news/view/2504872",
+        "quote": "A씨가 복용한 예방약은 클로로퀸(Chloroquine)이었다."
+      }
+    ],
     "verdict": "확정",
+    "note": "71.5%는 2009~2018년 환자 중 비율로 여행객 전체의 미복용률이 아니며, 미복용이 원인이라고 단정할 수 없음. 복용자의 18%도 발병. 열대열 치명률은 자료마다 다름(국가건강정보포털 약 1%, 국내 해외유입 전체 2.3%, 질병관리청 2026.09 자료 10% 이상으로 표기). 예방약 종류는 의료진 상담 사항.",
     "target": "여행객, 숙박시설",
     "keywords": "해외여행 말라리아"
   }

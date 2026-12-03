@@ -1,46 +1,137 @@
 [
   {
-    "id": "2601b-noro-person",
-    "month": 1,
-    "month_reason": "노로바이러스 환자가 연말부터 연초까지 가파르게 느는 시기, 어린이집·학원 겨울방학 돌봄이 겹침",
-    "product": "disinfect",
-    "topic": "노로 집단발생 10건 중 6건은 ‘사람에서 사람으로’ 옮았다",
-    "keypoint": "사람 간 전파: 2025년 수인성·식품매개감염병 집단발생 627건 중 원인이 노로바이러스이고 감염경로가 확인된 102건 가운데 61.8%(63건)가 사람 간 전파, 그중 71.4%(45/63건)가 어린이집·유치원에서 발생",
-    "evidence": "질병관리청 감염병관리과, 보도참고자료 「노로바이러스 감염증 환자 증가, 영유아 예방수칙 준수 당부」, 2026.01.16 (2025년 잠정통계)",
-    "link": "https://www.kdca.go.kr/bbs/kdca/42/309764/artclView.do",
-    "quote": "2025년 수인성‧식품매개감염병 집단발생* 사례(627건)를 분석한 결과, 원인병원체가 노로바이러스이고 감염경로가 확인된 사례 102건 중 61.8%(63건)가 사람 간 전파로 확인되었다. 이 가운데 영유아 관련 시설인 어린이집과 유치원에서 발생한 비중이 71.4%(45/63건)로 가장 높았다.",
-    "verdict": "확정",
-    "note": "2025년 잠정통계. 2명 이상이 같은 음식을 먹고 유사 장관감염증상이 동시에 생긴 경우를 집단발생으로 집계.",
-    "target": "어린이집·유치원·학원·키즈카페 운영자",
-    "keywords": "노로바이러스, 사람 간 전파, 어린이집, 집단발생"
-  },
-  {
     "id": "2601b-noro-5weeks",
     "month": 1,
     "month_reason": "노로바이러스 환자가 1월 둘째 주에 최근 5년 내 최고 수준까지 오른 시기",
     "product": "disinfect",
-    "topic": "노로 환자, 5주 만에 190명에서 548명으로",
-    "keypoint": "급증세: 병원급 210개소 표본감시에서 2025년 12월 2주 190명 → 2026년 1월 2주 548명으로 늘어 최근 5년 내 최고 수준, 전체 환자 중 0~6세가 39.6%",
-    "evidence": "질병관리청 감염병관리과, 보도참고자료 「노로바이러스 감염증 환자 증가, 영유아 예방수칙 준수 당부」, 2026.01.16 (병원급 210개소 장관감염증 표본감시)",
-    "link": "https://www.kdca.go.kr/bbs/kdca/42/309764/artclView.do",
-    "quote": "노로바이러스 감염증 환자 수는 작년 11월 1주(‘25년 45주)부터 지속 증가하여, 1월 2주 기준 최근 5년 내 최고 수준의 발생을 보였다. 특히, 전체 환자 중 0~6세 영유아의 비중이 39.6%를 보였다. / * 최근 5주 발생: (‘25. 12월 2주) 190명 → (12월 3주) 240명 → (12월 4주) 262명 → (’26년 1월 1주) 354명 → (1월 2주) 548명",
+    "topic": "1월 셋째 주 노로 환자 5주 새 3.2배, 영유아 시설 의심신고 중 식중독 확정은 23%",
+    "merged": [
+      {
+        "id": "2601b-noro-5weeks",
+        "topic": "1월 셋째 주 노로 환자 617명, 5주 전(190명)의 3.2배"
+      },
+      {
+        "id": "2601b-noro-person",
+        "topic": "영유아 시설 노로 의심신고 618건 중 식중독 확정은 23%…나머지는 사람 간 접촉 등으로 추정"
+      }
+    ],
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "급증세: 병원급 210개소 표본감시에서 2025년 12월 2주 190명 → 2026년 1월 2주 548명으로 늘어 최근 5년 내 최고 수준, 전체 환자 중 0~6세가 39.6%",
+        "source": "질병관리청 감염병관리과, 보도참고자료 「노로바이러스 감염증 환자 증가, 영유아 예방수칙 준수 당부」, 2026.01.16 (병원급 210개소 장관감염증 표본감시)",
+        "link": "https://www.kdca.go.kr/bbs/kdca/42/309764/artclView.do",
+        "quote": "노로바이러스 감염증 환자 수는 작년 11월 1주(‘25년 45주)부터 지속 증가하여, 1월 2주 기준 최근 5년 내 최고 수준의 발생을 보였다. 특히, 전체 환자 중 0~6세 영유아의 비중이 39.6%를 보였다.\n* 최근 5주 발생: (‘25. 12월 2주) 190명 → (12월 3주) 240명 → (12월 4주) 262명 → (’26년 1월 1주) 354명 → (1월 2주) 548명"
+      },
+      {
+        "type": "현황",
+        "point": "2026년 1주 354명, 2주 548명, 3주 617명으로 계속 늘었고 전체 환자 중 0~6세가 51.1%.",
+        "source": "식품의약품안전처 식중독예방과, 보도참고자료 「식약처, 어린이집·유치원 노로바이러스 예방 위생관리 당부」, 2026.01.29",
+        "link": "https://www.mfds.go.kr/brd/m_99/down.do?brd_id=ntc0021&seq=49660&data_tp=A&file_seq=2",
+        "quote": "질병관리청 표본감시 : ‘26년 1주(354명), 2주(548명), 3주(617명)"
+      },
+      {
+        "type": "현황",
+        "point": "2026년 들어 11월 17일까지 표본감시로 보고된 노로 환자는 1만754명으로 2021년(4,082명)의 약 2.6배.",
+        "source": "머니투데이(질병관리청 통계 인용), 「노로바이러스 환자 2배 급증…질병청 “영유아 중심 유행 지속”」, 2026.11.17",
+        "link": "https://www.mt.co.kr/thebio/2026/11/17/2026111716165986759",
+        "quote": "올해 노로바이러스 감염증 환자 수는 총 1만754명으로 2021년(4082명) 대비 약 2.6배 증가했다"
+      },
+      {
+        "type": "현황",
+        "point": "서울시는 2026년 11월 노로바이러스 감염증이 대규모 유행이 있었던 작년 같은 기간보다 32% 늘었다고 발표.",
+        "source": "서울특별시 감염병관리과, 보도자료 「겨울철 영유아 노로바이러스 주의보…서울시, 어린이집 감염 예방 강화」, 2026.11.16",
+        "link": "https://www.seoul.go.kr/news/news_report.do?nttNo=470410",
+        "quote": "노로바이러스 감염증 대규모 유행 있었던 작년 동기 대비 32% 급증하며 지속적 증가세"
+      },
+      {
+        "type": "연구",
+        "point": "구토 모의 장치 실험에서 튄 물방울이 앞으로 3m 넘게, 옆으로 2.6m까지 퍼짐. 연구진은 최소 7.8㎡를 소독 범위로 제시. 작은 방울은 눈에 잘 보이지 않음.",
+        "source": "Makison Booth C(영국 보건안전연구소), 「Vomiting Larry: a simulated vomiting system…」, Journal of Infection Prevention, 2014.09 (영국)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4230971",
+        "quote": "Experiments revealed that splashes and droplets produced during an episode of projectile vomiting can travel great distances (>3 m forward spread and 2.6 m lateral spread)."
+      },
+      {
+        "type": "기존",
+        "point": "사람 간 전파: 2025년 수인성·식품매개감염병 집단발생 627건 중 원인이 노로바이러스이고 감염경로가 확인된 102건 가운데 61.8%(63건)가 사람 간 전파, 그중 71.4%(45/63건)가 어린이집·유치원에서 발생",
+        "source": "질병관리청 감염병관리과, 보도참고자료 「노로바이러스 감염증 환자 증가, 영유아 예방수칙 준수 당부」, 2026.01.16 (2025년 잠정통계)",
+        "link": "https://www.kdca.go.kr/bbs/kdca/42/309764/artclView.do",
+        "quote": "2025년 수인성‧식품매개감염병 집단발생* 사례(627건)를 분석한 결과, 원인병원체가 노로바이러스이고 감염경로가 확인된 사례 102건 중 61.8%(63건)가 사람 간 전파로 확인되었다. 이 가운데 영유아 관련 시설인 어린이집과 유치원에서 발생한 비중이 71.4%(45/63건)로 가장 높았다."
+      },
+      {
+        "type": "현황",
+        "point": "2021~2025년 영유아 시설의 노로바이러스 의심신고 618건 중 식중독으로 확정된 것은 145건(약 23%). 식약처는 나머지 약 77%를 사람 간 접촉, 구토물 비말 등에 의한 전파로 추정.",
+        "source": "식품의약품안전처 식중독예방과, 보도참고자료 「식약처, 어린이집·유치원 노로바이러스 예방 위생관리 당부」, 2026.01.29",
+        "link": "https://www.mfds.go.kr/brd/m_99/down.do?brd_id=ntc0021&seq=49660&data_tp=A&file_seq=2",
+        "quote": "최근 5년(’21~’25)간 영유아 시설의 노로바이러스 의심신고 총 618건 중 식중독으로 확정된 사례는 145건(약 23%)으로, 실제 노로바이러스 감염증의 약 77%는 식중독이 아닌 사람 간 접촉, 감염자 구토물의 비말 등으로 전파된 것으로 추정된다."
+      },
+      {
+        "type": "현황",
+        "point": "질병청 관계자 설명에 따르면 2023~2025년 기준 영유아 시설의 88.5%에서 사람 간 전파가 확인됨.",
+        "source": "머니투데이(질병관리청 통계 인용), 「노로바이러스 환자 2배 급증…질병청 “영유아 중심 유행 지속”」, 2026.11.17",
+        "link": "https://www.mt.co.kr/thebio/2026/11/17/2026111716165986759",
+        "quote": "영유아 시설 중 88.5%에서 사람 간 전파가 이뤄진 것으로 확인돼"
+      },
+      {
+        "type": "사례",
+        "point": "미국 축구팀 9명의 노로 집단감염은 재사용 장바구니를 만지거나 그 안의 포장 음식을 먹은 것과 관련. 장바구니는 유사 증상자가 쓴 화장실에 놓여 있었고 가방에서 노로바이러스(GII)가 검출됨. 환자를 직접 만나지 않아도 물건을 거쳐 옮을 수 있음을 보인 사례.",
+        "source": "Repp KK, Keene WE(미국 오리건주), 「A point-source norovirus outbreak caused by exposure to fomites」, Journal of Infectious Diseases, 2012.05.08 온라인",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3415849",
+        "quote": "By polymerase chain reaction, GII norovirus was recovered from the bag, which had been stored in a bathroom used before the outbreak by a person with norovirus-like illness."
+      }
+    ],
     "verdict": "확정",
-    "note": "표본감시 병원급 환자 수라 전국 전체 환자 수가 아님. 같은 보도자료의 ‘사람 간 전파’ 항목(2601b-noro-person)과 출처가 같음.",
-    "target": "어린이집·유치원·가정",
-    "keywords": "노로바이러스, 영유아, 표본감시, 1월 유행"
+    "note": "표본감시 병원급(210개소) 환자 수라 전국 전체 환자 수가 아님. 기존 제목의 “5주 만에 190→548명”은 5개 주차의 값으로 실제 간격은 4주(12월 2주→1월 2주)여서 제목을 바꿈. 3.2배는 617÷190 계산값. 서울시 32%는 2026년 11월 발표로, 비교 기간의 상세 정의는 첨부파일 확인 필요. 모의 구토 실험은 물을 사용한 것으로 감염 여부는 다루지 않음. 기존 근거는 2601b-noro-person과 출처가 같음. / 기존 근거는 2025년 잠정통계. 비율 차이는 집계 기준 때문: 61.8%(2025년 전체 시설, 감염경로 확인 102건), 77%(2021~2025년 영유아 시설 의심신고 중 식중독 미확정분을 추정한 값), 88.5%(2023~2025년 영유아 시설, 질병청 관계자 발언). 한 장에 섞지 말고 기준을 함께 표기. 이전 제목(10건 중 6건)도 기존 근거로 계속 쓸 수 있음.",
+    "target": "어린이집·유치원·가정, 어린이집·유치원·학원·키즈카페 운영자",
+    "keywords": "노로바이러스, 영유아, 표본감시, 1월 유행, 사람 간 전파, 어린이집, 집단발생"
   },
   {
     "id": "2601b-rota-diaper",
     "month": 1,
     "month_reason": "노로 유행 뒤를 이어 로타바이러스가 늘어 이듬해 봄까지 이어지는 시기",
-    "product": "disinfect",
-    "topic": "로타바이러스는 기저귀·장난감에 묻은 오염물에서 손과 입으로 쉽게 옮는다",
-    "keypoint": "로타바이러스 전파: 감염 시 24~72시간 안에 구토·발열·수양성 설사가 나타나 보통 4~6일 이어지며, 기저귀나 장난감 등에 묻은 오염물이 손과 입을 통해 쉽게 전파됨 (2025년 1월 4주 병원급 표본감시 기준 영유아 비중 41.6%)",
-    "evidence": "질병관리청 감염병관리과, 보도자료 「동절기 장관감염증 환자 증가 올바른 손씻기 등 예방수칙 준수 필요」, 2025.02.10",
-    "link": "https://www.kdca.go.kr/bbs/kdca/41/215170/artclView.do",
-    "quote": "로타바이러스 감염증 역시 노로바이러스감염증과 주요 감염경로는 유사하고, 감염 시 24~72시간 안에 구토, 발열, 수양성 설사 등의 증상이 나타나며, 보통 4~6일 정도 유지된다. 로타바이러스는 특히 기저귀나 장난감 등에 묻은 오염물로부터 손과 입을 통해 쉽게 전파되기 때문에 신생아실, 산후조리원 및 어린이집 등에서 로타바이러스 감염증 예방을 위한 감염 관리가 필요하며",
+    "product": "handwash_foam",
+    "product_reason": "손에 남은 바이러스 주제라 손 씻는 제품으로 연결(로타바이러스 제거 효과를 시험한 표현은 쓰지 말 것)",
+    "topic": "손에 묻은 로타바이러스, 1시간 뒤에도 43%가 감염력을 유지했다",
+    "prev_topic": "로타바이러스는 기저귀·장난감에 묻은 오염물에서 손과 입으로 쉽게 옮는다",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "로타바이러스 전파: 감염 시 24~72시간 안에 구토·발열·수양성 설사가 나타나 보통 4~6일 이어지며, 기저귀나 장난감 등에 묻은 오염물이 손과 입을 통해 쉽게 전파됨 (2025년 1월 4주 병원급 표본감시 기준 영유아 비중 41.6%)",
+        "source": "질병관리청 감염병관리과, 보도자료 「동절기 장관감염증 환자 증가 올바른 손씻기 등 예방수칙 준수 필요」, 2025.02.10",
+        "link": "https://www.kdca.go.kr/bbs/kdca/41/215170/artclView.do",
+        "quote": "로타바이러스 감염증 역시 노로바이러스감염증과 주요 감염경로는 유사하고, 감염 시 24~72시간 안에 구토, 발열, 수양성 설사 등의 증상이 나타나며, 보통 4~6일 정도 유지된다. 로타바이러스는 특히 기저귀나 장난감 등에 묻은 오염물로부터 손과 입을 통해 쉽게 전파되기 때문에 신생아실, 산후조리원 및 어린이집 등에서 로타바이러스 감염증 예방을 위한 감염 관리가 필요하며"
+      },
+      {
+        "type": "현황",
+        "point": "2026년 1~37주 바이러스성 장관감염증 신고 1만7,328명 중 그룹 A형 로타바이러스가 3,281명(18.9%)으로 노로(57.9%) 다음으로 많음.",
+        "source": "질병관리청, 「감염병 표본감시 주간소식지」 2026년 37주(9.6~9.12), 2026.09 (경기도교육청 게시본)",
+        "link": "https://www.goe.go.kr/resource/goe/na/bbs_1931/2026/09/e9f5deb4-0f3c-4597-9676-83307e596094.pdf",
+        "quote": "3,281 (18.9) 10,029 (57.9) 1,925 (11.1) 1,113 (6.4) 980 (5.7) 17,328"
+      },
+      {
+        "type": "연구",
+        "point": "사람 손가락에 묻힌 로타바이러스는 20분 뒤 57%, 60분 뒤 43%, 260분 뒤 7%가 감염력을 유지한 채 회수됨. 20분 시점에 깨끗한 금속판에 10초 대면 16.1%가 옮겨감.",
+        "source": "Ansari SA 외(캐나다 오타와대), 「Rotavirus survival on human hands and transfer of infectious virus to animate and nonporous inanimate surfaces」, Journal of Clinical Microbiology, 1988.08 (캐나다)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC266652",
+        "quote": "At 20, 60, and 260 min after inoculation, approximately 57, 43, and 7%, respectively, of the input infectious virus could be recovered."
+      },
+      {
+        "type": "연구",
+        "point": "유행이 없던 시기의 어린이집에서도 환경 표면과 교사 손 검체 25개 중 4개(16%)에서 로타바이러스 항원 검출.",
+        "source": "Keswick BH 외(미국), 「Survival and detection of rotaviruses on environmental surfaces in day care centers」, Applied and Environmental Microbiology, 1983.10 (미국)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC239472",
+        "quote": "Of 25 samples collected from environmental surfaces and teachers hands at a day care center, 4 (16%) were positive for rotavirus antigen when a fluorescence assay was used."
+      },
+      {
+        "type": "사례",
+        "point": "2016년 국내에서 보고된 로타바이러스 유행 14건 중 11건(79%)이 산후조리원과 신생아실에서 발생.",
+        "source": "데일리팜(질병관리본부 발표 인용), 「로타바이러스 3주째 지속증가…산후조리원 집단발생」, 2017.03.02",
+        "link": "https://m.dailypharm.com/user/news/102484",
+        "quote": "14건의 로타바이러스 유행 사례 중 11건(79%)이 산후조리원과 신생아실에서 발생"
+      }
+    ],
     "verdict": "확정",
-    "note": "2025년 보도자료(2025년 1월 4주 기준). 영유아 비중 41.6%는 같은 자료의 표본감시 수치.",
+    "note": "기존 근거는 2025년 보도자료(2025년 1월 4주 기준, 영유아 비중 41.6%). 손 실험은 1988년 성인 자원자 손가락에 대변 현탁액과 섞은 바이러스를 묻힌 조건. 어린이집 조사는 1983년, 1곳 25개 검체로 작은 규모이며 항원 검출이라 감염력과 다름. 2016년 집단발생 사례는 로타 백신 국가예방접종 도입 전 자료. 2026년 로타 집단발생 자료는 찾지 못함.",
     "target": "어린이집·산후조리원·키즈카페 운영자, 영유아 가정",
     "keywords": "로타바이러스, 기저귀, 장난감, 영유아 장염"
   },
@@ -48,33 +139,52 @@
     "id": "2601b-myco-cycle",
     "month": 1,
     "month_reason": "겨울방학이 끝나고 학원·돌봄 시설로 아이들이 다시 모이는 시기",
-    "product": "air",
+    "product": "hand_gel",
+    "product_reason": "호흡기 감염병 예방의 손 위생으로 연결(마이코플라스마 살균 효과 표현은 쓰지 말 것)",
     "topic": "마이코플라스마 폐렴은 3~4년 주기로 돌아오고, 코로나 이후 크게 퍼졌다",
-    "keypoint": "소아 폐렴 원인균: 마이코플라스마 폐렴균은 소아 폐렴의 주요 원인균으로 국내에서 3~4년 주기로 유행하며, 1차 치료제(마크로라이드)로 낫지 않는 불응성 발생률도 급증해 14개 의료기관이 치료제 비교 임상시험(DOMINO)을 시작",
-    "evidence": "질병관리청 국립감염병연구소(치료임상연구과), 보도자료 「국립감염병연구소, 소아 마이코플라스마 폐렴 치료 근거마련을 위한 임상시험 개시」, 2026.01.14",
-    "link": "https://www.kdca.go.kr/bbs/kdca/42/309719/artclView.do",
-    "quote": "마이코플라스마 폐렴균은 소아 폐렴의 주요 원인균으로 국내에서 3~4년 주기로 유행하며, 최근 코로나19 유행 이후 크게 확산된 바 있다.",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "소아 폐렴 원인균: 마이코플라스마 폐렴균은 소아 폐렴의 주요 원인균으로 국내에서 3~4년 주기로 유행하며, 1차 치료제(마크로라이드)로 낫지 않는 불응성 발생률도 급증해 14개 의료기관이 치료제 비교 임상시험(DOMINO)을 시작",
+        "source": "질병관리청 국립감염병연구소(치료임상연구과), 보도자료 「국립감염병연구소, 소아 마이코플라스마 폐렴 치료 근거마련을 위한 임상시험 개시」, 2026.01.14",
+        "link": "https://www.kdca.go.kr/bbs/kdca/42/309719/artclView.do",
+        "quote": "마이코플라스마 폐렴균은 소아 폐렴의 주요 원인균으로 국내에서 3~4년 주기로 유행하며, 최근 코로나19 유행 이후 크게 확산된 바 있다."
+      },
+      {
+        "type": "현황",
+        "point": "2026년 47주차(11.15~11.21) 마이코플라스마 폐렴균 입원환자 34명으로 전년 같은 주(50명)보다 적음. 2026년 1~47주 누계 1,185명",
+        "source": "질병관리청 「감염병 표본감시 주간소식지」 2026년 47주차 PDF(병원급 표본감시), 2026.11.25",
+        "link": "https://dportal.kdca.go.kr/pot/component/file/ND_fileDownload.do?q_fileSn=5117266&q_fileId=229c5264-3a41-4e77-bc43-b5963e3bf5dd",
+        "quote": "47주 34 (85.0) 6 (15.0) 40\n누계* 1,185 (84.0) 226 (16.0) 1,411\n2025년 47주† 50 (90.9) 5 (9.1) 55"
+      },
+      {
+        "type": "현황",
+        "point": "2023~2024년 수집 검체 431건 분석에서 1차 항생제(마크로라이드) 내성 비율 81.4%. 2018~2020년 분석은 59.6%",
+        "source": "머니투데이(질병관리청 자료 인용), 「대부분 '슈퍼 박테리아'...마이코플라스마 폐렴, 항생제 내성률 90%」, 2026.03.16",
+        "link": "https://www.mt.co.kr/thebio/2026/03/16/2026031615532036634",
+        "quote": "1차 항생제인 '마크로라이드 계열' 내성 비율은 81.4%로 나타났다."
+      },
+      {
+        "type": "연구",
+        "point": "2023년 9~12월 국내 13개 병원의 소아·청소년 확진 환자 374명(중앙값 7.7세): 마크로라이드 내성률 87.0%, 입원율 88.6%",
+        "source": "국내 다기관 연구, 「Clinical Manifestations, Macrolide Resistance, and Treatment Utilization Trends of Mycoplasma pneumoniae Pneumonia in Children and Adolescents in South Korea」, Microorganisms 12(9):1806, 2024.08.31 (한국)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11434231",
+        "quote": "The macrolide resistance rate remained high at 87.0%; corticosteroids were widely used (55.6%) alongside macrolides, despite resistance."
+      },
+      {
+        "type": "사례",
+        "point": "2023.10~2024.12 유행 때 서울·성남 병원에서 마이코플라스마 관련 소아 뇌염 12건, 뇌졸중 5건이 시기적으로 몰려 보고됨",
+        "source": "「Temporal Clustering of Mycoplasma pneumoniae–Associated Encephalitis and Stroke, South Korea, 2024」, Emerging Infectious Diseases 32(2):270-273, 2026.02 (한국)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12928221",
+        "quote": "Seventeen pediatric encephalitis (n = 12) or stroke (n = 5) cases clustered temporally during the 2023–2024 Mycoplasma pneumoniae epidemic in South Korea"
+      }
+    ],
     "verdict": "확정",
-    "note": "원문에 구체적 환자 수는 없음. 마크로라이드 불응성 ‘급증’도 수치 없이 서술됨.",
+    "note": "2026년 11월 현재는 유행기가 아니므로 \"지금 유행 중\"으로 쓰지 말 것. 내성률이 81.4%와 87.0%로 다른 것은 수집 기간·대상이 달라서이며, 둘 다 환자 전체의 비율이 아니라 검사한 검체·환자 중 비율. 뇌염·뇌졸중 사례는 드문 합병증이고 인과가 확정된 것이 아니어서 카드 본문보다 참고용 권장. 기존 원문에는 구체적 환자 수가 없고 불응성 \"급증\"도 수치 없이 서술됨. 공기청정기와 연결하는 효능 근거는 없음.",
     "target": "학원·어린이집·초등 돌봄 시설",
     "keywords": "마이코플라스마 폐렴, 소아 호흡기, 3~4년 주기, 항생제 내성",
     "season_fit": false,
     "season_note": "3~4년 주기 유행은 계절과 무관한 정보이고 원문에 계절 언급 없음."
-  },
-  {
-    "id": "2601b-flu-presymptom",
-    "month": 1,
-    "month_reason": "독감 유행이 연말연시 정점을 지나도 이어지는 시기, 직장·학원 복귀 때 전파가 쉬움",
-    "product": "disinfect",
-    "topic": "독감은 증상이 나기 하루 전부터 옮긴다",
-    "keypoint": "전염기간: 인플루엔자는 증상이 시작되기 1일 전부터 발병 후 5~7일까지 전염력이 있고, 소아·면역저하자는 바이러스 배출이 10일 이상 가는 경우도 있음",
-    "evidence": "질병관리청 「인플루엔자」 정책정보 페이지(잠복기 및 전염기간), 최종검토일 2026.01.05",
-    "link": "https://www.kdca.go.kr/kdca/3495/subview.do",
-    "quote": "1~4일(평균 2일) 증상시작 1일 전부터 발병 후 5~7일까지 * 단, 소아나 면역저하자에서는 바이러스 배출기간이 10일 이상의 경우도 발생",
-    "verdict": "확정",
-    "note": "같은 페이지의 ‘52주차 정점’ 수치는 기존 항목(2601-flu-peak)이 이미 사용함. 이 항목은 전염기간만 다룸.",
-    "target": "사무실·학원·다중이용시설",
-    "keywords": "독감, 전염기간, 증상 전 전파, 인플루엔자"
   },
   {
     "id": "2601b-flu-humidity",
@@ -82,12 +192,38 @@
     "month_reason": "난방으로 실내가 가장 건조한 달",
     "product": "air",
     "topic": "건조한 방에선 독감 바이러스 감염력이 70%대로 남고, 습도 43% 이상에선 10%대로 떨어졌다",
-    "keypoint": "습도와 독감 바이러스: 모의 기침 실험에서 60분간 모은 바이러스는 상대습도 23% 이하에서 감염력 70.6~77.3%가 남았지만 43% 이상에서는 14.6~22.2%만 남음. 연구진은 실내 습도 40% 초과 유지를 제시",
-    "evidence": "Noti JD 외(미국 CDC 산하 NIOSH), 「High Humidity Leads to Loss of Infectious Influenza Virus from Simulated Coughs」, PLoS ONE 8(2):e57485, 2013.02.27",
-    "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3583861/",
-    "quote": "Total virus collected for 60 minutes retained 70.6–77.3% infectivity at relative humidity ≤23% but only 14.6–22.2% at relative humidity ≥43%. / Maintaining indoor relative humidity >40% will significantly reduce the infectivity of aerosolized virus.",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "습도와 독감 바이러스: 모의 기침 실험에서 60분간 모은 바이러스는 상대습도 23% 이하에서 감염력 70.6~77.3%가 남았지만 43% 이상에서는 14.6~22.2%만 남음. 연구진은 실내 습도 40% 초과 유지를 제시",
+        "source": "Noti JD 외(미국 CDC 산하 NIOSH), 「High Humidity Leads to Loss of Infectious Influenza Virus from Simulated Coughs」, PLoS ONE 8(2):e57485, 2013.02.27",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3583861/",
+        "quote": "Total virus collected for 60 minutes retained 70.6–77.3% infectivity at relative humidity ≤23% but only 14.6–22.2% at relative humidity ≥43%.\nMaintaining indoor relative humidity >40% will significantly reduce the infectivity of aerosolized virus."
+      },
+      {
+        "type": "연구",
+        "point": "미국 유아원 교실 비교: 가습한 교실은 가습하지 않은 교실보다 공기·물건 시료의 A형 독감 바이러스 양성 수와 유전자량이 유의하게 적었음(p<0.05)",
+        "source": "Reiman JM 외, 「Humidity as a non-pharmaceutical intervention for influenza A」, PLoS ONE 13(9):e0204337, 2018.09.25 (미국)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6155525",
+        "quote": "We observed a significant reduction (p < 0.05) in the total number of influenza A virus positive samples (air and fomite) and viral genome copies upon humidification as compared to control rooms."
+      },
+      {
+        "type": "연구",
+        "point": "서울의 2010~2016년 건강보험 자료 분석: 일평균 기온 0~5℃, 상대습도 30~40%로 낮을 때뿐 아니라 70%로 높을 때도 독감 발생 위험이 유의하게 증가",
+        "source": "Park JE 외, 「Effects of temperature, humidity, and diurnal temperature range on influenza incidence in a temperate region」, Influenza and Other Respiratory Viruses 14:11-18, 2020.01 (한국)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6928031",
+        "quote": "The risk of influenza incidence was significantly increased with low daily temperatures of 0‐5°C and low (30%–40%) or high (70%) relative humidity."
+      },
+      {
+        "type": "연구",
+        "point": "핀란드 군 복무자 892명 연구(독감 66건): 발병 전 3일 동안 절대습도가 0.5g/㎥ 떨어질 때 독감 위험 추정치가 58% 높았음. 낮은 습도 자체보다 하락이 관련",
+        "source": "「Decline in temperature and humidity increases the occurrence of influenza in cold climate」, Environmental Health, 2014 (핀란드)",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/24678699/",
+        "quote": "Our results demonstrate that a decrease rather than low temperature and humidity per se during the preceding three days increase the risk of influenza episodes in a cold climate."
+      }
+    ],
     "verdict": "확정",
-    "note": "사람이 아닌 기침 모사 마네킹을 쓴 실험실 연구(미국). 실제 가정에서의 감염 감소율을 뜻하지는 않음.",
+    "note": "기존 근거는 사람이 아닌 기침 모사 마네킹을 쓴 실험실 연구(미국)로, 가정에서의 감염 감소율을 뜻하지 않음. 교실 연구는 환자 수가 적어 감염 예방 효과를 입증한 것이 아님. 서울 연구는 실외 기상 습도이며 70% 고습에서도 위험이 높아 \"습할수록 좋다\"로 쓰지 말 것. 모두 관찰·실험 결과로 가습기나 공기청정기의 효능 근거가 아님. 국내 최신 환자 현황은 이 주제와 직접 이어지지 않아 넣지 않음.",
     "target": "가정, 어린이집, 사무실",
     "keywords": "독감, 실내 습도 40%, 건조한 겨울, 에어로졸"
   },
@@ -97,60 +233,39 @@
     "month_reason": "찬물 손씻기가 꺼려져 대충 씻기 쉬운 추운 달",
     "product": "handwash",
     "topic": "손 씻는 물, 15℃든 38℃든 세균 제거 효과는 같았다",
-    "keypoint": "물 온도 실험: 무해 대장균을 묻힌 성인 20명(남 10·여 10) 실험에서 물 온도가 38℃(100°F)든 15℃(60°F)든 손씻기로 줄어드는 세균 수에 유의한 차이가 없었고 사용 에너지만 달랐음",
-    "evidence": "Jensen DA 외(미국 러트거스대·GOJO Industries), 「Quantifying the Effects of Water Temperature, Soap Volume, Lather Time, and Antimicrobial Soap as Variables in the Removal of Escherichia coli ATCC 11229 from Hands」, Journal of Food Protection 80(6):1022-1031, 2017.06",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/28504614/",
-    "quote": "Water temperature as high as 38°C (100°F) and as low as 15°C (60°F) did not have a significant effect on the reduction of bacteria during hand washing; however, the energy usage differed between these temperatures.",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "물 온도 실험: 무해 대장균을 묻힌 성인 20명(남 10·여 10) 실험에서 물 온도가 38℃(100°F)든 15℃(60°F)든 손씻기로 줄어드는 세균 수에 유의한 차이가 없었고 사용 에너지만 달랐음",
+        "source": "Jensen DA 외(미국 러트거스대·GOJO Industries), 「Quantifying the Effects of Water Temperature, Soap Volume, Lather Time, and Antimicrobial Soap as Variables in the Removal of Escherichia coli ATCC 11229 from Hands」, Journal of Food Protection 80(6):1022-1031, 2017.06",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/28504614/",
+        "quote": "Water temperature as high as 38°C (100°F) and as low as 15°C (60°F) did not have a significant effect on the reduction of bacteria during hand washing; however, the energy usage differed between these temperatures."
+      },
+      {
+        "type": "연구",
+        "point": "미국 성인 510명 설문에서 약 69%가 따뜻한 물이 손씻기 효과를 높인다고 믿었고, 손 씻을 때의 64%는 물을 데워 씀. 논문은 높은 물 온도가 효과를 높이지 않고 피부 자극을 줄 수 있다고 정리.",
+        "source": "Carrico AR 외(미국 밴더빌트대), 「The Environmental Cost of Misinformation」, International Journal of Consumer Studies, 2013.07 (미국)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3692566",
+        "quote": "Roughly 69% of the sample believed that elevated temperatures improve handwashing efficacy."
+      },
+      {
+        "type": "현황",
+        "point": "2025년 공중화장실 관찰조사에서 비누거품으로 손을 비비는 시간은 평균 4.8초로 전년 5.6초보다 짧아짐. 기존 실험의 기본 조건(비누거품 5초)과 비슷한 길이.",
+        "source": "질병관리청·국립중앙의료원, 보도자료 「손씻기 실천율 매년 증가, ‘올바른 손씻기’는 10% 수준」, 2025.10.16 조간",
+        "link": "https://www.kdca.go.kr/bbs/kdca/41/215433/artclView.do",
+        "quote": "비누거품으로 손을 비벼 닦는 시간은 평균 4.8초로, 전년 (5.6초) 대비 줄어들었다."
+      },
+      {
+        "type": "연구",
+        "point": "씻은 뒤 젖은 손으로 피부를 만지면 세균 약 6만8천 개가 옮겨갔고, 물기를 말릴수록 옮겨가는 수가 줄어듦.",
+        "source": "Patrick DR, Findon G, Miller TE(뉴질랜드), 「Residual moisture determines the level of touch-contact-associated bacterial transfer following hand washing」, Epidemiology and Infection 119(3):319-325, 1997.12",
+        "link": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/096E367EA0A0363A4BD750AE8A174DE2/S0950268897008261a.pdf/residual-moisture-determines-the-level-of-touch-contact-associated-bacterial-transfer-following-hand-washing.pdf",
+        "quote": "When samples of skin, food and utilities were touched with wet, undried hands, microbial numbers in the order of 68000, 31000 and 1900 respectively translocated to these representative surfaces."
+      }
+    ],
     "verdict": "확정",
-    "note": "초록(PubMed) 기준, 논문 전문은 열람하지 못함. 공동저자 소속에 손 위생 제품 제조사(GOJO)가 있음. 비병원성 대장균(ATCC 11229) 대상.",
+    "note": "기존 실험은 초록(PubMed) 기준이며 공동저자 소속에 손 위생 제품 제조사(GOJO)가 있음. 비병원성 대장균(ATCC 11229) 대상. 물기 실험은 물 온도를 비교한 연구가 아니므로 “온도보다 건조가 중요하다”는 비교로 쓰지 않음. 4.8초는 2025년 조사이고 2026년 상반기는 5.8초.",
     "target": "외식업장, 어린이집, 공용 화장실 관리자",
     "keywords": "손씻기, 물 온도, 찬물, 세균 제거"
-  },
-  {
-    "id": "2601b-damp-mold",
-    "month": 1,
-    "month_reason": "실내외 온도 차로 결로가 생기고, 창문을 닫아 습기가 빠지지 않는 시기",
-    "product": "disinfect",
-    "topic": "습기와 곰팡이가 있는 집은 호흡기·천식 증상이 30~50% 많다",
-    "keypoint": "곰팡이와 호흡기 건강: 건물의 습기·곰팡이는 여러 호흡기·천식 관련 건강 문제가 약 30~50% 늘어나는 것과 관련 (연구별 오즈비 1.34~1.75를 합산한 메타분석)",
-    "evidence": "Fisk WJ 외(미국 로런스버클리 국립연구소), 「Meta-analyses of the associations of respiratory health effects with dampness and mold in homes」, Indoor Air 17(4):284-296, 2007",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/17661925/",
-    "quote": "Based on the results of the meta-analyses, building dampness and mold are associated with approximately 30-50% increases in a variety of respiratory and asthma-related health outcomes.",
-    "verdict": "확정",
-    "note": "초록(PubMed) 기준. 연관성(오즈비) 분석이며 인과를 확정한 수치는 아님. 2007년 자료.",
-    "target": "가정, 공동주택 관리자, 어린이집",
-    "keywords": "곰팡이, 결로, 천식, 호흡기"
-  },
-  {
-    "id": "2601b-bedroom-co2",
-    "month": 1,
-    "month_reason": "추워서 침실 창문과 문을 닫고 자는 시기",
-    "product": "air",
-    "topic": "창문 닫고 잔 침실 CO₂는 2,585ppm, 열고 잔 침실은 660ppm",
-    "keypoint": "침실 환기와 수면: 기숙사 학생 14명 실험에서 창문을 열면 평균 CO₂가 2,585ppm에서 660ppm으로 낮아졌고, CO₂가 낮을 때 수면의 질과 다음 날 집중력이 유의하게 좋아짐",
-    "evidence": "Strøm-Tejsen P 외(덴마크 공과대학), 「The effects of bedroom air quality on sleep and next-day performance」, Indoor Air 26(5):679-686, 2016.10",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/26452168/",
-    "quote": "bedroom ventilation was changed by opening a window (the resulting average CO2 level was 2585 or 660 ppm). / Objectively measured sleep quality and the perceived freshness of bedroom air improved significantly when the CO2 level was lower, as did next-day reported sleepiness and ability to concentrate and the subjects' performance of a test of logical thinking.",
-    "verdict": "확정",
-    "note": "초록(PubMed) 기준. 1인 기숙사 방에서 14명(1차)·16명(2차)을 대상으로 1주씩 비교한 소규모 연구. 2차 실험은 환기팬 사용(2,395ppm vs 835ppm).",
-    "target": "가정, 어린이집, 기숙사·숙박시설",
-    "keywords": "침실 환기, 이산화탄소, 수면, 겨울 실내 공기"
-  },
-  {
-    "id": "2601b-rat-wall",
-    "month": 1,
-    "month_reason": "추위를 피해 쥐가 건물 안팎의 벽·배관 쪽으로 몰리는 시기",
-    "product": "pest",
-    "topic": "쥐는 벽에 몸을 붙이고, 오줌 냄새를 따라 같은 길로 다닌다",
-    "keypoint": "쥐의 이동 습성: 쥐는 후각이 매우 예민해 자신이나 동족의 오줌 냄새를 따라 활동하고, 이동할 때 벽면에 몸을 붙이고 다님",
-    "evidence": "서울특별시 감염병관리과 「[쥐(설치류) 편] 더욱 안전하고 청결한 시설만들기」, 발행 2025.01.01 (수정 2025.11.26)",
-    "link": "https://news.seoul.go.kr/welfare/?p=567131",
-    "quote": "쥐는 후각이 매우 예민하여 자신이나 동족의 오줌 등의 냄새를 따라 활동하며, 이동 시 벽면에 몸을 붙이고 이동합니다.",
-    "verdict": "확정",
-    "note": "같은 페이지의 ‘연 70마리 번식’·‘0.6~0.7cm 틈’ 수치는 기존 항목이 이미 사용함. 이 항목은 이동 습성만 다룸.",
-    "target": "음식점·급식소·공동주택",
-    "keywords": "쥐, 이동 경로, 벽면, 설치류",
-    "season_fit": false,
-    "season_note": "쥐의 이동 습성은 연중 정보이고 원문에 계절 언급 없음. 겨울 유입 근거는 별도 자료 필요."
   }
 ]

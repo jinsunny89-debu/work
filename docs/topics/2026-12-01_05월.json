@@ -4,40 +4,134 @@
     "month": 5,
     "month_reason": "기온이 오르며 수인성 감염병 시작",
     "product": "food",
-    "topic": "5월부터 물·음식으로 옮는 감염병 주의",
-    "keypoint": "5월 수인성 감염병: 기온이 오르는 5월에는 병원성 미생물 증식이 활발해지고 야외활동이 늘어 수인성·식품매개감염병 주의 필요",
-    "evidence": "질병관리청, 정책브리핑 「Q&A로 알아보는 ‘수인성·식품매개감염병’」, 2021.05.13",
-    "link": "https://www.korea.kr/news/healthView.do?newsId=148887374",
-    "quote": "기온이 높아지는 5월에는 병원성 미생물 증식이 활발해지고, 야외 활동이 증가해 물이나 음식으로 인한 수인성·식품매개감염병 발생에 주의가 필요하다.",
+    "topic": "2025년 5월 식중독 환자는 세 번째로 많았다, 급식소가 보고 안 하면 과태료 최대 1천만원",
+    "merged": [
+      {
+        "id": "2605-water-may",
+        "topic": "2025년 5월 식중독 환자 1,321명, 9월·8월 다음으로 많았다"
+      },
+      {
+        "id": "2605-report-2",
+        "topic": "급식소가 식중독 의심 환자 보고 안 하면 과태료 최대 1천만원"
+      }
+    ],
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "5월 수인성 감염병: 기온이 오르는 5월에는 병원성 미생물 증식이 활발해지고 야외활동이 늘어 수인성·식품매개감염병 주의 필요",
+        "source": "질병관리청, 정책브리핑 「Q&A로 알아보는 ‘수인성·식품매개감염병’」, 2021.05.13",
+        "link": "https://www.korea.kr/news/healthView.do?newsId=148887374",
+        "quote": "기온이 높아지는 5월에는 병원성 미생물 증식이 활발해지고, 야외 활동이 증가해 물이나 음식으로 인한 수인성·식품매개감염병 발생에 주의가 필요하다."
+      },
+      {
+        "type": "현황",
+        "point": "2025년 월별 식중독 환자는 9월 1,475명, 8월 1,454명에 이어 5월이 1,321명으로 세 번째로 많았다. 5월 발생 건수는 25건이다.",
+        "source": "식품의약품안전처, 「2025년 식중독 통계 발표, 살모넬라 지속 증가에 따른 예방 당부」, 2026.08.07",
+        "link": "https://www.mfds.go.kr/brd/m_99/down.do?brd_id=ntc0021&seq=50257&data_tp=A&file_seq=2",
+        "quote": "건수 30 18 19 17 25 28\n환자수 484 461 470 553 1,321 989\n환자수 1,108 1,454 1,475 595 190 680"
+      },
+      {
+        "type": "현황",
+        "point": "2025년 수인성·식품매개감염병 집단발생은 625건, 13,935명으로 2021~2024년 평균보다 건수 19.1%, 사례 수 38.7% 늘었다(잠정).",
+        "source": "질병관리청 보도자료(군산시 게시본), 「하절기, 질병청·전국 보건소 5월 1일부터 비상방역체계 가동」, 2026.04.30",
+        "link": "https://arts.gunsan.go.kr/_cms/board/eFileDownload/161/9828903/774ad39c1ba900c37babbf6c5fd25d09",
+        "quote": "2025년 집단발생 건수는 총 625건으로 지난 4년(2021~2024년) 평균(525건) 대비 19.1% 증가하였으며, 사례 수는 총 13,935명으로 지난 4년 평균(10,046명)과 비교하여 38.7% 증가한 것으로 나타났다."
+      },
+      {
+        "type": "사례",
+        "point": "2026년 5월 경기 용인의 한 음식점에서 손님 186명 중 150여 명이 식중독 의심 증세를 보여 보건소가 조사했다.",
+        "source": "경인일보, 용인 기흥구 음식점 집단 식중독 의심 기사, 2026.05.13",
+        "link": "https://www.kyeongin.com/article/1763521",
+        "quote": "186명 중 150여명이 식중독 의심 증세를 보인 것으로 나타났다."
+      },
+      {
+        "type": "기존",
+        "point": "집단 식중독 신고 기준: 같은 시간·장소에서 음식을 먹은 사람 중 2명 이상이 구토·설사·복통 등 장관감염증상을 보이면 가까운 보건소에 즉시 신고",
+        "source": "질병관리청, 정책브리핑 「Q&A로 알아보는 ‘수인성·식품매개감염병’」, 2021.05.13",
+        "link": "https://www.korea.kr/news/healthView.do?newsId=148887374",
+        "quote": "같은 시간, 장소에서 음식물을 섭취한 사람들 중 2명 이상이 장관감염증상(구토, 설사, 복통 등)이 발생한 경우에 가까운 보건소 즉시 신고합니다."
+      },
+      {
+        "type": "기준",
+        "point": "식품위생법은 집단급식소 음식으로 식중독 환자나 의심자가 나온 것을 발견한 설치·운영자가 지체 없이 보고하도록 하고, 위반하면 1천만원 이하 과태료를 매긴다.",
+        "source": "한국법제연구원 대한민국영문법령, 「식품위생법」 제86조·제101조(제101조 제1항 2024.01.02 개정 반영본)",
+        "link": "https://elaw.klri.re.kr/kor_service/lawViewMultiContent.do?hseq=71566",
+        "quote": "① 다음 각 호의 어느 하나에 해당하는 자에게는 1천만원 이하의 과태료를 부과한다.\n2. 제86조제1항을 위반한 자",
+        "check": "발행 전 국가법령정보센터에서 현행 조문 재확인"
+      },
+      {
+        "type": "사례",
+        "point": "2025년 5월 빵류 살모넬라 집단발생 때 방역당국은 이미 보고된 4개 기관 외에 같은 제품이 납품된 246개 기관을 확인했고, 능동감시로 3개 기관을 더 찾았다.",
+        "source": "질병관리청, 「2025년도 감염병 역학조사 연보」, 2026(발행일 미표기)",
+        "link": "https://www.kdca.go.kr/bbs/kdca/55/308296/download.do",
+        "quote": "이미 보고된 4개 기관(A, B, C, D 기관)을 제외한 246개 기관에 대해 유증상자 발생\n여부를 확인하였다.\n7개 기관 : 능동 감시를 통해 확인된 3개 기관 포함"
+      },
+      {
+        "type": "현황",
+        "point": "2025년 집단발생 1건당 사례 수는 평균 22.3명이다(잠정). 2021~2024년 평균 19.1명보다 많다.",
+        "source": "질병관리청 보도자료(군산시 게시본), 「하절기, 질병청·전국 보건소 5월 1일부터 비상방역체계 가동」, 2026.04.30",
+        "link": "https://arts.gunsan.go.kr/_cms/board/eFileDownload/161/9828903/774ad39c1ba900c37babbf6c5fd25d09",
+        "quote": "건당 사례 수(발생 건/명) 16.8 15.1 21.1 22.6 22.3 19.1"
+      },
+      {
+        "type": "사례",
+        "point": "2020년 충남 사업장 급식 식중독은 남겨 둔 보존식에서 장병원성대장균이 확인돼 원인을 추적할 수 있었다. 연구진은 보존식 상태가 원인 규명에 중요하다고 정리했다.",
+        "source": "한국환경보건학회지, 「2020년 충남지역 집단급식소에서 발생한 대형 식중독의 사례 보고」, 2020(46권 5호)",
+        "link": "https://koreascience.kr/article/JAKO202031563540007.pdf",
+        "quote": "identifying the pathogens in preserved food is very important for tracing the causes of food\npoisoning, so food must be preserved in an appropriate condition."
+      }
+    ],
     "verdict": "확정",
-    "target": "음식점·단체급식소·야외행사",
-    "keywords": "수인성 감염병, 5월 식중독"
-  },
-  {
-    "id": "2605-report-2",
-    "month": 5,
-    "month_reason": "소풍·행사 단체 식사가 많은 달",
-    "product": "food",
-    "topic": "같은 음식 먹은 2명 이상이 설사하면 보건소 신고",
-    "keypoint": "집단 식중독 신고 기준: 같은 시간·장소에서 음식을 먹은 사람 중 2명 이상이 구토·설사·복통 등 장관감염증상을 보이면 가까운 보건소에 즉시 신고",
-    "evidence": "질병관리청, 정책브리핑 「Q&A로 알아보는 ‘수인성·식품매개감염병’」, 2021.05.13",
-    "link": "https://www.korea.kr/news/healthView.do?newsId=148887374",
-    "quote": "같은 시간, 장소에서 음식물을 섭취한 사람들 중 2명 이상이 장관감염증상(구토, 설사, 복통 등)이 발생한 경우에 가까운 보건소 즉시 신고합니다.",
-    "verdict": "확정",
-    "target": "단체급식소·학교·기업 구내식당",
-    "keywords": "집단 식중독, 신고 기준"
+    "note": "5월 25건에 1,321명으로 건수는 많지 않은데 환자가 많았다. 질병관리청 집단발생 건수로는 2025년 5월이 42건으로 적은 편이어서 '5월에 많이 발생한다'고 쓰지 않는다. 625건은 2026년 4월 잠정치, 2025년도 역학조사 연보는 중앙역학조사반 1건을 뺀 624건. / 과태료(식품위생법 제101조)는 급식소 설치·운영자와 진단한 의사·한의사의 보고 의무(제86조 제1항) 위반에 대한 것이다. '2명 이상'은 질병관리청 집단발생 신고 안내 기준이고 제86조에는 인원 기준이 없으므로 두 내용을 섞지 않는다. 근거 법령은 한국법제연구원 영문법령 사이트 게시본이라 발행 전 국가법령정보센터에서 현행 조문을 다시 확인한다.",
+    "target": "음식점·단체급식소·야외행사, 단체급식소·학교·기업 구내식당",
+    "keywords": "수인성 감염병, 5월 식중독, 집단 식중독, 신고 기준"
   },
   {
     "id": "2605-hfmd-week1",
     "month": 5,
     "month_reason": "5월부터 수족구 본격 유행",
     "product": "disinfect",
-    "topic": "수족구는 증상이 생긴 뒤 1주일이 가장 위험",
-    "keypoint": "수족구 전염력: 증상 발생 후 1주일 동안 전염력이 매우 강함",
-    "evidence": "질병관리청 보도자료 「우리 아이 힘들게 하는 수족구병 유행 시기…」, 2024.05.22",
-    "link": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156631763",
-    "quote": "증상 발생 후 1주일 동안은 전염력이 매우 강하다.",
+    "topic": "수족구, 첫 1주가 지나도 대변 속 바이러스는 몇 주 더 나온다",
+    "prev_topic": "수족구는 증상이 생긴 뒤 1주일이 가장 위험",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "수족구 전염력: 증상 발생 후 1주일 동안 전염력이 매우 강함",
+        "source": "질병관리청 보도자료 「우리 아이 힘들게 하는 수족구병 유행 시기…」, 2024.05.22",
+        "link": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156631763",
+        "quote": "증상 발생 후 1주일 동안은 전염력이 매우 강하다."
+      },
+      {
+        "type": "기준",
+        "point": "질병관리청 지침은 증상이 있든 없든 감염 후 호흡기로 1~3주 이내, 분변으로 7~11주까지도 바이러스가 배출된다고 설명.",
+        "source": "질병관리청, 「2026년도 엔테로바이러스감염증·수족구병 관리지침」 제10판, 2026.01",
+        "link": "https://www.kdca.go.kr/bbs/kdca/55/307432/download.do",
+        "quote": "증상의 발현 유무에 상관없이 감염 후에 호흡기로는 1~3주 이내, 분변을 통해서는 7~11주까지도 바이러스가 배출"
+      },
+      {
+        "type": "연구",
+        "point": "베이징 EV71 감염 30명(접촉자 7, 경증 9, 중증 14명) 추적에서 가장 긴 배출 기간은 대변 54일, 인후 30일.",
+        "source": "Li J 외(중국 베이징 질병예방통제센터), 「Excretion of enterovirus 71 in persons infected with hand, foot and mouth disease」, Virology Journal 10:31, 2013.01 (중국)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3560202",
+        "quote": "The longest duration of EV71 shedding in fecal samples is 54 days and 30 days in throat swabs."
+      },
+      {
+        "type": "연구",
+        "point": "중국 EV71 환자 34명 추적에서 발병 9~12일째 양성률은 인후 42.86%, 대변 71.43%. 대변은 37~40일까지 약 20%가 양성.",
+        "source": "Han J 외(중국 질병예방통제센터), 「Long persistence of EV71 specific nucleotides…」, BMC Infectious Diseases 10:178, 2010.06.18 (중국)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2895604",
+        "quote": "while that in feces reduced to 71.43% during 9-12 days, and maintained roughly 20% till 37-40 days"
+      },
+      {
+        "type": "현황",
+        "point": "2026년 26주(6.21~6.27) 수족구 의사환자분율은 1,000명당 12.6명으로 18주 0.9명 이후 8주 연속 증가.",
+        "source": "SBS Biz(질병관리청 주간소식지 인용), 「수족구병 8주 연속 증가…0~6세 영유아 확산」, 2026.07.03",
+        "link": "https://biz.sbs.co.kr/amp/article/20000320512",
+        "quote": "18주차 0.9명 이후 8주 연속 증가했으며"
+      }
+    ],
     "verdict": "확정",
+    "note": "배출 기간 연구는 유전자 검출(PCR) 기준으로, 검출이 곧 전염력을 뜻하지는 않음. 두 중국 연구는 EV71 환자이며 중증이 포함된 소규모(30명, 34명)라 흔한 콕사키바이러스 경증에 그대로 적용하지 않음. 첫 1주가 가장 전염력이 강하다는 기존 설명은 그대로 유효.",
     "target": "어린이집·유치원",
     "keywords": "수족구, 등원 자제"
   },
@@ -45,13 +139,49 @@
     "id": "2605-mosq-disease",
     "month": 5,
     "month_reason": "모기 성충 활동 시작",
-    "product": "pest",
-    "topic": "모기는 말라리아·뎅기열·지카의 주요 매개체",
-    "keypoint": "모기 매개 감염병: 모기는 말라리아·뎅기열·지카바이러스 등 인수공통감염병의 주요 매개체",
-    "evidence": "서울특별시 감염병관리과 「[모기 편] 더욱 안전하고 청결한 시설만들기」(수정일 2025.11.26)",
-    "link": "https://news.seoul.go.kr/welfare/archives/567142",
-    "quote": "모기는 말라리아, 뎅기열, 지카바이러스 등 인수공통감염병의 주요 매개체입니다.",
+    "product": "screen",
+    "product_reason": "모기가 실내로 들어오는 길을 막는 방충망으로 연결",
+    "topic": "뎅기열 옮길 수 있는 모기, 이미 전국에 산다",
+    "prev_topic": "모기는 말라리아·뎅기열·지카의 주요 매개체",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "모기 매개 감염병: 모기는 말라리아·뎅기열·지카바이러스 등 인수공통감염병의 주요 매개체",
+        "source": "서울특별시 감염병관리과 「[모기 편] 더욱 안전하고 청결한 시설만들기」(수정일 2025.11.26)",
+        "link": "https://news.seoul.go.kr/welfare/archives/567142",
+        "quote": "모기는 말라리아, 뎅기열, 지카바이러스 등 인수공통감염병의 주요 매개체입니다."
+      },
+      {
+        "type": "현황",
+        "point": "해외유입 모기매개감염병 환자는 2026년 1월 1일~8월 22일 103명(잠정)으로 전년 같은 기간 105명과 비슷. 뎅기열 47명, 말라리아 47명",
+        "source": "질병관리청 보도자료, 「추석연휴 건강하게! 감염병 예방수칙은 철저하게!」, 2026.09.18 배포",
+        "link": "https://www.kdca.go.kr/bbs/kdca/42/309808/download.do",
+        "quote": "해외유입 모기매개감염병 환자는 2025년 34주차(1.1.~8.22.) 105명, 2026년 같은 기간 동안에는 103명 발생하였다."
+      },
+      {
+        "type": "현황",
+        "point": "일본뇌염·말라리아를 뺀 모기 감염병의 국내 발생은 아직 보고된 바 없으나, 옮길 수 있는 모기는 전국에 분포(2026.03 기준)",
+        "source": "질병관리청 보도자료, 「기후변화 대응을 위한 국가 매개체 감시체계 가동」, 2026.03.13 배포(군산시 게시본)",
+        "link": "https://tour.gunsan.go.kr/_cms/board/eFileDownload/161/9827321/ede67d152cb00bac4ddb94cd2af1795f",
+        "quote": "일본뇌염 및 말라리아를 제외한 국내 발생은 아직까지 보고된 바 없으나, 이를 매개할 수 있는 모기는 전국에 분포하고 있어 유입 시 전파 가능성이 있다."
+      },
+      {
+        "type": "사례",
+        "point": "중국 광둥성에서 2025년 9월 27일까지 치쿤구니야열 지역 내 감염 16,452명. 중국에서 기록된 최대 규모 유행",
+        "source": "WHO, 「Chikungunya virus disease - Global situation」, 2025.10.03",
+        "link": "https://www.who.int/southeastasia/outbreaks-and-emergencies/disease-outbreak-news/item/2025-DON581",
+        "quote": "as of 27 September 2025, a total of 16 452 locally transmitted cases has been reported in Guangdong Province.\nThis represents the largest documented chikungunya outbreak to date in China."
+      },
+      {
+        "type": "연구",
+        "point": "2016년 국내 지카 환자 거주지 주변에서 잡은 숲모기류 3,216마리를 검사한 결과 지카·뎅기·치쿤구니야 바이러스는 모두 음성",
+        "source": "Chang 외, 「Monitoring and Control of Aedes albopictus … during 2016 in South Korea」, Am J Trop Med Hyg, 2018",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5928735/",
+        "quote": "A total of 3,216 Aedes and Ochlerotatus spp. were assayed by real-time polymerase chain reaction for ZIKV, dengue, and chikungunya virus.\nBoth species collected before and after vector control were negative for all viruses."
+      }
+    ],
     "verdict": "확정",
+    "note": "국내 뎅기열·지카·치쿤구니야열은 모두 해외유입 환자로 국내 전파는 보고되지 않음(2026.03 기준). 서울시 원문은 말라리아·뎅기열 등을 \"인수공통감염병\"으로 묶었으나 사람-모기 사이 전파가 중심인 병이라 카드에는 \"모기 매개 감염병\"으로 쓰는 편이 정확. 말라리아는 얼룩날개모기, 뎅기열·지카는 숲모기류로 매개 모기가 다름.",
     "target": "공동주택·학교·숙박시설",
     "keywords": "모기 매개 감염병, 방충망"
   },
@@ -60,12 +190,40 @@
     "month": 5,
     "month_reason": "말라리아 위험지역 모기 활동 시작",
     "product": "pest",
-    "topic": "말라리아, 1998~2000년엔 한 해 4천 명",
-    "keypoint": "국내 말라리아 규모: 1998~2000년에는 연간 약 4천 명의 환자가 발생",
-    "evidence": "질병관리청 국가건강정보포털 「말라리아」(업데이트 2026.05.15)",
-    "link": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5245",
-    "quote": "1998~2000년에는 연간 약 4천명의 환자가 발생했습니다.",
+    "topic": "1979년 사라졌다던 말라리아, 2000년엔 4천 명",
+    "prev_topic": "말라리아, 1998~2000년엔 한 해 4천 명",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "국내 말라리아 규모: 1998~2000년에는 연간 약 4천 명의 환자가 발생",
+        "source": "질병관리청 국가건강정보포털 「말라리아」(업데이트 2026.05.15)",
+        "link": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5245",
+        "quote": "1998~2000년에는 연간 약 4천명의 환자가 발생했습니다."
+      },
+      {
+        "type": "연구",
+        "point": "재출현 뒤 환자 수는 1994년 21명에서 1997년 1,723명으로 급증했고 1998년 3,930명, 1999년 3,622명, 2000년 4,141명으로 정점",
+        "source": "Chai, 「History and Current Status of Malaria in Korea」, Infection & Chemotherapy, 2020.09",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7533200",
+        "quote": "the number of patients peaked with 3,930 patients in 1998; 3,622 patients in 1999; and 4,141 patients in 2000"
+      },
+      {
+        "type": "연구",
+        "point": "한국은 1979년 WHO에서 말라리아 퇴치 인증을 받았으나 1993년 비무장지대 부근에서 다시 발생",
+        "source": "Bahk 외, 「Epidemiological Characteristics of Re-emerging Vivax Malaria in the Republic of Korea (1993–2017)」, Korean J Parasitol, 2018.12.31",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6327199",
+        "quote": "In 1979, the WHO officially certified that Korea was a malaria-free country."
+      },
+      {
+        "type": "현황",
+        "point": "2025년 국내 발생 환자는 545명(잠정)으로 전년보다 17.3% 감소. 민간인이 407명으로 군인·제대군인(138명)보다 많음",
+        "source": "질병관리청, 「2026년도 말라리아 관리지침」, 2026",
+        "link": "https://www.kdca.go.kr/bbs/kdca/55/307327/download.do",
+        "quote": "총 545명이 보고되어 전년 대비 17.3% 감소하였고"
+      }
+    ],
     "verdict": "확정",
+    "note": "마지막 토착 환자 시점은 자료마다 다름(1979년 WHO 인증, 이후 1984년 2명 보고 → 질병관리청은 \"1984년 이후 사라졌다가 1993년 재출현\"으로 설명). 2000년 환자 수도 논문에 따라 4,141~4,142명. 2025년 수치는 잠정치.",
     "target": "경기 북부·인천 접경지역 시설",
     "keywords": "말라리아, 모기"
   },
@@ -73,13 +231,41 @@
     "id": "2605-sfts-incub",
     "month": 5,
     "month_reason": "진드기 물림 증가",
-    "product": "pest",
+    "product": "outdoor_mist",
+    "product_reason": "진드기 3시간 기피로 안내된 야외용 기피제로 연결",
     "topic": "진드기에 물리고 평균 9일 뒤 고열",
-    "keypoint": "SFTS 증상 시기: 잠복기 5~14일(평균 9일) 후 3~10일 동안 38~40℃ 고열 지속",
-    "evidence": "질병관리청 국가건강정보포털 「중증열성혈소판감소증후군(SFTS)」(업데이트 2026.04.17)",
-    "link": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5233",
-    "quote": "잠복기 5~14일(평균 9일)이 지나고 나면 3~10일 동안 고열(38~40℃까지)이 지속됩니다.",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "SFTS 증상 시기: 잠복기 5~14일(평균 9일) 후 3~10일 동안 38~40℃ 고열 지속",
+        "source": "질병관리청 국가건강정보포털 「중증열성혈소판감소증후군(SFTS)」(업데이트 2026.04.17)",
+        "link": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5233",
+        "quote": "잠복기 5~14일(평균 9일)이 지나고 나면 3~10일 동안 고열(38~40℃까지)이 지속됩니다."
+      },
+      {
+        "type": "연구",
+        "point": "2013년 국내 환자 35명 조사에서 잠복기를 알 수 있었던 8명의 중앙값은 9일(5~16일), 증상 시작부터 SFTS 의심까지는 중앙값 7일",
+        "source": "질병관리본부 연구진(한국), Emerging Infectious Diseases 21(10), 2015.10",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4593431/",
+        "quote": "The incubation period was available for 8 patients; the median was 9 (range 5–16) days.\nMedian time from symptom onset to hospital admission was 4 (range 1–9) days and from symptom onset to clinical suspicion was 7 (range 3–22) days."
+      },
+      {
+        "type": "현황",
+        "point": "2025년 환자의 주요 증상은 발열 87.5%, 오한 31.9%, 근육통 30.1%, 설사 29.4%로 감기몸살이나 장염과 겹침",
+        "source": "질병관리청 보도자료 「올해 중증열성혈소판감소증후군(SFTS) 첫 환자 발생…」, 2026.04.23",
+        "link": "https://www.kdca.go.kr/bbs/kdca/42/310842/artclView.do",
+        "quote": "주요 임상증상은 발열(87.5%), 오한(31.9%), 근육통(30.1%), 설사(29.4%) 순이었고"
+      },
+      {
+        "type": "현황",
+        "point": "국내 참진드기의 SFTS 바이러스 보유율은 0.5% 수준. 물렸다고 모두 감염되는 것은 아님",
+        "source": "매일신문(질병관리청 조사 인용), 2026.09.21",
+        "link": "https://www.imaeil.com/page/view/2026092115194106731",
+        "quote": "SFTS 바이러스 보유율은 0.5% 수준에 그친다."
+      }
+    ],
     "verdict": "확정",
+    "note": "잠복기 9일은 표본 8명의 소규모 조사와 질병청 안내값이 일치한 것. 연구의 최대값은 16일로 안내 범위(5~14일)보다 길다.",
     "target": "캠핑장·공원·전원주택",
     "keywords": "SFTS 잠복기, 진드기"
   },
@@ -87,13 +273,42 @@
     "id": "2605-salmo-time",
     "month": 5,
     "month_reason": "초여름 살모넬라 시작",
-    "product": "food",
-    "topic": "살모넬라, 먹고 6~72시간 뒤 증상",
-    "keypoint": "살모넬라 증상: 균 감염 6~72시간 후 복통·발열·구토 등이 나타나고 대부분 5~7일 후 회복",
-    "evidence": "질병관리청, 정책브리핑 「Q&A로 알아보는 ‘살모넬라감염증’」, 2021.08.24",
-    "link": "https://www.korea.kr/news/healthView.do?newsId=148892024",
-    "quote": "주로 균 감염 6~72시간 후 경련성 복통, 발열, 메스꺼움, 구토, 두통의 증상을 보이며 며칠간 설사가 지속되어 이로 인한 탈수가 생길 수 있다.",
+    "product": "exam",
+    "product_reason": "빵·식품 속 식중독균을 검사하는 서비스로 연결",
+    "topic": "살모넬라, 빵 먹고 14일 뒤 증상이 나온 사람도 있었다",
+    "prev_topic": "살모넬라, 먹고 6~72시간 뒤 증상",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "살모넬라 증상: 균 감염 6~72시간 후 복통·발열·구토 등이 나타나고 대부분 5~7일 후 회복",
+        "source": "질병관리청, 정책브리핑 「Q&A로 알아보는 ‘살모넬라감염증’」, 2021.08.24",
+        "link": "https://www.korea.kr/news/healthView.do?newsId=148892024",
+        "quote": "주로 균 감염 6~72시간 후 경련성 복통, 발열, 메스꺼움, 구토, 두통의 증상을 보이며 며칠간 설사가 지속되어 이로 인한 탈수가 생길 수 있다."
+      },
+      {
+        "type": "사례",
+        "point": "2025년 5월 급식 빵류(롤케이크·초코바나나빵) 살모넬라 집단발생의 실제 잠복기는 최소 6시간, 최대 347.6시간(14.5일), 평균 94.3시간. 흔히 안내하는 6~72시간보다 평균이 길었음",
+        "source": "질병관리청, 「2025년도 감염병 역학조사 연보」 중 빵류 섭취 살모넬라균 감염증 집단발생 역학조사 결과보고서, 2026년 게시",
+        "link": "https://www.kdca.go.kr/bbs/kdca/55/308296/download.do",
+        "quote": "본 유행 사례의 잠복기를 산출한 결과 최소 잠복기 6시간, 최대 잠복기 347.6시간(14.5일), 평균 잠복기 94.3시간으로 확인되었다."
+      },
+      {
+        "type": "연구",
+        "point": "비장티푸스성 살모넬라의 잠복기는 보통 6~72시간이지만 드물게 16일까지 늘어남",
+        "source": "질병관리청·식약처 연구진, 「A multi-city outbreak of Salmonella Enteritidis infections linked to bakery products, Republic of Korea」, Osong Public Health Res Perspect, 2026.02.10 (한국)",
+        "link": "https://ophrp.org/journal/view.php?number=867",
+        "quote": "The incubation period is typically 6–72 hours but can occasionally extend up to 16 days"
+      },
+      {
+        "type": "기준",
+        "point": "의료계 설명으로는 평균 12~36시간 잠복기가 가장 흔히 쓰임. 같은 균이라도 자료마다 잠복기 범위가 다름",
+        "source": "뉴시스, 「여름 같은 5월…식중독 일으키는 '이 균' 주의보」, 2026.05.27",
+        "link": "https://www.newsis.com/view/NISX20260526_0003644524",
+        "quote": "살모넬라 식중독은 평균 12~36시간의 잠복기를 거친 뒤"
+      }
+    ],
     "verdict": "확정",
+    "note": "6~72시간은 일반 안내값, 94.3시간·14.5일은 집단발생 1건(사례 323명)의 설문 기반 계산값. \"어제 먹은 음식\"만 의심하기 어렵다는 맥락으로 쓰고, 14일이 흔하다는 식으로 쓰지 않기. 역학조사 연보와 OPHRP 논문은 같은 집단발생을 다룸.",
     "target": "음식점·급식소",
     "keywords": "살모넬라, 잠복기"
   },
@@ -101,45 +316,84 @@
     "id": "2605-aircon-3min",
     "month": 5,
     "month_reason": "첫 에어컨 가동 시기",
-    "product": "air",
+    "product": "aircon_clean",
+    "product_reason": "에어컨 속 곰팡이 주제라 에어컨 클리닝으로 연결",
     "topic": "에어컨 켜고 첫 3분에 1시간 곰팡이의 70%가 나온다",
-    "keypoint": "에어컨 곰팡이: 1시간 사용 시 작동 후 3분 동안 나오는 곰팡이 양이 1시간 배출량의 약 70%",
-    "evidence": "문화체육관광부 국민소통실, 정책브리핑 「여름철 필수품 ‘냉방기기 3총사’ 관리법」, 2019.07.26",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148863182",
-    "quote": "에어컨을 한 시간 동안 사용하면, 작동 시작 후 3분 동안 배출되는 곰팡이의 양이 1시간 동안 배출되는 곰팡이의 약 7할을 차지한다고 한다.",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "에어컨 곰팡이: 1시간 사용 시 작동 후 3분 동안 나오는 곰팡이 양이 1시간 배출량의 약 70%",
+        "source": "문화체육관광부 국민소통실, 정책브리핑 「여름철 필수품 ‘냉방기기 3총사’ 관리법」, 2019.07.26",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148863182",
+        "quote": "에어컨을 한 시간 동안 사용하면, 작동 시작 후 3분 동안 배출되는 곰팡이의 양이 1시간 동안 배출되는 곰팡이의 약 7할을 차지한다고 한다."
+      },
+      {
+        "type": "연구",
+        "point": "‘첫 3분 70%’의 출처로 보이는 2005년 한국소비자보호원 조사. 모의실험에서 1시간 가동 시 처음 3분에 나온 곰팡이가 전체의 70% 이상이었고, 가정용 49대 중 38.8%에서 기회감염균이 검출됨.",
+        "source": "한국소비자보호원(현 한국소비자원), 「에어컨에서 기회감염균 및 알레르기 유발균 다량 검출」(인천 보건환경연구원 게시), 2005.07.25",
+        "link": "https://www.incheon.go.kr/ecopia/EC050201/1512518",
+        "quote": "에어컨을 1시간 가동했을 경우, 처음 3분 동안 나오는 곰팡이 수가 전체의 70% 이상을 차지하는 것으로 나타났다."
+      },
+      {
+        "type": "연구",
+        "point": "에어컨을 켤 때 악취가 심한 차량 25대에서 미생물 108종(곰팡이 79종, 세균 29종)이 분리됨. 차량 연식·주행거리와 집락 수는 유의한 관계가 없었음.",
+        "source": "박상준 외(FITI시험연구원·서울시립대), 「알루미늄 표면에 생물막의 형성인자 및 항균제에 의한 생물막 제거효과 분석」, Korean Chem. Eng. Res. 53(6):730-739, 2015.12",
+        "link": "https://www.kiche.or.kr/journal/kcer/fulltext/53/6/730/8cf9d531",
+        "quote": "에어컨을 작동 시 악취가 심하게 느껴지는 차량 25대에서 총 108종의 미생물(곰팡이 79종, 세균 29종)이 분리되었으며"
+      },
+      {
+        "type": "연구",
+        "point": "폴란드에서 승용차 35대를 측정하니 에어컨 정비 전 차 안 공기의 곰팡이는 40~500CFU/㎥, 세균은 75~2,000CFU/㎥.",
+        "source": "Gołofit-Szymczak M 외(폴란드), 「Impact of air-conditioning system disinfection on microbial contamination of passenger cars」, Air Quality, Atmosphere & Health, 2019",
+        "link": "https://link.springer.com/article/10.1007/s11869-019-00731-7",
+        "quote": "The study was carried out in 35 randomly selected cars, equipped with AC systems.\nThe bacterial and fungal concentrations in air samples before AC servicing in cars were between 7.5 × 101 cfu/m3 and 2.0 × 103 cfu/m3 and 4.0 × 101 cfu/m3 and 5.0 × 102 cfu/m3, respectively."
+      }
+    ],
     "verdict": "확정",
+    "note": "정책브리핑 기사에는 원 연구 출처가 없으나 2005년 한국소비자보호원 조사와 수치가 같음(같은 자료라고 단정하는 문구는 없음). 약 20년 전 실험이므로 연도를 밝힐 것. 차량 자료는 가정용 에어컨에 그대로 적용하지 말 것. 가정용 에어컨은 레지오넬라와 무관하다는 전문의 설명이 있음(파이낸셜뉴스 2026.08.28).",
     "target": "가정, 사무실",
-    "keywords": "에어컨 곰팡이, 첫 가동",
-    "note": "원 연구 출처는 기사에 없음."
-  },
-  {
-    "id": "2605-toilet-habit",
-    "month": 5,
-    "month_reason": "초여름 감염병 시즌 전 손씻기 습관 점검",
-    "product": "handwash",
-    "topic": "손을 안 씻는 이유 1위는 ‘습관이 안 돼서’(51.4%)",
-    "keypoint": "손 안 씻는 이유: 질병관리청 카드뉴스에서 손을 씻지 않는 이유로 ‘습관이 안 되어서’ 51.4%",
-    "evidence": "질병관리청, 정책브리핑 카드뉴스 「화장실 이용 후 손 씻으시나요?」, 2022.10.14",
-    "link": "https://www.korea.kr/multi/visualNewsView.do?newsId=148906971",
-    "quote": "- 습관이 안되어서 51.4%",
-    "verdict": "확인 필요",
-    "target": "공용 화장실 관리자",
-    "keywords": "손씻기 습관, 손세정기",
-    "note": "카드뉴스 목록 항목이라 조사 연도·대상 문장을 원문에서 확인 필요.",
-    "season_fit": false,
-    "season_note": "손을 안 씻는 이유는 계절과 무관한 생활습관 정보."
+    "keywords": "에어컨 곰팡이, 첫 가동"
   },
   {
     "id": "2605-je-who",
     "month": 5,
     "month_reason": "해외여행 성수기 전",
-    "product": "pest",
-    "topic": "일본뇌염, 걸리면 사망률 20~30%",
-    "keypoint": "일본뇌염 위험: 세계적으로 매년 약 68,000명 발생, 뇌염이 생기면 사망률 20~30%, 국내는 2013~2022년 매년 7~40명 신고",
-    "evidence": "질병관리청 국가건강정보포털 「일본뇌염」(업데이트 2025.04.09)",
-    "link": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6247",
-    "quote": "뇌염이 발생하면 사망률이 20~30%에 이를 수 있습니다. / 질병관리청의 자료에 따르면 우리나라에서는 2013~2022년까지 매년 7~40명의 환자가 신고되었습니다.",
+    "product": "mosquito_repellent",
+    "product_reason": "일본뇌염 매개 모기에 물리지 않는 방법으로 연결",
+    "topic": "일본뇌염, 뇌염으로 번지면 20~30%가 사망할 수 있다",
+    "prev_topic": "일본뇌염, 걸리면 사망률 20~30%",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "일본뇌염은 대부분 증상이 없거나 가볍지만, 뇌염이 발생하면 사망률이 20~30%에 이를 수 있음. 국내는 2013~2022년 매년 7~40명 신고",
+        "source": "질병관리청 국가건강정보포털 「일본뇌염」(업데이트 2025.04.09)",
+        "link": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6247",
+        "quote": "뇌염이 발생하면 사망률이 20~30%에 이를 수 있습니다.\n질병관리청의 자료에 따르면 우리나라에서는 2013~2022년까지 매년 7~40명의 환자가 신고되었습니다."
+      },
+      {
+        "type": "연구",
+        "point": "국내 2010~2014년 일본뇌염 환자 치명률은 21.3%(19명 사망). 직전 25년(1985~2009년) 사망자는 5명",
+        "source": "Sunwoo 외, 「Reemergence of Japanese Encephalitis in South Korea, 2010–2015」, Emerging Infectious Diseases, 2016.10",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5038436",
+        "quote": "A total of 19 patients died during 2010–2014 (overall case-fatality rate 21.3%), whereas during the previous 25 years (1985–2009), only 5 deaths were attributable to JE (4)."
+      },
+      {
+        "type": "현황",
+        "point": "2016~2025년 국내 환자 174명 중 27명 사망(연도별 수치 합산, 약 15.5%). 2024년은 21명 중 6명 사망, 2025년은 7명 중 사망 0명",
+        "source": "질병관리청 보도참고자료, 「전국 일본뇌염 주의보 발령」, 2026.03.20(군산시 게시본)",
+        "link": "https://tour.gunsan.go.kr/_cms/board/eFileDownload/161/9827589/5a5b30ad2a44375ac3cce43ad1012fc3",
+        "quote": "환자수 28 9 17 34 7 23 11 17 21 7\n사망자수 3 2 1 6 2 5 0 2 6 0"
+      },
+      {
+        "type": "연구",
+        "point": "라오스 병원에서 2003~2013년 환자 123명을 추적한 결과 18.7%가 사망. 절반 이상인 13명은 퇴원 후 집에서 숨졌고, 마지막 추적 때 신경계 후유증 빈도는 61.2%",
+        "source": "라오스 Mayxay 외, 「Outcome of Japanese Encephalitis Virus Infection … Mahosot Hospital」, Am J Trop Med Hyg, 2020.12",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7866311",
+        "quote": "Of all patients, 10/123 (8.1%) died during hospitalization, and 13/123 (10.6%) died at home after discharge, giving a mortality of 18.7% (23/123) (33 [26.8%] patients were lost to follow-up).\nThe frequency of neurological sequelae at the last follow-up was 61.2%"
+      }
+    ],
     "verdict": "확정",
+    "note": "기존 제목의 \"걸리면 사망률 20~30%\"는 오류. 원문은 감염자 전체가 아니라 뇌염이 발생한 경우의 수치. 세계 68,000명 수치는 8월 항목(2608-je-death)에서 다루도록 뺌. 국내 치명률 21.3%·15.5%는 신고 환자 기준이며 기간이 다름. 라오스 자료는 입원 환자이고 26.8%가 추적에서 빠져 국내에 그대로 적용 불가.",
     "target": "축사·논 인근 시설, 공동주택",
     "keywords": "일본뇌염, 모기"
   }

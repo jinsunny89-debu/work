@@ -4,12 +4,47 @@
     "month": 2,
     "month_reason": "설 명절 음식을 한꺼번에 만들어 두는 시기",
     "product": "food",
-    "topic": "설 음식, 상온에 두면 2시간 안에 먹기",
-    "keypoint": "명절 음식 보관·가열 기준: 상온 보관 시 2시간 이내 섭취, 육류는 중심온도 75℃·어패류는 85℃에서 1분 이상 익히기",
-    "evidence": "식품의약품안전처, 정책브리핑 「식중독을 예방하는 안전한 설 음식 만들기」, 2025.01.22",
-    "link": "https://www.korea.kr/news/customizedNewsView.do?newsId=148938917",
-    "quote": "상온 보관 시 2시간 이내 섭취 / 육류: 완전히 익히기(중심온도 75℃ 1분이상) / 어패류: 완전히 익히기(중심온도 85°C 1분이상)",
+    "topic": "설 음식 밀키트, 25℃에 12시간 두면 미생물 98배",
+    "prev_topic": "설 음식, 상온에 두면 2시간 안에 먹기",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "명절 음식 보관·가열 기준: 상온 보관 시 2시간 이내 섭취, 육류는 중심온도 75℃·어패류는 85℃에서 1분 이상 익히기",
+        "source": "식품의약품안전처, 정책브리핑 「식중독을 예방하는 안전한 설 음식 만들기」, 2025.01.22",
+        "link": "https://www.korea.kr/news/customizedNewsView.do?newsId=148938917",
+        "quote": "상온 보관 시 2시간 이내 섭취\n육류: 완전히 익히기(중심온도 75℃ 1분이상)\n어패류: 완전히 익히기(중심온도 85°C 1분이상)"
+      },
+      {
+        "type": "연구",
+        "point": "식약처가 공개한 밀키트 보관 시험에서 미생물은 20℃에서 12시간 뒤 5.4배, 25℃에서는 98.4배로 늘었다. 5℃ 차이로 증가 폭이 크게 벌어졌다.",
+        "source": "식품의약품안전처, 정책브리핑 「밀키트, 이렇게 보관하면 식중독 위험!」, 2022.11.07",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148907893",
+        "quote": "20℃에서 12시간 후 5.4배 증가\n25℃에서 12시간 후 98.4배 증가"
+      },
+      {
+        "type": "현황",
+        "point": "2026년 설을 앞두고 식약처는 전·떡·갈비찜 같은 차례 음식을 가정간편식이나 밀키트로 준비하는 경우가 늘고 있다고 밝혔다.",
+        "source": "식품의약품안전처, 설 명절 식중독 예방 장보기 요령 보도자료, 2026.02.09",
+        "link": "https://www.mfds.go.kr/brd/m_99/down.do?brd_id=ntc0021&seq=49679&data_tp=A&file_seq=2",
+        "quote": "특히 최근에는 전, 떡, 갈비찜과 같은 차례 음식이나 별미로 즐기는 음식을 가정간편식 또는 밀키트를 활용해 조리·섭취하는 경우가 늘고 있다."
+      },
+      {
+        "type": "현황",
+        "point": "2010년 전국 609가구 조사에서 39.6%가 국·찌개 등 남은 음식을 상온에 보관한다고 답했다.",
+        "source": "식품의약품안전청, 정책브리핑 「가정에서 위생관리 이렇게 하세요!」, 2010.08.25",
+        "link": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=155675770",
+        "quote": "응답자의 39.6%는 국·찌개 등 남은 음식을 상온에서 보관하는 것으로 조사되었으며"
+      },
+      {
+        "type": "사례",
+        "point": "2026년 설 성수식품 업체 7,435곳 점검에서 158곳(2.1%)이 적발됐고, 수거검사가 끝난 제품 가운데 7건이 부적합이었다.",
+        "source": "시사뉴스(식약처 발표), 「설 명절 성수식품 등 합동점검 결과, 위반업체 158곳 적발‧조치」, 2026.02",
+        "link": "https://www.sisa-news.com/mobile/article.html?no=266111",
+        "quote": "위반한 158곳(2.1%)을 적발해"
+      }
+    ],
     "verdict": "확정",
+    "note": "98.4배·5.4배는 간편조리세트(밀키트) 시험값이며 전·나물 같은 조리 음식의 값이 아니다. 상온 2시간 권고와 이 시험은 별개 자료. 2010년 조사는 오래돼 현재 실태로 쓰지 않는다.",
     "target": "음식점·반찬가게·단체급식소",
     "keywords": "설 음식, 명절 식중독, 상온 보관"
   },
@@ -17,13 +52,41 @@
     "id": "2602-flu-school",
     "month": 2,
     "month_reason": "개학 전후, 초등학생 독감이 가장 많은 시기",
-    "product": "disinfect",
+    "product": "virus",
+    "product_reason": "학교 독감 유행 주제라 바이러스 관리 서비스로 연결",
     "topic": "2월 독감, 초등학생 나이대가 1,000명당 150.8명으로 가장 높았다",
-    "keypoint": "개학기 독감: '26년 7주차(2.8~2.14) 의사환자 분율 1,000명당 45.9명, 7~12세는 150.8명으로 가장 높고 바이러스 검출률 39.4%",
-    "evidence": "질병관리청 보도자료 「새 학기 건강한 학교생활을 위해 호흡기감염병 예방수칙 준수 당부」, 2026.02.24",
-    "link": "https://www.kdca.go.kr/bbs/kdca/41/310225/artclView.do",
-    "quote": "인플루엔자 의사환자 분율은 ’26년 7주차(2.8.~2.14.)에 외래환자 1,000명당 45.9명으로 전주(52.6명) 대비 감소하였으나 / 연령별로는 초등학생 연령층인 7~12세가 150.8명으로 인플루엔자 의사환자 분율이 가장 높았고",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "개학기 독감: '26년 7주차(2.8~2.14) 의사환자 분율 1,000명당 45.9명, 7~12세는 150.8명으로 가장 높고 바이러스 검출률 39.4%",
+        "source": "질병관리청 보도자료 「새 학기 건강한 학교생활을 위해 호흡기감염병 예방수칙 준수 당부」, 2026.02.24",
+        "link": "https://www.kdca.go.kr/bbs/kdca/41/310225/artclView.do",
+        "quote": "인플루엔자 의사환자 분율은 ’26년 7주차(2.8.~2.14.)에 외래환자 1,000명당 45.9명으로 전주(52.6명) 대비 감소하였으나\n연령별로는 초등학생 연령층인 7~12세가 150.8명으로 인플루엔자 의사환자 분율이 가장 높았고"
+      },
+      {
+        "type": "현황",
+        "point": "2026년 47주차(11.15~11.21) 7~12세 의사환자 분율은 외래환자 1,000명당 100.5명으로 전 연령 중 최고(전체 41.1명). 43주차 49.0명에서 4주 만에 약 2배",
+        "source": "질병관리청 「감염병 표본감시 주간소식지」 2026년 47주차 PDF, 2026.11.25",
+        "link": "https://dportal.kdca.go.kr/pot/component/file/ND_fileDownload.do?q_fileSn=5117266&q_fileId=229c5264-3a41-4e77-bc43-b5963e3bf5dd",
+        "quote": "7-12세 77.7 61.0 42.0 44.7 47.8 49.0 60.9 73.5 98.9 100.5"
+      },
+      {
+        "type": "연구",
+        "point": "2014~2016년 국내 봄방학 전후 감시자료 분석: 봄방학 기간 독감 전파가 27~39% 줄었고, 전체 전파력 감소는 6~23%로 추정. 효과는 학령기 아동에서 더 컸음",
+        "source": "Ryu S 외, 「Effects of School Holidays on Seasonal Influenza in South Korea, 2014-2016」, Journal of Infectious Diseases, 2020.08 (한국)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7399705",
+        "quote": "During the spring breaks, influenza transmission was reduced by 27%-39%, while the overall reduction in transmissibility was estimated to be 6%-23%, with greater effects observed among school-aged children."
+      },
+      {
+        "type": "연구",
+        "point": "2019년 미국 콜로라도 초등 교실 4곳의 책상을 2주마다 검사: 20% 넘는 책상에서 호흡기 바이러스나 노로바이러스 유전물질 검출. ATP 측정값으로는 검출 여부를 예측하지 못함",
+        "source": "Zulli A 외, 「Occurrence of respiratory viruses on school desks」, American Journal of Infection Control 49(4):464-468, 2021.04 (미국)",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/33347935/",
+        "quote": "DNA and RNA from respiratory viruses and norovirus were recovered from more than 20% of the desks sampled\nDesktop adenosine triphosphate monitoring did not predict the recovery of viral genomic materials on desks."
+      }
+    ],
     "verdict": "확정",
+    "note": "150.8명은 2026년 2월(2025-2026절기) 수치. 2027년 2월에 쓸 때는 그 시점 주차로 교체. 47주차 표의 값은 왼쪽부터 38~47주차. 책상 연구는 유전물질 검출이라 감염력 있는 바이러스라는 뜻이 아니고, 가장 많이 나온 것은 리노·아데노바이러스(독감 아님). 이 연구는 생활용품 회사 Reckitt Benckiser의 연구비 지원을 받음.",
     "target": "학교·학원·돌봄교실",
     "keywords": "새 학기 독감, 초등학생, 학교 소독"
   },
@@ -32,106 +95,160 @@
     "month": 10,
     "month_reason": "10월 15일 세계 손씻기의 날, 질병관리청이 손씻기 실태를 알리는 시기",
     "product": "handwash",
-    "topic": "화장실에서 손 씻은 사람 중 비누를 쓴 사람은 28%",
-    "keypoint": "비누 없는 손씻기: 2020년 질병관리청 조사에서 화장실 이용 후 손을 씻은 사람 중 비누 사용자는 28%",
-    "evidence": "질병관리청, 정책브리핑 카드뉴스 「화장실 이용 후 손 씻으시나요?」, 2022.10.14",
-    "link": "https://www.korea.kr/multi/visualNewsView.do?newsId=148906971",
-    "quote": "2020년 질병관리청의 조사에 따르면 화장실을 이용한 후 손을 씻은 사람 중 비누를 사용한 사람은 28%밖에 되지 않는다고 합니다.",
+    "topic": "오염된 리필용 물비누로 씻은 손, 그람음성균이 26배로 늘었다(미국 초등학교 조사)",
+    "prev_topic": "화장실에서 손 씻은 사람 중 비누를 쓴 사람은 28%",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "비누 없는 손씻기: 2020년 질병관리청 조사에서 화장실 이용 후 손을 씻은 사람 중 비누 사용자는 28%",
+        "source": "질병관리청, 정책브리핑 카드뉴스 「화장실 이용 후 손 씻으시나요?」, 2022.10.14",
+        "link": "https://www.korea.kr/multi/visualNewsView.do?newsId=148906971",
+        "quote": "2020년 질병관리청의 조사에 따르면 화장실을 이용한 후 손을 씻은 사람 중 비누를 사용한 사람은 28%밖에 되지 않는다고 합니다."
+      },
+      {
+        "type": "연구",
+        "point": "미국 초등학교 현장 조사에서 오염된 리필용 물비누로 씻은 뒤 학생·교직원 손의 그람음성균이 손당 1.42log(26배) 증가. 밀봉 리필 제품은 0.30log(2배) 감소.",
+        "source": "Zapka CA 외(미국), 「Bacterial hand contamination and transfer after use of contaminated bulk-soap-refillable dispensers」, Applied and Environmental Microbiology 77(9):2898-2904, 2011.05 (미국)",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/21421792/",
+        "quote": "In an elementary-school-based field study, Gram-negative bacteria on the hands of students and staff increased by 1.42 log(10) CFU per hand (26-fold) after washing with soap from contaminated bulk-soap-refillable dispensers."
+      },
+      {
+        "type": "연구",
+        "point": "미국 5개 도시 공공시설 화장실의 리필식 물비누 541개 시료 조사에서 디스펜서의 24.8%가 평균 100만 CFU/mL를 넘는 세균에 오염.",
+        "source": "Chattman M, Gerba SL, Maxwell CP(미국), 「Occurrence of heterotrophic and coliform bacteria in liquid hand soaps…」, Journal of Environmental Health, 2011.03 (미국)",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/21413559/",
+        "quote": "Liquid soap from dispensers in public areas was found to contain heterotrophic and coliform bacterial numbers averaging more than 106 CFU/mL in 24.8% of the dispensers."
+      },
+      {
+        "type": "현황",
+        "point": "2025년 공중화장실 관찰조사(성인 4,893명)에서 비누를 사용한 손씻기 실천율은 45.0%로 전년 31.8%보다 상승.",
+        "source": "질병관리청·국립중앙의료원, 보도자료 「손씻기 실천율 매년 증가, ‘올바른 손씻기’는 10% 수준」, 2025.10.16 조간",
+        "link": "https://www.kdca.go.kr/bbs/kdca/41/215433/artclView.do",
+        "quote": "‘용변 후 손씻기 실천율’은 84.1%, ‘비누를 사용한 손씻기 실천율’은 45.0%로 전년(76.1% / 31.8%) 대비 상승하였다."
+      }
+    ],
     "verdict": "확정",
+    "note": "26배는 이미 오염된 리필식(부어 채우는) 디스펜서를 쓴 미국 초등학교 현장 조사의 그람음성균 수치이며, 모든 물비누에 해당하지 않음. 저자에 손 위생 제품 제조사(GOJO) 소속이 포함됨. Chattman 연구는 미국 5개 도시 2011년 발표. 초록의 “106 CFU/mL”은 10⁶(100만)의 위첨자가 풀린 표기. 국내 디스펜서 오염 조사는 찾지 못함. 기존 28%는 2020년 조사이며 최신 비누 사용률은 2025년 45.0%, 2026년 상반기 46.7%. 기존 제목의 28%를 최신 현황처럼 쓰지 않음.",
     "target": "상가·빌딩 공용 화장실 관리자, 외식업장",
     "keywords": "화장실 손씻기, 비누 사용률, 손세정기",
     "season_note": "2월 → 10월 이동: 원문이 세계 손씻기의 날 직전(2022.10.14)에 나온 질병관리청 카드뉴스라 10월 이슈에 맞음."
-  },
-  {
-    "id": "2602-handwash-11",
-    "month": 10,
-    "month_reason": "10월 15일 세계 손씻기의 날, 손씻기 실태조사 발표 시기",
-    "product": "handwash",
-    "topic": "비누로 30초 이상 제대로 씻는 사람은 11.2%뿐",
-    "keypoint": "올바른 손씻기 실천율: 용변 후 손씻기 71.1%, 비누 사용 25.4%, 비누로 30초 이상 올바르게 씻은 경우 11.2% (2023년 질병관리청 조사)",
-    "evidence": "질병관리청, 정책브리핑 「올바른 손씻기 비율 11.2%…비누로 30초 이상 손씻기해야」, 2023.10.13",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148921346",
-    "quote": "용변 후 손씻기 실천율은 71.1%로 전년(66.2%) 대비 4.9%p 늘은 것으로 나타났다. / 30초 이상 비누를 사용해 올바르게 손을 씻은 경우도 11.2%로 전년(5.9%) 대비 5.3%p 증가했다.",
-    "verdict": "확정",
-    "note": "같은 기사에 비누 사용 실천율 25.4%(전년 29.4%)도 있음. 위 2602-toilet-soap28(2020년 28%)과 조사 연도가 다르니 함께 쓸 때 연도 표기.",
-    "target": "공용 화장실 관리자, 어린이집",
-    "keywords": "손씻기 30초, 손씻기 실천율",
-    "season_note": "2월 → 10월 이동: 원문이 세계 손씻기의 날 무렵(2023.10.13) 발표된 손씻기 실태조사라 10월 이슈에 맞음."
   },
   {
     "id": "2602-humidity-vent",
     "month": 2,
     "month_reason": "난방으로 가장 건조해지는 늦겨울",
     "product": "air",
-    "topic": "겨울 실내 습도 40~60%, 환기는 하루 3번 30분 맞통풍",
-    "keypoint": "겨울 실내 관리 기준: 쾌적하고 건강한 습도는 40~60%, 환기는 맞통풍으로 하루 3회 이상·1회 30분 이상",
-    "evidence": "정책브리핑 「실내생활 늘어나는 겨울철, 공기질 관리 어떻게?」(자료제공 국립환경과학원), 2022.12.20",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148909591",
-    "quote": "사람이 가장 쾌적하게 느낄 수 있고 건강한 환경을 유지하기 위한 습도는 40~60%이다. / 맞통풍 방식으로 하루 3회 이상, 1회 30분 이상 실시하는 것이 효과적이다.",
+    "topic": "가습하지 않은 유치원 교실, 독감 의심 환자가 가습한 교실의 2.3배(미국 1곳 조사, 인과는 미확인)",
+    "prev_topic": "겨울 실내 습도 40~60%, 환기는 하루 3번 30분 맞통풍",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "겨울 실내 관리 기준: 쾌적하고 건강한 습도는 40~60%, 환기는 맞통풍으로 하루 3회 이상·1회 30분 이상",
+        "source": "정책브리핑 「실내생활 늘어나는 겨울철, 공기질 관리 어떻게?」(자료제공 국립환경과학원), 2022.12.20",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148909591",
+        "quote": "사람이 가장 쾌적하게 느낄 수 있고 건강한 환경을 유지하기 위한 습도는 40~60%이다.\n맞통풍 방식으로 하루 3회 이상, 1회 30분 이상 실시하는 것이 효과적이다."
+      },
+      {
+        "type": "연구",
+        "point": "인체모형으로 기침을 재현한 모의 진료실 실험(미국). 60분 동안 모은 독감 바이러스의 감염력이 습도 23% 이하에서는 70.6~77.3% 유지, 43% 이상에서는 14.6~22.2%만 남음",
+        "source": "Noti JD 외(미국), 「High Humidity Leads to Loss of Infectious Influenza Virus from Simulated Coughs」, PLoS ONE, 2013.02.27",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3583861/",
+        "quote": "Total virus collected for 60 minutes retained 70.6-77.3% infectivity at relative humidity ≤23% but only 14.6-22.2% at relative humidity ≥43%."
+      },
+      {
+        "type": "연구",
+        "point": "미국 유치원 교실 비교에서 가습하지 않은 교실의 독감 의심 환자가 가습한 교실(상대습도 약 42~45%)의 2.3배. 다만 습도 때문인지는 확인되지 않음",
+        "source": "Reiman JM 외(미국), 「Humidity as a non-pharmaceutical intervention for influenza A」, PLoS ONE, 2018.09.25",
+        "link": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0204337",
+        "quote": "There were 2.3 times as many ILI cases in the control rooms compared to the humidified rooms, and whether there is a causal relationship, and its direction between the number of cases and levels of influenza virus in the rooms is not known."
+      },
+      {
+        "type": "기준",
+        "point": "습도 상한이 60%인 이유: 국립환경과학원 주택 조사에서 실내 습도 60% 이상인 집은 그 이하인 집보다 부유곰팡이가 2.7배, 부유세균이 1.3배 많음",
+        "source": "국립환경과학원 생활환경연구과, 정책브리핑 부처 브리핑 「가정집 70%가 총부유세균 유지기준 초과」, 2011.06.14",
+        "link": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=148713682",
+        "quote": "실내 습도가 60% 이상인 주택에 있어서는 그 이하인 주택보다 총부유세균의 평균 농도가 1.3배, 총부유곰팡이의 경우에는 2.7배가 높아서"
+      }
+    ],
     "verdict": "확정",
-    "note": "질병관리청 호흡기감염병 수칙은 '2시간마다 10분'으로 기준이 달라 함께 쓰지 말 것.",
+    "note": "질병관리청 호흡기감염병 수칙은 '2시간마다 10분'으로 기준이 달라 함께 쓰지 말 것. 기존 제목이 일반 수칙이라 연구 수치로 새 제목을 닮. 기침 실험은 인체모형을 쓴 모의 진료실 결과라 실제 독감 예방 효과로 쓰지 말 것. 유치원 연구는 1곳 소규모이고 연구비·저자에 가습기 제조사가 포함됐으며, 원문도 환자 수 차이의 인과는 알 수 없다고 밝힘. 습도가 60%를 넘으면 곰팡이가 늘므로 높을수록 좋다는 뜻이 아님. 기침 모의 실험은 1월 항목(2601b-flu-humidity)과 같은 연구이므로 두 항목을 이어서 내지 말 것.",
     "target": "가정, 사무실",
     "keywords": "실내 습도, 겨울 환기, 건조"
-  },
-  {
-    "id": "2602-purifier-cost",
-    "month": 2,
-    "month_reason": "미세먼지 계절 시작 전 공기청정기 점검",
-    "product": "air",
-    "topic": "공기청정기 24시간 돌려도 전기료는 월 1,000~2,000원",
-    "keypoint": "공기청정기 유지비: 소비전력 10~30W 수준이라 하루 24시간 운전해도 전기료가 월 1,000~2,000원 수준",
-    "evidence": "한방우(한국기계연구원), 정책브리핑 「미세먼지 제거 공기청정기 올바른 사용법은」, 2018.10.27",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148854835",
-    "quote": "공기청정기는 10~30 W 수준의 소비전력을 갖는 가전제품으로서 하루 24시간 운전해도 전기료가 월 1000~2000원 수준이므로",
-    "verdict": "확정",
-    "note": "2018년 기준 전기요금. 현재 요금으로 재확인 권장.",
-    "target": "가정, 소규모 사무실",
-    "keywords": "공기청정기 전기료, 24시간 가동",
-    "season_fit": false,
-    "season_note": "공기청정기 전기료는 계절과 무관한 제품 사용 정보."
   },
   {
     "id": "2602-school-infection",
     "month": 2,
     "month_reason": "새 학기 시작 직전",
     "product": "disinfect",
-    "topic": "수두 걸린 아이는 모든 물집에 딱지가 앉을 때까지 등원 자제",
-    "keypoint": "새 학기 감염병: 영·유아와 초등 저학년 발생률이 높고 4~6월·10월~이듬해 1월에 증가, 수두는 모든 피부 병변에 딱지가 생길 때까지(발진 후 최소 5일) 격리",
-    "evidence": "질병관리청, 정책브리핑 「봄철맞이에 주의해야 할 새학기 유행성 감염병」, 2024.02.29",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148926459",
-    "quote": "특히, 영·유아나 초등학교 저학년 어린이에서 발생률이 높으며 매년 4~6월과 10월~이듬해 1월 사이 발생이 증가합니다. / 수두 : 모든 피부 병변에 가피(딱지)가 생길 때까지(발진 발생 후 최소 5일간)",
+    "topic": "백신 맞고 걸린 수두도 옮는다, 병변이 50개 이상이면 미접종 환자만큼",
+    "prev_topic": "수두 걸린 아이는 모든 물집에 딱지가 앉을 때까지 등원 자제",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "새 학기 감염병: 영·유아와 초등 저학년 발생률이 높고 4~6월·10월~이듬해 1월에 증가, 수두는 모든 피부 병변에 딱지가 생길 때까지(발진 후 최소 5일) 격리",
+        "source": "질병관리청, 정책브리핑 「봄철맞이에 주의해야 할 새학기 유행성 감염병」, 2024.02.29",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148926459",
+        "quote": "특히, 영·유아나 초등학교 저학년 어린이에서 발생률이 높으며 매년 4~6월과 10월~이듬해 1월 사이 발생이 증가합니다.\n수두 : 모든 피부 병변에 가피(딱지)가 생길 때까지(발진 발생 후 최소 5일간)"
+      },
+      {
+        "type": "연구",
+        "point": "가구 접촉 연구: 백신을 맞고 걸린 수두도 물집 등 병변이 50개 이상이면 미접종 환자만큼 전염력이 있었고, 50개 미만이면 3분의 1 수준",
+        "source": "Slawson D(Seward 외 JAMA 2004 연구 해설), 「How Contagious Is Breakthrough Varicella?」, American Family Physician 70(11):2201-2202, 2004.12.01 (미국)",
+        "link": "https://www.aafp.org/afp/2004/1201/p2201a.html",
+        "quote": "However, vaccinated patients with 50 lesions or more were as contagious as unvaccinated patients, while those with fewer than 50 lesions were one third as contagious."
+      },
+      {
+        "type": "사례",
+        "point": "2010년 베이징 한 초등학교: 1회 접종률 98%인데도 87명 발생. 86명이 접종 후 감염, 83명은 경증",
+        "source": "Lu L 외, 「A varicella outbreak in a school with high one-dose vaccination coverage, Beijing, China」, Vaccine, 2012.07 (중국)",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/22687763/",
+        "quote": "A total of 87 cases occurred during the outbreak; most had breakthrough varicella (86/87, 99%) and mild disease (83/87, 95%)."
+      },
+      {
+        "type": "사례",
+        "point": "2023년 6월 경기도 초등학교 집단발생: 접촉자 89명 중 23명(25.8%) 발병. 연구진은 학원이 학년과 학교를 잇는 통로가 된다고 분석",
+        "source": "국내 연구진, 「Epidemiologic Investigation of a Varicella Outbreak in an Elementary School in Gyeonggi Province, Republic of Korea」, Children 12(7):949, 2025.07 (한국)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12293181",
+        "quote": "Varicella developed in 23 of 89 contacts (25.8%)\nPoorly regulated extracurricular facilities, such as private academies, act as bridging hubs that amplify spread across grades and even between schools."
+      }
+    ],
     "verdict": "확정",
+    "note": "기존 제목은 수칙이라 접종 후 감염의 전염력 사실로 바꿈. 딱지 기준(발진 후 최소 5일)은 접종 여부와 관계없이 본문에 함께 안내. 백신을 맞으면 대체로 가볍게 앓으므로 백신이 소용없다는 뜻으로 쓰지 말 것. 경기도 사례 23명 중 검사 확진은 2명, 나머지는 의심환자. 전염력 연구는 미국 가구 내 접촉 기준.",
     "target": "어린이집·유치원·초등학교",
     "keywords": "새 학기 감염병, 수두, 등원 기준"
-  },
-  {
-    "id": "2602-roach-hide",
-    "month": 2,
-    "month_reason": "봄 이사·개업 전 해충 점검",
-    "product": "pest",
-    "topic": "바퀴벌레는 배관·하수구·싱크대 틈으로 들어온다",
-    "keypoint": "바퀴 은신: 얇고 유연한 몸으로 작은 틈새에 숨어 발견이 어렵고, 식중독·콜레라·장티푸스 등 감염성 질병을 일으킬 수 있음",
-    "evidence": "서울특별시 감염병관리과 「[바퀴벌레 편] 더욱 안전하고 청결한 시설만들기」(수정일 2026.07.23)",
-    "link": "https://news.seoul.go.kr/welfare/archives/567139",
-    "quote": "은폐성 : 바퀴벌레는 얇고 유연한 몸으로 작은 틈새에 쉽게 숨어 은신하며, 발견하기 어렵습니다. / 식중독, 콜레라, 장티푸스 등 감염성 질병을 유발합니다.",
-    "verdict": "확정",
-    "note": "'배관·하수구·싱크대' 침입 경로는 검색 요약에서 확인, 원문 문장 재확인 필요.",
-    "target": "음식점·급식소·신규 개업 매장",
-    "keywords": "바퀴벌레 침입 경로, 해충방제",
-    "season_fit": false,
-    "season_note": "바퀴 은신·질병 정보는 연중 정보. '봄 이사·개업'은 원문 근거가 없는 연결."
   },
   {
     "id": "2602-bedbug-dryer",
     "month": 2,
     "month_reason": "설 연휴 귀성·여행 후 짐 정리",
     "product": "bedbug",
-    "topic": "빈대 의심 옷·침구는 50~60℃ 건조기에 30분 이상",
-    "keypoint": "빈대 열처리: 오염 직물은 50~60℃ 건조기에 약 30분 이상, 빈대는 2~3곳을 연달아 물어 일렬·원형 자국을 남김",
-    "evidence": "질병관리청, 정책브리핑 「침대 속 흡혈귀 빈대, 바로 알고 미리 예방하세요!」, 2023.11.06",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148922221",
-    "quote": "오염 직물은 50~60℃ 건조기에 약 30분 이상 처리 / 2~3곳을 연달아 물어 일렬이나 원형으로 자국이 생김",
+    "topic": "빈대 알은 45℃에서 7시간을 버텼다, 건조기는 50~60℃로 30분 이상",
+    "prev_topic": "빈대 의심 옷·침구는 50~60℃ 건조기에 30분 이상",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "빈대 열처리: 오염 직물은 50~60℃ 건조기에 약 30분 이상, 빈대는 2~3곳을 연달아 물어 일렬·원형 자국을 남김",
+        "source": "질병관리청, 정책브리핑 「침대 속 흡혈귀 빈대, 바로 알고 미리 예방하세요!」, 2023.11.06",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148922221",
+        "quote": "오염 직물은 50~60℃ 건조기에 약 30분 이상 처리\n2~3곳을 연달아 물어 일렬이나 원형으로 자국이 생김"
+      },
+      {
+        "type": "연구",
+        "point": "빈대 99%가 죽는 온도는 성충 48.3℃, 알 54.8℃. 45℃에서는 알이 7시간을 버팀",
+        "source": "Kells·Goblirsch(미국), Insects 2(3):412, 2011",
+        "link": "https://www.mdpi.com/2075-4450/2/3/412",
+        "quote": "The lethal temperature (LTemp99) for adults was 48.3 °C, while LTemp99 for eggs was 54.8 °C.\nAdult bed bugs exposed to 45 °C had a LTime99 of 94.8 min, while eggs survived 7 h at 45 °C and only 71.5 min at 48 °C."
+      },
+      {
+        "type": "연구",
+        "point": "성충은 39℃에 240분 두어도 죽지 않았고, 41℃에서 49℃로 오를수록 전부 죽는 데 걸리는 시간이 짧아짐",
+        "source": "Pereira 외(미국), Journal of Economic Entomology, 2009.06",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/19610436/",
+        "quote": "Exposure of bed bug adults to 39 degrees C for 240 min caused no mortality; however, as temperatures increased from 41 to 49 degrees C, exposure times that caused 100% mortality decreased."
+      }
+    ],
     "verdict": "확정",
+    "note": "연구 온도는 빈대가 직접 노출된 온도. 건조기 설정 온도와 옷감 속 온도는 다를 수 있음.",
     "target": "숙박업소, 귀성·여행객 가정",
     "keywords": "빈대, 건조기, 명절 여행"
   },
@@ -139,14 +256,43 @@
     "id": "2602-pm-asthma",
     "month": 2,
     "month_reason": "늦겨울~봄 고농도 미세먼지 시작",
-    "product": "air",
-    "topic": "미세먼지 10㎍/㎥ 늘 때마다 천식 환자 입원 18% 증가",
-    "keypoint": "미세먼지와 천식: 천식 환자에서 미세먼지 농도가 10㎍/㎥ 증가할 때마다 병원 입원율이 18%씩 증가",
-    "evidence": "질병관리청 국가건강정보포털 「황사와 미세먼지」(등록 2020.07.22, 업데이트 2026.05.12)",
-    "link": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5482",
-    "quote": "천식 환자에게서 미세먼지 농도가 10 ㎍/m3 증가할 때마다 병원 입원률이 18%씩 증가했습니다.",
+    "product": "pantheon",
+    "product_reason": "초미세먼지와 천식 주제라 공기청정기 제품에 직접 연결",
+    "topic": "초미세먼지 10㎍/㎥ 늘 때 천식 응급실·입원 위험 약 2% 증가(연구 87편 종합)",
+    "prev_topic": "미세먼지 10㎍/㎥ 늘 때마다 천식 환자 입원 18% 증가",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "미세먼지와 천식: 천식 환자에서 미세먼지 농도가 10㎍/㎥ 증가할 때마다 병원 입원율이 18%씩 증가",
+        "source": "질병관리청 국가건강정보포털 「황사와 미세먼지」(등록 2020.07.22, 업데이트 2026.05.12)",
+        "link": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5482",
+        "quote": "천식 환자에게서 미세먼지 농도가 10 ㎍/m3 증가할 때마다 병원 입원률이 18%씩 증가했습니다.",
+        "check": "원 연구 출처가 페이지에 없고, 메타분석 값보다 훨씬 큼"
+      },
+      {
+        "type": "연구",
+        "point": "연구 87편 메타분석. 10㎍/㎥ 증가 기준 천식 응급실 방문·입원 상대위험은 PM10 1.010, PM2.5 1.023. 노출 2일 이후의 관련성이 더 뚜렷함",
+        "source": "Zheng XY 외, 「Association between Air Pollutants and Asthma Emergency Room Visits and Hospital Admissions in Time Series Studies」, PLoS ONE, 2015.09.18",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4575194/",
+        "quote": "PM10: RR(95%CI), 1.010 (1.008, 1.013); I2 = 69.1%, PAF (95%CI): 1.1 (0.8, 1.3); PM2.5: RR(95%CI), 1.023 (1.015, 1.031)"
+      },
+      {
+        "type": "연구",
+        "point": "2008~2012년 서울에서 천식 악화로 응급실을 찾은 28,824건 분석. PM10 등 대기오염물질은 영아부터 노인까지 모든 연령에서 단기 영향이 유의(일산화탄소·이산화황은 영아 제외)",
+        "source": "Lee SW 외(한국), 「Short-term effects of multiple outdoor environmental factors on risk of asthma exacerbations」, Journal of Allergy and Clinical Immunology, 2019.09.16",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/31536730/",
+        "quote": "there were 28,824 AE events requiring admission to an emergency department during the study period.\nOutdoor air pollutants (particulate matter of ≤10 μm in diameter, nitrogen dioxide, ozone, carbon monoxide, and sulfur dioxide) had significant short-term effects in all age groups"
+      },
+      {
+        "type": "연구",
+        "point": "2007~2013년 건강보험심사평가원 자료 분석에서 천식·COPD 환자의 의료 이용은 미세먼지와 오존이 높을수록, 기온과 습도가 낮을수록 늘었고 65세 이상이 오염물질에 가장 민감",
+        "source": "Jo EJ 외(한국), 「Patterns of medical care utilization according to environmental factors in asthma and COPD patients」, Korean Journal of Internal Medicine, 2021.02.10",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/33561336/",
+        "quote": "Medical care use increased with the concentrations of particulate matter and ozone. Among age groups, sensitivity to pollutants was greatest in patients aged ≥ 65 years."
+      }
+    ],
     "verdict": "확정",
-    "note": "원 연구 출처는 페이지에 없음.",
+    "note": "기존 18%는 질병관리청 페이지에 있는 문장이나 원 연구 출처가 없고, 연구 87편을 모은 메타분석(PM10 1.0%, PM2.5 2.3%)보다 훨씬 큼. 18%를 대표 수치로 쓰지 않는 편이 안전해 제목을 바꿈. 18%를 쓰려면 질병관리청에 원 출처 확인 필요. 원문에서 \"미세먼지\"가 PM10인지 PM2.5인지도 불분명. 모두 단기 노출과의 관련성으로 인과 표현 주의. 메타분석에서는 따뜻한 계절의 관련성이 더 커서 \"겨울에 더 위험\"으로 쓰지 말 것. 연관 증가율은 작지만 환자 수가 많아 전체 부담은 큼.",
     "target": "가정(천식·알레르기 환자), 어린이집",
     "keywords": "미세먼지, 천식, 실내 공기"
   }

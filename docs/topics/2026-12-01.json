@@ -3,13 +3,42 @@
     "id": "2612-flu-early",
     "month": 12,
     "month_reason": "올 절기 독감이 9월부터 유행주의보 상태, 12월은 연말 모임·실내 활동이 많은 시기",
-    "product": "disinfect",
-    "topic": "올겨울 독감, 9월부터 이미 유행 기준을 두 배 가까이 넘었다",
-    "keypoint": "예년보다 이른 독감 유행: 36주차(8.30~9.5) 의사환자 분율이 외래환자 1,000명당 25.3명으로 이번 절기 유행기준(12.9명)을 넘었고 전년 동기(6.6명)보다 높음",
-    "evidence": "질병관리청 보도자료 「2026-2027절기 인플루엔자 유행주의보 발령」, 2026.09.11",
-    "link": "https://www.kdca.go.kr/bbs/kdca/41/312593/artclView.do",
-    "quote": "’26년 36주차(8.30~9.5) 인플루엔자 의사환자 분율은 외래환자 1,000명당 25.3명으로, 이번 절기 유행기준(12.9명)을 초과했고, 전년 동기간(6.6명) 대비 높은 수준으로 빠르게 증가하고 있다.",
+    "product": "virus",
+    "product_reason": "독감 유행 주제라 바이러스 관리 서비스로 연결",
+    "topic": "9월에 시작된 올겨울 독감, 11월 셋째 주 유행기준의 3배를 넘었다",
+    "prev_topic": "올겨울 독감, 9월부터 이미 유행 기준을 두 배 가까이 넘었다",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "예년보다 이른 독감 유행: 36주차(8.30~9.5) 의사환자 분율이 외래환자 1,000명당 25.3명으로 이번 절기 유행기준(12.9명)을 넘었고 전년 동기(6.6명)보다 높음",
+        "source": "질병관리청 보도자료 「2026-2027절기 인플루엔자 유행주의보 발령」, 2026.09.11",
+        "link": "https://www.kdca.go.kr/bbs/kdca/41/312593/artclView.do",
+        "quote": "’26년 36주차(8.30~9.5) 인플루엔자 의사환자 분율은 외래환자 1,000명당 25.3명으로, 이번 절기 유행기준(12.9명)을 초과했고, 전년 동기간(6.6명) 대비 높은 수준으로 빠르게 증가하고 있다."
+      },
+      {
+        "type": "현황",
+        "point": "10월에 주춤했던 독감이 다시 증가: 42주 17.7명까지 내려갔다가 43주 19.2명, 44주(10.25~10.31) 22.8명",
+        "source": "질병관리청 보도참고자료 「인플루엔자 발생 다시 증가! 어린이‧어르신 예방접종 서두르고, 의심증상 시 신속한 진료 당부」, 2026.11.06",
+        "link": "https://www.kdca.go.kr/bbs/kdca/42/313376/artclView.do",
+        "quote": "(최근 4주 ILI 분율) 41주 21.6명 → 42주 17.7명 → 43주 19.2명 → 44주 22.8명"
+      },
+      {
+        "type": "현황",
+        "point": "46주차(11.8~11.14) 병원급 표본감시 223곳의 독감 입원환자 926명, 전년 동기(490명)의 약 2배. 이 중 65세 이상이 65.4%(606명)",
+        "source": "질병관리청 보도참고자료 「인플루엔자 입원·중증환자 급증! 신속한 예방접종 및 예방수칙 준수 당부」, 2026.11.20",
+        "link": "https://www.kdca.go.kr/bbs/kdca/42/313513/artclView.do",
+        "quote": "병원급 표본감시 의료기관(223개소)의 입원환자 수는 ’26년 46주차 기준 926명으로, 전주(639명) 대비 약 1.5배 증가하였으며, 전년 동기간(’25년 46주 490명) 대비 약 2배 가량 높은 발생을 보이고 있다."
+      },
+      {
+        "type": "현황",
+        "point": "47주차(11.15~11.21) 의사환자 분율 41.1명으로 이번 절기 유행기준(12.9명)의 약 3.2배. 입원환자는 970명",
+        "source": "질병관리청 「2026년 감염병 표본감시 주간소식지 47주차」, 2026.11.25 (2026.11.27 수정)",
+        "link": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsSn=1010&q_bbsDocNo=20261125170119381&q_clsfNo=2",
+        "quote": "(44주) 22.8명 → (45주) 28.9명 → (46주) 37.0명 → (47주) 41.1명\n병원급 의료기관의 입원환자 수는 970명으로, 최근 4주 연속 증가"
+      }
+    ],
     "verdict": "확정",
+    "note": "2026.12.02 기준 공개된 최신 주차는 47주차. 48주차 소식지가 나오면 교체. 유행은 빨랐지만 외래 분율은 지난 절기 47주차(70.9명, 그 절기 정점)보다 낮아 \"역대 최대\"로 쓰지 말 것. 반면 입원은 지난 절기보다 많음. 표본감시 의원 수도 300곳에서 800곳으로 바뀜. 표본감시 수치라 전국 환자 수가 아니며, 잠정치라 이후 자료에서 바뀜(46주 입원 926명→930명).",
     "target": "학교·학원, 사무실, 다중이용시설 관리자",
     "keywords": "독감, 인플루엔자 유행주의보, 겨울 감염병, 살균소독"
   },
@@ -17,14 +46,42 @@
     "id": "2612-flu-surface",
     "month": 12,
     "month_reason": "독감 유행 정점기, 손이 닿는 공용 표면 관리 관심",
-    "product": "disinfect",
-    "topic": "독감 바이러스는 스테인리스·플라스틱 표면에서 하루 이틀 버틴다",
-    "keypoint": "손잡이 위의 독감 바이러스: 인플루엔자 A·B는 스테인리스·플라스틱 같은 단단한 표면에서 24~48시간 생존, 천·종이에서는 8~12시간 미만 (미국 미네소타대, 1982)",
-    "evidence": "Bean 외, Survival of influenza viruses on environmental surfaces, Journal of Infectious Diseases 146:47-51, 1982 (미국)",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/6282993/",
-    "quote": "",
-    "verdict": "확인 필요",
-    "note": "PubMed 원문 페이지가 자동 열람 차단됨. 초록 원문 직접 확인 후 원문 문장 기입 필요. 리뷰 논문 중 48~72시간으로 인용한 곳도 있어 수치 대조 필요.",
+    "product": "clean_tissue",
+    "product_reason": "손이 닿는 물건 표면을 닦는 제품으로 연결",
+    "topic": "실험실에서 독감 바이러스는 스테인리스·플라스틱 표면에서 하루 이틀, 손 위에서는 5분 버텼다",
+    "prev_topic": "독감 바이러스는 스테인리스·플라스틱 표면에서 하루 이틀 버틴다",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "실험실 연구(1982): 인플루엔자 A·B는 스테인리스·플라스틱 같은 단단한 표면에서 24~48시간, 천·종이·휴지에서는 8~12시간 미만 생존. 스테인리스에서 손으로는 24시간까지 옮겨졌고 손 위에서는 최대 5분 생존",
+        "source": "Bean B 외, 「Survival of influenza viruses on environmental surfaces」, Journal of Infectious Diseases 146:47-51, 1982.07 (미국)",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/6282993/",
+        "quote": "Both influenza A and B viruses survived for 24-48 hr on hard, nonporous surfaces such as stainless steel and plastic but survived for less than 8-12 hr on cloth, paper, and tissues.\nMeasurable quantities of influenza A virus were transferred from stainless steel surfaces to hands for 24 hr and from tissues to hands for up to 15 min."
+      },
+      {
+        "type": "연구",
+        "point": "어린이집과 가정의 물건 표면을 PCR로 조사: A형 독감이 어린이집에서 가을 23%, 봄 53%, 가정에서 3월 59% 검출됐고 여름 가정에서는 검출되지 않음",
+        "source": "Boone S, 「The Transmission, Detection and Occurrence of Viruses on Indoor Environmental Fomites」, 애리조나대 박사논문, 2005 (미국)",
+        "link": "https://repository.arizona.edu/handle/10150/194991",
+        "quote": "Influenza A was isolated on 23% of fall day care fomites and 53% of spring day care fomites.\nInfluenza was isolated on 59% of home fomites sampled during March, and no influenza was detected on home fomites sampled during the summer."
+      },
+      {
+        "type": "연구",
+        "point": "2019.11~2020.3 시애틀 초등학교 3곳의 손이 많이 닿는 표면 조사: 하루 두 번 집중 검사한 주에 같은 표면에서 두 번 넘게 연속 검출된 바이러스는 없었음",
+        "source": "Murray AF 외, 「School-Based Surveillance of Respiratory Pathogens on “High-Touch” Surfaces」, Frontiers in Pediatrics 9, 2021.06.22 (미국)",
+        "link": "https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2021.686386/full",
+        "quote": "During the week of twice daily intensive sampling, no virus was persistently detected on a surface for more than two consecutive samples."
+      },
+      {
+        "type": "연구",
+        "point": "미국 유아원 교실의 공기와 아이들이 만진 물건에서 모은 시료 650개 중 112개(17%)가 A형 독감 바이러스 PCR 양성",
+        "source": "Reiman JM 외, 「Humidity as a non-pharmaceutical intervention for influenza A」, PLoS ONE 13(9):e0204337, 2018.09.25 (미국)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6155525",
+        "quote": "A total of 650 samples were collected (320 in control rooms, 330 in humidified rooms) of which 112 (17%) were positive for influenza A virus by RT-PCR"
+      }
+    ],
+    "verdict": "확정",
+    "note": "기존 근거는 초록 원문으로 확인 완료(24~48시간 맞음). 실험실에서 배양한 바이러스를 바른 조건이며, 논문도 표면을 통한 전파는 오염이 심할 때 가능할 수 있다는 수준(배출량이 많은 환자의 경우 스테인리스 2~8시간, 휴지 몇 분)으로 결론. 48~72시간으로 인용한 2차 자료는 이 초록과 맞지 않음. 현장 조사들은 유전자 검출이라 감염력과 다르고, 실제 학교 표면에서는 검출이 오래 이어지지 않음. 시애틀 조사 전체 검출의 대부분은 리노·아데노바이러스.",
     "target": "오피스·상가 관리자, 학원·어린이집",
     "keywords": "독감, 표면 생존, 문손잡이, 교차오염"
   },
@@ -33,13 +90,48 @@
     "month": 12,
     "month_reason": "굴 제철(겨울) + 노로바이러스 11~4월 유행",
     "product": "food",
-    "topic": "‘가열조리용’ 굴은 중심 85℃에서 1분 이상",
-    "keypoint": "익히지 않은 어패류가 주원인: 식품으로 인한 노로바이러스 감염의 주요 원인은 익히지 않은 어패류이며, 가열조리용 표시 굴은 중심 온도 85℃·1분 이상 가열해야 함",
-    "evidence": "식품의약품안전처, 정책브리핑 「어패류 85도 1분 이상 익혀 먹어야…겨울철 노로바이러스 주의」, 2024.02.02",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148925536",
-    "quote": "식품으로 인한 노로바이러스 감염의 주요 원인은 익히지 않은 어패류다. / 굴 제품 포장에 가열조리용, 익혀 먹는 등의 표시가 있으면 반드시 중심 온도 85℃, 1분 이상 가열해 섭취해야 한다.",
+    "topic": "굴 속 노로바이러스, 9일 정화해도 유의하게 줄지 않았다…‘가열조리용’은 85℃ 1분",
+    "prev_topic": "‘가열조리용’ 굴은 중심 85℃에서 1분 이상",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "익히지 않은 어패류가 주원인: 식품으로 인한 노로바이러스 감염의 주요 원인은 익히지 않은 어패류이며, 가열조리용 표시 굴은 중심 온도 85℃·1분 이상 가열해야 함",
+        "source": "식품의약품안전처, 정책브리핑 「어패류 85도 1분 이상 익혀 먹어야…겨울철 노로바이러스 주의」, 2024.02.02",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148925536",
+        "quote": "식품으로 인한 노로바이러스 감염의 주요 원인은 익히지 않은 어패류다.\n굴 제품 포장에 가열조리용, 익혀 먹는 등의 표시가 있으면 반드시 중심 온도 85℃, 1분 이상 가열해 섭취해야 한다."
+      },
+      {
+        "type": "연구",
+        "point": "자연 오염된 굴을 허가 정화시설에서 9일까지 정화했지만 유의한 감소가 없었고, 9일 뒤에도 시료의 70%에서 노로바이러스 농도가 높게 남음.",
+        "source": "「Norovirus Persistence in Oysters to Prolonged Commercial Purification」, Pathogens 10(8):944, 2021.07 (이탈리아)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8401112",
+        "quote": "Indeed, NoV concentration remained high in 70% of samples even after 9 days of depuration"
+      },
+      {
+        "type": "현황",
+        "point": "2026년 10월 보도에 따르면 경남 바다의 노로바이러스 검출률은 45.5%. 국내 검사를 통과한 냉동굴이 미국에서 노로 검출로 6차례 폐기 또는 리콜됨.",
+        "source": "KNN, 「국내 검사 통과 냉동굴...잇단 폐기·리콜」, 2026.10.12",
+        "link": "https://news.knn.co.kr/news/article/193092",
+        "quote": "경남 바다에서 노로바이러스 검출률은 45.5%",
+        "check": "조사 기간과 표본이 기사에 없음"
+      },
+      {
+        "type": "사례",
+        "point": "2026년 1~2월 미국 워싱턴주에서 캐나다산 생굴을 먹은 5개 모임 11명이 노로 유사 증상을 보고해 판매·섭취 중단 권고가 내려짐.",
+        "source": "미국 워싱턴주 보건부, 「2026 Norovirus Outbreak Linked to Oysters Harvested in British Columbia」, 2026.02.13 (미국)",
+        "link": "https://doh.wa.gov/node/40262",
+        "quote": "Eleven people from 5 separate meal parties reported norovirus-like symptoms after consuming raw oysters from British Columbia, Canada"
+      },
+      {
+        "type": "연구",
+        "point": "미국에서 2010~2020년 굴 관련 노로 집단발생의 약 8%는 찌거나 튀기거나 구운 ‘익힌 굴’과 관련.",
+        "source": "미국 플로리다대 식품영양학과, 「Are Cooked Oysters Really Safe?」(미국 NORS 통계 인용), 2024.05.13 (미국)",
+        "link": "https://blogs.ifas.ufl.edu/fshndept/2024/05/13/are-cooked-oysters-really-safe-examining-thermal-inactivation-of-human-norovirus-in-oyster-tissues/",
+        "quote": "approximately 8% of oyster-associated norovirus outbreaks can be attributed to cooked oysters (i.e., steamed, fried, baked)"
+      }
+    ],
     "verdict": "확정",
-    "note": "2024년 자료. 2026년 12월 식약처 최신 발표가 나오면 교체 권장.",
+    "note": "기존 근거는 2024년 자료로 식약처 2026년 12월 발표가 나오면 교체 권장. 같은 기사에 최근 3개월 생굴 등 섭취 후 장염 피해신고 385건(최근 3년 같은 기간 평균 155건의 2.5배)도 있음(2024년 2월 기준). 정화 연구는 이탈리아 정화시설의 유전자 농도(RT-qPCR) 측정이며 감염력 측정이 아님. 4일째 평균 68% 감소했으나 통계적으로 유의하지 않음. 경남 45.5%는 보도 화면 수치로 조사 기간·표본이 기사에 없어 국회·기관 원자료 확인 후 사용 권장. 익힌 굴 8%는 미국 통계이며 가열 정도는 구분되지 않음.",
     "target": "외식업장 사업주·주방 책임자, 단체급식소",
     "keywords": "노로바이러스, 굴, 겨울 식중독, 중심온도 85℃"
   },
@@ -48,13 +140,40 @@
     "month": 12,
     "month_reason": "추위를 피해 쥐가 건물 안으로 들어오는 시기",
     "product": "pest",
-    "topic": "쥐는 동전만 한 틈으로도 들어온다",
-    "keypoint": "작은 틈도 출입구: 생쥐는 니켈(5센트) 동전 크기 구멍, 시궁쥐는 쿼터(25센트) 동전 절반 크기 구멍으로도 들어올 수 있음 (미국 CDC)",
-    "evidence": "미국 CDC 「Got Mice? Seal, Trap, and Clean Up to Control Rodents」 (2012 보관본)",
-    "link": "https://webarchive.library.unt.edu/web/20121017021415/http://www.cdc.gov/Features/Rodents",
-    "quote": "",
-    "verdict": "확인 필요",
-    "note": "보관본 페이지 본문이 열리지 않음. CDC 현행 쥐 관리 페이지(cdc.gov/rodents)에서 원문 문장 확인 필요.",
+    "topic": "생쥐가 통과한 가장 작은 구멍은 지름 13mm",
+    "prev_topic": "쥐는 동전만 한 틈으로도 들어온다",
+    "evidence": [
+      {
+        "type": "연구",
+        "point": "미국 농무부 연구진 실험에서 통과한 구멍의 최소 지름은 생쥐 13mm, 폴리네시아쥐 30mm, 지붕쥐 35mm, 시궁쥐 40mm",
+        "source": "Pitt 외(미국 농무부 국립야생동물연구센터), International Journal of Pest Management 57(3), 2011.09",
+        "link": "https://digitalcommons.unl.edu/icwdm_usdanwrc/1341",
+        "quote": "The minimum diameter holes through which these species could pass were 40 mm (Norway Rats), 35 mm (Roof Rats), 30 mm (Polynesian Rats), and 13 mm (House Mice)."
+      },
+      {
+        "type": "기준",
+        "point": "미국 에너지부 산하 연구소의 건물 지침은 생쥐 1/4인치(약 0.6cm), 쥐(rat) 1/2인치(약 1.3cm) 틈이면 들어올 수 있다고 봄",
+        "source": "미국 퍼시픽노스웨스트국립연구소(PNNL), Building America Solution Center 「Reduce Pest Intrusion」",
+        "link": "https://basc.pnnl.gov/resource-guides/reduce-pest-intrusion",
+        "quote": "Mice can get through openings as small as ¼ inch. Rats can get through openings as small as ½ inch."
+      },
+      {
+        "type": "기준",
+        "point": "고무·비닐 문풍지는 쥐가 금방 갉아 뚫을 수 있음",
+        "source": "미국 네브래스카대학교 링컨캠퍼스 익스텐션, 「Rodent-Proof Construction — Structural」(G1530)",
+        "link": "https://extensionpubs.unl.edu/publication/g1530/2003/html/view",
+        "quote": "Rats and mice can quickly gnaw through rubber or vinyl weather stops."
+      },
+      {
+        "type": "현황",
+        "point": "서울 시내 쥐 출몰·목격 민원은 2021년 1,043건에서 2024년 2,181건으로 증가",
+        "source": "서울신문(김위상 의원실 자료 인용), 2025.11.29",
+        "link": "https://m.seoul.co.kr/news/2025/11/28/20251128500248",
+        "quote": "2021년 1043건이었던 관련 민원은 지난해 2181건으로 증가했습니다."
+      }
+    ],
+    "verdict": "확정",
+    "note": "기존 CDC 근거(니켈·쿼터 동전)는 제외함. CDC 현행 페이지(cdc.gov)는 접근 거부(Access Denied), 2012 보관본은 본문이 비어 있어 원문을 확인하지 못했음. 동전 비유를 쓰려면 사람이 CDC 페이지를 직접 열어 확인할 것. 실험값(13mm)은 미끼상자 설계용 시험의 값이고, 건물 차단 기준(0.6cm)은 더 작으므로 13mm 이하를 안전하다고 쓰지 말 것.",
     "target": "음식점·식품 창고, 주택·빌딩 관리자",
     "keywords": "쥐, 겨울 쥐, 틈 막기, 쥐 방제"
   },
@@ -62,14 +181,35 @@
     "id": "2612-roach-asthma",
     "month": 12,
     "month_reason": "창문을 닫고 난방하는 겨울, 실내 알레르겐 노출 증가",
-    "product": "pest",
-    "topic": "바퀴벌레는 아이 천식을 악화시키는 실내 알레르겐",
-    "keypoint": "바퀴 알레르기 + 높은 노출 = 입원 3.3배: 미국 8개 도시 천식 어린이 476명 조사에서 바퀴 알레르기가 있고 바퀴 알레르겐에 많이 노출된 아이의 천식 입원이 비교군보다 3.3배 많았음 (미국 NIAID 지원 연구, 1997)",
-    "evidence": "미국 국립알레르기감염병연구소(NIAID) 보도자료, 1997.05 / Rosenstreich 외, New England Journal of Medicine, 1997 (미국)",
-    "link": "https://www.eurekalert.org/news-releases/553326",
-    "quote": "",
-    "verdict": "확인 필요",
-    "note": "NIAID 보도자료 원문 링크가 404. NEJM 1997;336:1356-63 초록에서 3.3배·476명 문장 직접 확인 필요.",
+    "product": "oneroom",
+    "product_reason": "바퀴벌레 관리 주제라 가정용 해충케어로 연결(원룸 대상)",
+    "topic": "바퀴 알레르기에 높은 노출이 겹친 천식 어린이, 입원이 약 3배 많았다",
+    "prev_topic": "바퀴벌레는 아이 천식을 악화시키는 실내 알레르겐",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "미국 8개 도심 지역 천식 어린이(4~9세) 476명 조사에서 바퀴 알레르기가 있고 침실의 바퀴 알레르겐 농도도 높았던 아이는 입원이 연 0.37회, 나머지 아이는 0.11회(약 3.4배)",
+        "source": "Rosenstreich 외(미국), New England Journal of Medicine 336:1356-63, 1997.05",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/9134876/",
+        "quote": "children who were both allergic to cockroach allergen and exposed to high levels of this allergen had 0.37 hospitalization a year, as compared with 0.11 for the other children (P=0.001)"
+      },
+      {
+        "type": "연구",
+        "point": "미국 뉴올리언스 천식 어린이 102명 무작위시험에서 살충 먹이제를 둔 집은 바퀴가 12개월간 줄어든 상태로 유지됐고 천식 지표 개선과 연관",
+        "source": "Rabito 외(미국), Journal of Allergy and Clinical Immunology, 2017.08",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/28108117/",
+        "quote": "resulted in sustained cockroach elimination over 12 months and was associated with improved asthma outcomes."
+      },
+      {
+        "type": "연구",
+        "point": "국내 주택 조사에서 174가구 중 62%에서 바퀴가 발견됨. 서울에서는 독일바퀴가 36.2%로 가장 많았음",
+        "source": "Sohn·Kim(한국), Allergy, Asthma & Immunology Research 4(5), 2012",
+        "link": "https://synapse.koreamed.org/articles/1052279",
+        "quote": "In a study of Korean homes, cockroaches were found in 62% of 174 homes."
+      }
+    ],
+    "verdict": "확정",
+    "note": "NIAID 보도자료 링크는 열리지 않아 NEJM 초록(PubMed)으로 교체. 초록에는 \"3.3배\"라는 표현이 없고 0.37 대 0.11(계산값 약 3.4배)만 있음. 관찰연구이며 미국 도심 지역 자료라 국내에 그대로 적용하지 말 것. 먹이제 시험 결과를 특정 제품·서비스 효능으로 쓰지 말 것. 국내 62%는 종설이 인용한 이전 조사로 조사 시점은 확인하지 못함.",
     "target": "어린이집·유치원, 공동주택 관리자",
     "keywords": "바퀴벌레, 천식, 알레르겐, 해충방제"
   },
@@ -79,12 +219,38 @@
     "month_reason": "연말연시 여행·숙박 증가",
     "product": "bedbug",
     "topic": "빈대에 살충 연막을 피우면 오히려 퍼질 수 있다",
-    "keypoint": "연막·훈증의 역효과: 가열 연막이나 훈증을 쓰면 숨어 있던 빈대가 다른 곳으로 이동할 수 있어 주의가 필요하고, 방제 후 7~14일 뒤 서식처 주변을 다시 확인해야 함",
-    "evidence": "질병관리청 보도자료(서울시 복지 누리집 게재) 「불편한 빈대 출현! 이렇게 대응하세요」, 2023.10.31 추정(누리집 수정 2026.04.08)",
-    "link": "https://news.seoul.go.kr/welfare/archives/557409",
-    "quote": "가열 연막 또는 훈증 이용 시, 숨어 있던 빈대가 다른 곳으로 이동할 수 있기에 주의 필요 / 7~14일 후에 서식처 주변을 재확인해야 함",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "연막·훈증의 역효과: 가열 연막이나 훈증을 쓰면 숨어 있던 빈대가 다른 곳으로 이동할 수 있어 주의가 필요하고, 방제 후 7~14일 뒤 서식처 주변을 다시 확인해야 함",
+        "source": "질병관리청 보도자료(서울시 복지 누리집 게재) 「불편한 빈대 출현! 이렇게 대응하세요」, 2023.10.31 추정(누리집 수정 2026.04.08)",
+        "link": "https://news.seoul.go.kr/welfare/archives/557409",
+        "quote": "가열 연막 또는 훈증 이용 시, 숨어 있던 빈대가 다른 곳으로 이동할 수 있기에 주의 필요\n7~14일 후에 서식처 주변을 재확인해야 함"
+      },
+      {
+        "type": "연구",
+        "point": "시판 연막형 살충제 3종에 2시간 직접 노출해도 현장에서 채집한 빈대는 거의 영향을 받지 않음. 약제에 약한 실험실 빈대도 얇은 천 아래 숨으면 영향이 없었음",
+        "source": "Jones·Bryant(미국 오하이오주립대), Journal of Economic Entomology 105(3), 2012.06",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/22812136/",
+        "quote": "Field-collected bed bugs (Cimex lectularius L.) showed little, if any, adverse effects after 2-h direct exposure to the aerosolized pyrethroid(s) from three over-the-counter total-release foggers"
+      },
+      {
+        "type": "연구",
+        "point": "국내 5개 지역 빈대 시료 31개 중 24개(77.4%)가 열대빈대였고, 열대빈대 시료는 모두 살충제 저항성 관련 변이를 3개 이상 보유",
+        "source": "한국 연구진, Parasites, Hosts and Diseases, 2024.05",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11150921/",
+        "quote": "Twenty-four regional samples (77.4%) were identified as the tropical bed bug, Cimex hemipterus\nThe C. hemipterus regional samples carried at least three mutations associated with knockdown resistance (kdr), including 2 super-kdr mutations."
+      },
+      {
+        "type": "연구",
+        "point": "2009~2019년 국내 미군시설과 목포에서 채집한 빈대에서 피레스로이드 감수성 유전자형이 하나도 나오지 않음",
+        "source": "Cho 외(서울대 등·한국), Korean Journal of Parasitology 58(1), 2020",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7066440/",
+        "quote": "No susceptible allele was observed in any of the bed bugs examined"
+      }
+    ],
     "verdict": "확정",
-    "note": "원 보도자료 연도는 페이지에 표기 없음(첨부파일 경로상 2023년).",
+    "note": "원 보도자료 연도는 페이지에 표기 없음(첨부파일 경로상 2023년). 미국 실험은 일반빈대와 미국 시판 연막제 대상이며 \"퍼진다\"가 아니라 \"효과가 거의 없다\"는 결과. 이동 가능성은 질병관리청 안내 근거로만 쓸 것. 논문 속 제품명은 쓰지 말 것.",
     "target": "숙박업소·고시원·찜질방 운영자",
     "keywords": "빈대, 연말 여행, 숙박시설 위생, 빈대 방제"
   },
@@ -92,14 +258,48 @@
     "id": "2612-cooking-pm",
     "month": 12,
     "month_reason": "추워서 창문을 닫고 요리하는 겨울",
-    "product": "air",
+    "product": "oil_filter",
+    "product_reason": "굽고 튀길 때 나오는 기름 연기 주제라 오일미스트 필터로 연결(환기가 먼저)",
     "topic": "창문 닫고 고등어 구우면 초미세먼지 2,400㎍/㎥",
-    "keypoint": "요리가 실내 미세먼지 최대 발생원: 밀폐 주방에서 고등어 구이 시 PM2.5 2400㎍/㎥, 환기하면 구이·튀김은 15분, 볶음·끓임은 10분 안에 90% 이상 감소",
-    "evidence": "환경부, 정책브리핑 「요리할 때는 꼭 창문 열고 환기하세요!」, 2016.05.23",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148815632",
-    "quote": "고등어 구이를 할 때 미세먼지(PM2.5) 농도가 2400㎍/㎥를 기록, 가장 높은 것으로 나타났다. / 구이·튀김 요리는 환기 후 15분, 비교적 발생량이 낮은 볶음·끓임 요리는 10분 내에 미세먼지 농도가 90% 이상 감소됐다.",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "요리가 실내 미세먼지 최대 발생원: 밀폐 주방에서 고등어 구이 시 PM2.5 2400㎍/㎥, 환기하면 구이·튀김은 15분, 볶음·끓임은 10분 안에 90% 이상 감소",
+        "source": "환경부, 정책브리핑 「요리할 때는 꼭 창문 열고 환기하세요!」, 2016.05.23",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148815632",
+        "quote": "고등어 구이를 할 때 미세먼지(PM2.5) 농도가 2400㎍/㎥를 기록, 가장 높은 것으로 나타났다.\n구이·튀김 요리는 환기 후 15분, 비교적 발생량이 낮은 볶음·끓임 요리는 10분 내에 미세먼지 농도가 90% 이상 감소됐다."
+      },
+      {
+        "type": "연구",
+        "point": "아파트 주방에서 고등어 170g을 굽는 실험. PM2.5는 창문 환기 때 1,290㎍/㎥, 레인지후드 1단 2,230㎍/㎥, 2단 1,400㎍/㎥. 태운 고등어는 태우지 않은 것보다 약 2.98배",
+        "source": "이명구 외(을지대), 「주방 조리시 미세먼지(PM2.5) 배출 특성과 관리방안」, 문화기술의 융합 4권 1호, 2018.02",
+        "link": "https://koreascience.kr/article/JAKO201810256456089.pdf",
+        "quote": "자연 환기를 할 경우는 1290㎍/㎥, 레인지 후드의 1단 작동 시에는 2230㎍/㎥, 2단 작동 시에는 1400㎍/㎥로"
+      },
+      {
+        "type": "연구",
+        "point": "창문을 닫고 후드만 켜면 조리 미세먼지의 80~90%는 빠지지만, 남은 10~20%만으로도 실내 기준치를 크게 넘을 수 있음",
+        "source": "이윤규(한국건설기술연구원), 「공동주택에서 주방조리시 발생하는 미세먼지(PM10, PM2.5) 특성 및 관리방안」, 2016.03",
+        "link": "https://koreascience.kr/article/JAKO201654942433477.pdf",
+        "quote": "이는 주방레인지 후드가 발생량의 80~90%를 제거할 수는 있으나, 나머지 10~20%의 농도가 실내 미세먼지 기준치를 크게 초과할 수 있다는 것을 의미한다."
+      },
+      {
+        "type": "연구",
+        "point": "국내 주택 30곳 측정과 실험주택 실험. 조리 중 후드만으로는 입자 농도를 효과적으로 낮추지 못했고, 창문과 후드를 함께 쓰면 빠르게 제거됨(감소 속도 상수 약 9/h)",
+        "source": "Kang K 외(한국), 「Characteristics of cooking-generated PM10 and PM2.5 in residential buildings with different cooking and ventilation types」, Science of the Total Environment, 2019.02.21",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/30852226/",
+        "quote": "The cooking-emitted particles were removed rapidly when both natural ventilation and the range hood system were operated simultaneously, where the particle decay rate constant was approximately 9 h-1."
+      },
+      {
+        "type": "사례",
+        "point": "학교 급식실 노동자의 폐암 산재는 2021년 첫 인정 이후 2025년 8월까지 213명이 신청해 178명 승인. 조리흄이 원인으로 지목됨",
+        "source": "세계일보, 학교 급식노동자 기획 기사(교육부 등 자료), 2025.11.04",
+        "link": "https://www.segye.com/newsView/20251104516199",
+        "quote": "213명이 폐암으로 산재를 신청했고 178명이 승인받았다"
+      }
+    ],
     "verdict": "확정",
-    "note": "2016년 자료. 실험주택 조건임을 함께 표기.",
+    "note": "2016년 자료. 실험주택 조건임을 함께 표기. 레인지후드 효과는 자료끼리 다름: 건설기술연구원 실험은 발생량의 80~90% 제거, 을지대 실험은 1단 후드만 켰을 때 창문 환기보다 농도가 높음(주방 크기, 풍량, 측정 위치가 다름. 을지대는 14.88㎡ 주방, 가스레인지 10cm 옆, 고등어 170g). 건설기술연구원 글은 기존 근거와 같은 환경부 연구(2015.12)에서 나온 자료라 독립된 확인은 아님. 급식실 사례는 대량·장시간 조리로 가정 요리의 위험으로 옮겨 쓰지 말 것. 산재 승인 수는 2021년~2025년 8월 누계.",
     "target": "가정, 소형 음식점·카페",
     "keywords": "조리 미세먼지, 겨울 환기, 실내 공기질, 공기청정기"
   },
@@ -108,12 +308,40 @@
     "month": 12,
     "month_reason": "난방으로 건조해 가습기 사용이 가장 많은 시기",
     "product": "air",
-    "topic": "가습기 물, ‘매일’ 갈고 완전히 말린 뒤 쓰기",
-    "keypoint": "가습기 위생 수칙: 질병관리청은 레지오넬라증 예방을 위해 가습기 물을 매일 교체하고 청소 후 완전히 건조된 상태에서 쓰도록 권고, 레지오넬라균은 25~45°C 따뜻한 물에서 잘 자람",
-    "evidence": "질병관리청, 정책브리핑 「질병청에서 알려주는 ‘온열질환’, ‘레지오넬라증’」, 2024.08.05",
-    "link": "https://m.korea.kr/news/policyNewsView.do?newsId=148932170",
-    "quote": "가습기 사용 시 매일 물을 교체하고, 청소 이후 완전히 건조된 상태에서 사용 / 특히 25~45°C 사이의 따뜻한 물에서 잘 자라는 것으로 알려져 있습니다.",
+    "topic": "수돗물을 넣고 닷새 둔 가습기, 공기 중 세균 2,407CFU/㎥까지 늘었다",
+    "prev_topic": "가습기 물, ‘매일’ 갈고 완전히 말린 뒤 쓰기",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "가습기 위생 수칙: 질병관리청은 레지오넬라증 예방을 위해 가습기 물을 매일 교체하고 청소 후 완전히 건조된 상태에서 쓰도록 권고, 레지오넬라균은 25~45°C 따뜻한 물에서 잘 자람",
+        "source": "질병관리청, 정책브리핑 「질병청에서 알려주는 ‘온열질환’, ‘레지오넬라증’」, 2024.08.05",
+        "link": "https://m.korea.kr/news/policyNewsView.do?newsId=148932170",
+        "quote": "가습기 사용 시 매일 물을 교체하고, 청소 이후 완전히 건조된 상태에서 사용\n특히 25~45°C 사이의 따뜻한 물에서 잘 자라는 것으로 알려져 있습니다."
+      },
+      {
+        "type": "연구",
+        "point": "밀폐 실험실(2.76㎥)에서 초음파 가습기에 수돗물을 넣고 살균 없이 120시간 두자 공기 중 세균이 2,407CFU/㎥까지 늘었음. 끓여 식힌 물은 같은 시점에 393CFU/㎥.",
+        "source": "김익현 외(서울과학기술대), 「가정용 가습기의 사용자 습관에 따른 실내공기 중 바이오에어로졸의 발생특성」, 한국환경보건학회지 38(6):503-509, 2012",
+        "link": "https://koreascience.kr/article/JAKO201205061578075.pdf",
+        "quote": "The concentration had increased to 2,407 CFU/m3 by 120 hours when tap water filled the reservoir without any application of sterilization, while for cooled boiled water, it was merely 393 CFU/m3 at a similar time point."
+      },
+      {
+        "type": "사례",
+        "point": "2012년 이스라엘에서 생후 6개월 미만 영아가 레지오넬라증으로 숨짐. 조사 결과 수돗물을 쓰던 가정용 냉수 가습기가 감염 매개로 지목됨.",
+        "source": "Moran-Gilad J 외(이스라엘), 「Humidifier-associated paediatric Legionnaires’ disease, Israel, February 2012」, Eurosurveillance 17(41), 2012.10.11",
+        "link": "https://www.eurosurveillance.org/content/10.2807/ese.17.41.20293-en",
+        "quote": "a free-standing cold water humidifier using domestic tap water contaminated with Legionella pneumophila serogroup 1 served as a vehicle for infection."
+      },
+      {
+        "type": "연구",
+        "point": "초음파 가습기는 넣는 물에 따라 실내 초미세먼지(PM2.5)가 16~350㎍/㎥로 달라졌고, 자연기화식은 물의 미네랄 함량과 관계없이 PM2.5가 늘지 않았음.",
+        "source": "Park S 외(국민대), 「Distribution Characteristics of Indoor PM2.5 Concentration Based on the Water Type and Humidification Method」, Int J Environ Res Public Health, 2020.11.20",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/33233795/",
+        "quote": "the indoor PM2.5 concentration varied from 16 to 350 ug/m3, depending on the water types used for an ultrasonic humidifier."
+      }
+    ],
     "verdict": "확정",
+    "note": "2,407CFU/㎥는 환기 없는 소형 실험실 값이라 가정 농도로 쓰지 말 것. 배양되는 미생물만 세었고 유해성은 평가하지 않음. 이 논문에는 가습기 살균제가 세균을 줄였다는 결과도 있으나 인체 유해성이 보고된 성분이므로 절대 인용하지 말 것. 물 종류 권고는 자료마다 다름: 세균 면에서는 염소가 남은 수돗물, 입자 면에서는 미네랄이 적은 물이 유리하다고 설명됨. 영아 사망은 해외 단일 사례이므로 공포를 키우지 않게 쓸 것.",
     "target": "사무실·어린이집, 가정",
     "keywords": "가습기 세척, 레지오넬라, 겨울 실내 습도, 실내 위생"
   },
@@ -123,12 +351,38 @@
     "month_reason": "노로바이러스·호흡기 감염병 겨울 유행기, 공용 화장실 위생 관심",
     "product": "restroom",
     "topic": "뚜껑 없는 변기 물을 내리면 8초 만에 1.5m까지 비말이 솟는다",
-    "keypoint": "변기 물 내림 에어로졸: 뚜껑 없는 공중화장실 변기에서 물을 내리면 비말이 초속 2m로 튀어 8초 안에 변기 위 1.5m까지 올라가고, 5마이크론 미만 입자는 수 분 이상 공기 중에 떠 있음 (미국 콜로라도대 볼더, 2022)",
-    "evidence": "CU Boulder Today 「CU scientists shine light on what comes up when you flush」, 2022.12.08 / Crimaldi 외, Scientific Reports 12:20493, 2022 (미국)",
-    "link": "https://www.colorado.edu/today/2022/12/08/cu-scientists-shine-light-what-comes-when-you-flush",
-    "quote": "The study found that these airborne particles shoot out quickly, at speeds of 6.6 feet (2 meters) per second, reaching 4.9 feet (1.5 meters) above the toilet within 8 seconds.",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "변기 물 내림 에어로졸: 뚜껑 없는 공중화장실 변기에서 물을 내리면 비말이 초속 2m로 튀어 8초 안에 변기 위 1.5m까지 올라가고, 5마이크론 미만 입자는 수 분 이상 공기 중에 떠 있음 (미국 콜로라도대 볼더, 2022)",
+        "source": "CU Boulder Today 「CU scientists shine light on what comes up when you flush」, 2022.12.08 / Crimaldi 외, Scientific Reports 12:20493, 2022 (미국)",
+        "link": "https://www.colorado.edu/today/2022/12/08/cu-scientists-shine-light-what-comes-when-you-flush",
+        "quote": "The study found that these airborne particles shoot out quickly, at speeds of 6.6 feet (2 meters) per second, reaching 4.9 feet (1.5 meters) above the toilet within 8 seconds."
+      },
+      {
+        "type": "연구",
+        "point": "대체 바이러스(MS2)를 넣은 미국 변기 실험에서 화장실 표면의 바이러스 오염은 뚜껑을 닫든 열든 차이가 없었음.",
+        "source": "Goforth MP 외(미국 애리조나대 등), 「Impacts of lid closure during toilet flushing and of toilet bowl cleaning on viral contamination of surfaces in United States restrooms」, American Journal of Infection Control 52(2):141-146, 2024.02 (미국)",
+        "link": "https://repository.arizona.edu/handle/10150/672011",
+        "quote": "Viral contamination of restroom surfaces did not depend on toilet lid position (up or down)."
+      },
+      {
+        "type": "연구",
+        "point": "뚜껑을 닫아도 변기와 시트 사이 틈이 6mm이면 열었을 때 대비 대장균 24%, P22 49%, MS2 57%가 공기 중으로 빠져나옴. 물 내릴 때 생긴 방울의 92%는 1㎛보다 작았음.",
+        "source": "Zhang H, Chen B, Lai ACK(홍콩시립대), 「Study on the air gap effect when closing toilet lid…」, American Journal of Infection Control 54(1):60-65, 2026.01 (홍콩)",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/41086947/",
+        "quote": "when the gap height increased to 6 mm, the escape ratios rose to 24% for E coli, 49% for P22, and 57% for MS2"
+      },
+      {
+        "type": "연구",
+        "point": "노로 대체 바이러스(쥐 노로)를 변기에 넣고 물을 내리자 공기 1㎥당 유전자 383~684개가 검출됨. 고농도(10⁶ PFU/mL) 조건에서만 검출되고 10⁵ 조건에서는 검출되지 않음.",
+        "source": "미국 아이오와대 연구진, 「Determination of murine norovirus aerosol concentration during toilet flushing」, Scientific Reports, 2021.12 (미국)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8651634/",
+        "quote": "Positive samples of airborne MNV were detected with collected concentrations ranging from 383 to 684 RNA copies/m3 of air."
+      }
+    ],
     "verdict": "확정",
-    "note": "실험은 깨끗한 물로만 진행, 감염 전파 여부는 다루지 않음(논문 명시). 논문 본문은 7.5초·1.3m로 표기한 매체도 있어 수치 인용 시 대학 보도자료 기준 명시.",
+    "note": "기존 실험은 깨끗한 물로만 진행했고 감염 전파 여부는 다루지 않음(논문 명시). 7.5초·1.3m로 표기한 매체도 있어 대학 보도자료 기준임을 명시. 뚜껑에 대한 결과가 갈림: 표면 오염은 뚜껑 위치와 무관(2024), 공기 중으로 새는 양은 열었을 때보다 적지만 틈 6mm에서 24~57%(2026). 질병관리청은 노로 유행기에 뚜껑을 닫고 물을 내리도록 권고하므로 “닫을 필요 없다”로 쓰지 않음. 바이러스 실험은 사람에게 해가 없는 대체 바이러스 사용.",
     "target": "상가·빌딩·외식업장 공용 화장실 관리자",
     "keywords": "변기 에어로졸, 화장실 위생, 변기 뚜껑, 공용 화장실",
     "season_fit": false,
@@ -139,13 +393,40 @@
     "month": 12,
     "month_reason": "RSV는 10~3월 유행, 12월 영유아 입원 증가 시기",
     "product": "disinfect",
-    "topic": "RSV 입원 환자 10명 중 8~9명은 6세 이하",
-    "keypoint": "영유아 중심 RSV: 2024년 11월 1~4주 RSV 입원환자 631명 중 1~6세 59.3%, 0세 27.4%로 6세 이하가 86.7%, 주로 10월~3월 유행",
-    "evidence": "질병관리청 보도참고자료 「호흡기세포융합바이러스 감염증 6세 미만 영유아 중심 입원환자 증가세」, 2024.12.04",
-    "link": "https://www.kdca.go.kr/bbs/kdca/42/215112/artclView.do",
-    "quote": "입원환자 연령(11월 1-4주, 총 631명) : (1-6세) 374명(59.3%) > (0세) 173명(27.4%) > (7-12세) 31명(4.9%) > (65세이상) 30명(4.8%) / 우리나라에서는 매년 발생하며 주로 10월에서 3월 사이에 유행한다.",
+    "topic": "RSV 입원 환자 10명 중 8~9명은 6세 이하, 올해 11월엔 2주 새 2배로 늘었다",
+    "prev_topic": "RSV 입원 환자 10명 중 8~9명은 6세 이하",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "영유아 중심 RSV: 2024년 11월 1~4주 RSV 입원환자 631명 중 1~6세 59.3%, 0세 27.4%로 6세 이하가 86.7%, 주로 10월~3월 유행",
+        "source": "질병관리청 보도참고자료 「호흡기세포융합바이러스 감염증 6세 미만 영유아 중심 입원환자 증가세」, 2024.12.04",
+        "link": "https://www.kdca.go.kr/bbs/kdca/42/215112/artclView.do",
+        "quote": "입원환자 연령(11월 1-4주, 총 631명) : (1-6세) 374명(59.3%) > (0세) 173명(27.4%) > (7-12세) 31명(4.9%) > (65세이상) 30명(4.8%)\n우리나라에서는 매년 발생하며 주로 10월에서 3월 사이에 유행한다."
+      },
+      {
+        "type": "현황",
+        "point": "2026년 최근 4주(44~47주) RSV 입원환자 582명 중 0~6세가 506명(86.9%). 주별로 92→106→170→214명, 최근 2주 사이 2배로 증가",
+        "source": "질병관리청 보도참고자료 「호흡기세포융합바이러스(RSV) 감염증 2주간 2배 증가, 예방수칙을 지켜주세요!」, 2026.12.01",
+        "link": "https://www.kdca.go.kr/bbs/kdca/42/313647/artclView.do",
+        "quote": "(최근 4주 입원) 44주 92명 → 45주 106명 → 46주 170명 → 47주 214명\n최근 4주간 입원환자의 연령층별 분포는, 0~6세 영유아가 전체의 86.9%(506/582)로 대부분을 차지하고 있으며, 65세 이상은 7.9%(46/582) 수준이다."
+      },
+      {
+        "type": "사례",
+        "point": "2026년 3월 서울 한 산후조리원 집단발생: 신생아 18명 중 9명 감염(50.0%), 그중 4명은 무증상. 환경 검체 28건은 모두 음성",
+        "source": "Oh G·Go E(광진구보건소), 「Outbreak of Respiratory Syncytial Virus Type A in a Postpartum Care Center in Seoul」, 주간 건강과 질병(PHWR) 19(32), 2026.08 (한국)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13493194/",
+        "quote": "The attack rate among newborns was 50.0% (9 of 18), consisting of 5 symptomatic and 4 asymptomatic cases.\nOne asymptomatic staff member was also infected without symptoms, whereas all 28 environmental specimens tested negative."
+      },
+      {
+        "type": "연구",
+        "point": "병원 환경 연구 정리(1982): RSV는 작업대·플라스틱·유리 같은 표면에서 6~12시간 또는 그 이상 생존할 수 있고, 만진 손으로 옮겨질 수 있음",
+        "source": "Hall CB, 「Respiratory syncytial virus: its transmission in the hospital environment」, Yale Journal of Biology and Medicine, 1982 (미국)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2596445",
+        "quote": "such as counter tops, plastic or glass, RSV can survive for six to 12 hours or sometimes even longer."
+      }
+    ],
     "verdict": "확정",
-    "note": "2024년 자료. 2026-27절기 RSV 발표 나오면 교체.",
+    "note": "기존 근거는 2024년 자료이고 2026.12.01 발표로 올해 수치를 보강함. 비율은 11월 4주간 표본감시 입원환자 기준. 질병청은 지난 동절기 유행 후반에는 고령층 입원환자가 더 많았다고 밝혀, 절기 전체 비율로 쓰지 말 것. 산후조리원 사례는 환경 검체가 모두 음성이라 표면 소독 필요성의 근거로 쓰기 어려움(사람 간 전파 추정). 1982년 자료는 오래된 병원 환경 연구.",
     "target": "어린이집·유치원·키즈카페·산후조리원 운영자",
     "keywords": "RSV, 영유아 호흡기감염병, 어린이집 위생, 살균소독"
   }

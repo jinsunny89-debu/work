@@ -3,27 +3,130 @@
     "id": "2609-sep-peak",
     "month": 9,
     "month_reason": "9월은 식중독 최다 발생 월",
-    "product": "food",
-    "topic": "2023년 식중독이 가장 많았던 달은 9월",
-    "keypoint": "9월 식중독: 2023년 여름 121건(33.7%) 중 9월이 43건(환자 1,590명)으로 가장 많음",
-    "evidence": "식품의약품안전처, 정책브리핑 「‘9월 식중독 주의’…식품 상온 보관 등 부주의로 다수 발생」, 2024.08.22",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148932938",
-    "quote": "2023년 월별 식중독 발생 추이를 살펴보면 기온이 높은 여름철에 121건으로 주로 발생했고 전체의 33.7%를 차지했는데, 9월에 43건(환자 수 1590명)으로 가장 많이 발생했다.",
+    "product": "exam",
+    "product_reason": "9월 식중독·살모넬라 증가 주제라 식품 미생물 검사로 연결",
+    "topic": "식중독이 가장 많았던 달은 2023년도 2025년도 9월, 살모넬라 환자는 1년 새 1,907명에서 4,248명으로",
+    "merged": [
+      {
+        "id": "2609-sep-peak",
+        "topic": "식중독이 가장 많았던 달, 2023년도 2025년도 9월"
+      },
+      {
+        "id": "2609-salmo-5yr",
+        "topic": "살모넬라 식중독 환자, 1년 새 1,907명에서 4,248명으로"
+      }
+    ],
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "9월 식중독: 2023년 여름철 121건(33.7%), 월별로는 9월이 43건(환자 1,590명)으로 가장 많음",
+        "source": "식품의약품안전처, 정책브리핑 「‘9월 식중독 주의’…식품 상온 보관 등 부주의로 다수 발생」, 2024.08.22",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148932938",
+        "quote": "2023년 월별 식중독 발생 추이를 살펴보면 기온이 높은 여름철에 121건으로 주로 발생했고 전체의 33.7%를 차지했는데, 9월에 43건(환자 수 1590명)으로 가장 많이 발생했다."
+      },
+      {
+        "type": "현황",
+        "point": "2025년에도 9월이 45건, 환자 1,475명으로 가장 많았고 8월 42건, 7월 37건이 뒤를 이었다.",
+        "source": "경향신문 영문판(식약처 발표, AI 번역 기사), 「Food poisoning patients neared 10,000 last year ··· four in ten were ‘Salmonella’」, 2026.08.07",
+        "link": "https://www.khan.co.kr/en/article/202608071730047",
+        "quote": "food poisoning occurred 45 times in September, with 1,475 patients, the highest monthly total."
+      },
+      {
+        "type": "현황",
+        "point": "2015~2019년 월평균은 8월이 40건으로 가장 많았고 9월은 35건으로 5월·6월과 같았다. 최근 통계와 순위가 다르다.",
+        "source": "식품의약품안전처, 「식품통계로 알아보는 식중독 발생 현황」, 2021.01.11",
+        "link": "https://mfds.go.kr/brd/m_629/view.do?seq=27",
+        "quote": "5월 35, 6월 35, 7월 33, 8월 40, 9월 35, 10월 30, 11월 25, 12월 22건으로 나타났습니다."
+      },
+      {
+        "type": "사례",
+        "point": "2025년 9월 충북 진천 지역 축제에서 350인분 한식 뷔페를 먹은 주민 291명이 식중독 증상을 보였고, 15명의 검체에서 살모넬라가 나왔다. 원인 음식은 밝혀지지 않았다.",
+        "source": "서울신문, 「한식 뷔페 먹고 200여명 식중독…」, 2025.10.13",
+        "link": "https://m.seoul.co.kr/news/2025/10/13/20251013500117",
+        "quote": "이를 먹은 주민 291명에게서 구토와 설사 등 식중독 증상이 나타났다."
+      },
+      {
+        "type": "기존",
+        "point": "살모넬라 규모: 2020년부터 5년간 204건, 환자 7,788명",
+        "source": "식품의약품안전처, 정책브리핑 「여름철 ‘살모넬라’ 식중독 52% 발생…달걀 등 각별한 관리 필요」, 2025.07.11",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148945885",
+        "quote": "식품의약품안전처는 2020년부터 최근 5년간 살모넬라로 인한 식중독은 총 204건 발생했고 환자 수는 7788명이었다고 밝혔다."
+      },
+      {
+        "type": "현황",
+        "point": "살모넬라 식중독은 2021년 32건에서 2025년 79건으로 매년 증가. 2025년 환자 4,248명은 전년 1,907명보다 122.8% 많음",
+        "source": "푸드투데이(식약처 2025년 식중독 통계 보도), 2026.08.07",
+        "link": "https://www.foodtoday.or.kr/news/article.html?no=207005",
+        "quote": "지난해 환자 수는 전년 1907명보다 122.8% 늘었다."
+      },
+      {
+        "type": "현황",
+        "point": "질병청 병원 표본감시에서도 2025년 살모넬라균감염증 신고는 4,446명으로 전년(3,789명)보다 17.3% 증가. 집단발생은 79건, 3,915명",
+        "source": "질병관리청, 「2026년 원헬스 연차보고서」 발간 보도참고자료, 2026.09.30",
+        "link": "https://www.kdca.go.kr/bbs/kdca/42/310043/download.do",
+        "quote": "살모넬라균감염증은 표본감시 신고수가 4,446명으로 전년 3,789명 대비 657명(17.3%) 증가하였으며, 집단발생이 79건, 3,915명으로 집계되었다."
+      },
+      {
+        "type": "사례",
+        "point": "2025년 5월 같은 제조업체의 빵 2종을 먹은 7개 시설 1,235명 중 323명이 발병(발병률 26.2%). 급식 간식 빵이 공동 감염원으로 확인됨",
+        "source": "질병관리청·식약처 연구진, 「A multi-city outbreak of Salmonella Enteritidis infections linked to bakery products, Republic of Korea」, Osong Public Health Res Perspect, 2026.02.10 (한국)",
+        "link": "https://ophrp.org/journal/view.php?number=867",
+        "quote": "A total of 323 cases met the outbreak case definition (attack rate, 26.2%), of which 48 were laboratory-confirmed."
+      },
+      {
+        "type": "연구",
+        "point": "2020년 이후 국내에 새로 퍼진 살모넬라 엔테리티디스 계통이 확인됨. 사망 2건과 관련 있고, 유전체 분석에서 국내 닭 농장 균주와 같은 계통으로 묶임",
+        "source": "Shin 외, 「Emergence of Distinct Salmonella enterica Serovar Enteritidis Lineage since 2020, South Korea」, Emerging Infectious Diseases 31(7), 2025.07 (한국)",
+        "link": "https://wwwnc.cdc.gov/eid/article/31/7/25-0043_article",
+        "quote": "That lineage has emerged and circulated in South Korea since 2020, leading to 2 fatal infection cases.\nIsolates from outbreaks during 2020–2023 clustered in the Global IIa clade, along with other Salmonella Enteritidis strains from chicken farms in South Korea"
+      }
+    ],
     "verdict": "확정",
+    "note": "2025년 수치는 식약처 2026.08.07 보도자료(2608-fp-2023 근거 링크)와 일치함을 확인했다. 기존 키포인트의 '여름 121건 중 9월이 43건'은 잘못된 풀이다. 원문은 여름철 121건(33.7%)과 월별 최다인 9월 43건을 나란히 적었고, 식약처는 여름을 6~8월로 집계하므로 9월은 여름 121건의 일부로 보지 않는다. 2015~2019년 평균은 8월(40건)이 최다, 9월은 35건이어서 '항상 9월이 최다'로 쓰지 않는다. / 7월 살모넬라 주제 2개와 기존 출처가 같음. 기존 7,788명은 2020~2024년 합계(2024년 잠정)이고, 2025년 4,248명은 여기에 포함되지 않음. 식약처(식중독 사건)와 질병청(표본감시·집단발생 3,915명)은 집계 체계가 달라 수치가 다름. 질병청은 감시체계 변화도 신고 건수에 영향을 준다고 설명.",
     "target": "음식점·급식소",
-    "keywords": "9월 식중독"
+    "keywords": "9월 식중독, 살모넬라 통계"
   },
   {
     "id": "2609-chuseok",
     "month": 9,
     "month_reason": "추석 명절 음식",
-    "product": "food",
-    "topic": "추석 음식, 상온 2시간 넘기면 균이 늘어난다",
-    "keypoint": "명절 음식 보관: 상온 2시간 이상 보관하면 식중독균 증식 우려, 분쇄육은 속까지 익히고 햄·소시지는 75℃·어패류는 85℃에서 1분 이상",
-    "evidence": "식품의약품안전처, 정책브리핑 「안전하고 건강하게 추석 명절 보내기…」, 2023.09.27",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148920907",
-    "quote": "명절 음식을 상온에 2시간 이상 보관하면 식중독균 증식이 우려되므로 가급적 빨리 먹는 것이 좋다.",
+    "product": "label",
+    "product_reason": "즉석 반찬의 보관 시간을 표시하는 식품 라벨로 연결",
+    "topic": "마트 즉석 반찬 100개 중 51개에서 바실루스 세레우스, 양은 모두 기준 이내",
+    "prev_topic": "추석 음식, 상온 2시간 넘기면 균이 늘어난다",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "명절 음식 보관: 상온 2시간 이상 보관하면 식중독균 증식 우려, 분쇄육은 속까지 익히고 햄·소시지는 75℃·어패류는 85℃에서 1분 이상",
+        "source": "식품의약품안전처, 정책브리핑 「안전하고 건강하게 추석 명절 보내기…」, 2023.09.27",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148920907",
+        "quote": "명절 음식을 상온에 2시간 이상 보관하면 식중독균 증식이 우려되므로 가급적 빨리 먹는 것이 좋다."
+      },
+      {
+        "type": "현황",
+        "point": "식약처는 2026년 추석을 앞두고 해동한 육류를 15~30℃ 상온에 2시간 두면 식중독균이 최대 64배까지 늘 수 있다고 설명했다.",
+        "source": "매일신문, 「명절 남은 전 재냉동 땐 식중독균 10배… 상온 2시간이면 64배」, 2026.09.22",
+        "link": "https://www.imaeil.com/page/view/2026092219154476065",
+        "quote": "15~30도 상온에 2시간 두면 식중독균이 최대 64배까지 늘어난다.",
+        "check": "기사가 전한 식약처 실험값. 식약처 원자료와 실험 조건 미확인"
+      },
+      {
+        "type": "연구",
+        "point": "2022년 경남 7개 시 마트에서 산 즉석 반찬 100개 중 51개에서 바실루스 세레우스가 나왔다. 양은 모두 기준 이내였다.",
+        "source": "한국식품위생안전성학회지, 경남지역 즉석 반찬류의 미생물 오염도 조사, 2023(38권 4호)",
+        "link": "https://www.koreascience.or.kr/article/JAKO202325672050734.pdf",
+        "quote": "Bacillus cereus and Clostridium perfringens were isolated from 51 samples (51.0%) and\n3 samples (3.0%), respectively. However, both quantitatively met the Korean Food Standards Codex."
+      },
+      {
+        "type": "연구",
+        "point": "황색포도상구균을 접종한 감자샐러드 샌드위치에서 독소가 생기는 균수(4.5 log CFU/g)에 이르는 시간은 10℃ 22시간, 25℃ 9시간, 35℃ 6시간이었다.",
+        "source": "박해정·배현주(대구대), 「즉석섭취 샌드위치에서의 Staphylococcus aureus 성장예측모델 개발」, 급식외식위생학회지, 2021",
+        "link": "https://koreascience.kr/article/JAKO202108258957857.pdf",
+        "quote": "시점인 4.5 log CFU/g에 도달하는 시간을 살펴보면, 10oC에\n서 22시간, 15oC에서 10시간, 25oC에서 9시간, 35oC에서는\n6시간이었다."
+      }
+    ],
     "verdict": "확정",
+    "note": "64배는 식약처 설명을 전한 언론 보도이며 식약처 원자료와 실험 조건은 확인하지 못했다. '최대' 값이고 15~30℃의 해동 육류 기준이므로 조리한 명절 음식에 그대로 쓰지 않는다. 즉석 반찬 조사의 바실루스 세레우스 검출량은 모두 기준 이내였다. 샌드위치 실험은 황색포도상구균 접종 실험.",
     "target": "반찬가게·음식점·가정",
     "keywords": "추석 음식, 상온 보관"
   },
@@ -32,117 +135,313 @@
     "month": 9,
     "month_reason": "모기는 9월에 가장 많다",
     "product": "pest",
-    "topic": "흰줄숲모기, 가장 많은 달은 9월",
-    "keypoint": "모기 정점: 흰줄숲모기는 5월부터 10월까지 활동하며 9월에 가장 많이 발생",
-    "evidence": "질병관리본부, 정책브리핑 「“지카 바이러스 예방, 고인물 제거가 가장 효과적”」, 2016.02.17",
-    "link": "https://www.korea.kr/news/issueQAView.do?newsId=148809572",
-    "quote": "흰줄숲모기는 겨울에 알로 월동을 하고 봄(3월말)에 알에서 깨어나(유충), 5월부터 성충 모기가 되어 늦가을(10월)까지 활동하며 9월에 가장 높은 발생을 합니다.",
+    "topic": "2026년 서울 모기, 여름보다 가을에 더 많이 잡혔다",
+    "prev_topic": "흰줄숲모기, 가장 많은 달은 9월",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "모기 정점: 흰줄숲모기는 5월부터 10월까지 활동하며 9월에 가장 많이 발생",
+        "source": "질병관리본부, 정책브리핑 「“지카 바이러스 예방, 고인물 제거가 가장 효과적”」, 2016.02.17",
+        "link": "https://www.korea.kr/news/issueQAView.do?newsId=148809572",
+        "quote": "흰줄숲모기는 겨울에 알로 월동을 하고 봄(3월말)에 알에서 깨어나(유충), 5월부터 성충 모기가 되어 늦가을(10월)까지 활동하며 9월에 가장 높은 발생을 합니다."
+      },
+      {
+        "type": "현황",
+        "point": "2026년 서울 유문등 53곳 채집 모기 18,446마리 중 9~11월이 10,387마리로 6~8월 7,199마리보다 많음(주별 수치 합산). 최다 주는 10월 5주 1,508마리",
+        "source": "서울특별시 감염병관리과, 「2026년 서울시 유문등 채집모기 현황(53개소)」, 수정일 2026.12.01",
+        "link": "https://news.seoul.go.kr/welfare/?p=567077",
+        "quote": "10월 5주 1,490 - - - 18 1,508\n총계 16,541 6 313 157 1,429 18,446"
+      },
+      {
+        "type": "현황",
+        "point": "2025년 서울 유문등의 흰줄숲모기는 199마리 중 84마리가 9월에 잡혀 월별 최다(주별 수치 합산, 8월은 59마리). 표의 네 번째 숫자가 흰줄숲모기",
+        "source": "서울특별시 감염병관리과, 「유문등 과거자료(2008~2025 주별현황)」",
+        "link": "https://news.seoul.go.kr/welfare/?p=567084",
+        "quote": "9월 3주 491 12 3 29 85 620\n총계 9,846 33 102 199 1,305 11,485"
+      },
+      {
+        "type": "연구",
+        "point": "2016년 7~11월 수원 공원 5곳 조사에서 흰줄숲모기는 채집 2주 전 일평균기온이 26.2℃일 때 가장 많았음",
+        "source": "성균관대 Hwang 외, 「Temporal Trend of Aedes albopictus in Local Urban Parks of the Republic of Korea」, J Med Entomol, 2020.07.01",
+        "link": "https://pure.skku.edu/en/publications/temporal-trend-of-aedes-albopictus-in-local-urban-parks-of-the-re/",
+        "quote": "daily mean temperatures 2 wk prior to the collection period was significantly associated with a maximum abundance of Ae. albopictus (P < 0.05) at 26.2°C (95% confidence interval: 24.3-29.4°C)."
+      },
+      {
+        "type": "현황",
+        "point": "2024년 서울에서도 9~11월 채집 모기(9,234마리)가 6~8월(6,691마리)보다 많아 전체의 54.3%를 차지. 10월이 5,087마리로 최다",
+        "source": "CBS노컷뉴스, 「'추분' 지났는데 '윙윙'…여름모기 옛말, 가을모기 전성시대」, 2025.09.25",
+        "link": "https://www.nocutnews.co.kr/news/6405561",
+        "quote": "가을철(9~11월)에 잡힌 모기는 9234마리로, 여름철(6~8월)에 채집된 모기(6691마리)보다 2543마리나 많을"
+      },
+      {
+        "type": "현황",
+        "point": "2026년 질병관리청 AI 감시에서 평균 모기지수는 34주차(8.17~23) 53개체에서 35주차 100.9개체로 한 주 만에 약 2배",
+        "source": "헤럴드경제, 「“창문 열지 마세요!” 잠깐 방심했더니 ‘득실득실’」, 2026.09.15",
+        "link": "https://www.heraldk.com/article/2026091503402454112",
+        "quote": "35주차에는 100.9개체까지 늘었다."
+      }
+    ],
     "verdict": "확정",
+    "note": "기존 제목 \"흰줄숲모기 최다는 9월\"은 2016년 설명으로 해마다 맞지는 않음. 서울 유문등의 흰줄숲모기는 2025년엔 9월(84마리) 최다였지만 2024년(8월 96, 9월 68)과 2026년(8월 60, 9월 44)은 8월이 더 많음. 가을에 많이 잡히는 모기는 대부분 빨간집모기이므로 두 사실을 섞지 말 것. 서울 표는 일부 주가 빠져 있고(2026년 7월 1주·10월 1주 등) 합계는 주별 수치를 직접 더한 값. 3월 모기 항목과 첫 근거 문장이 같음.",
     "target": "공동주택·학교",
-    "keywords": "가을 모기, 흰줄숲모기",
-    "note": "3월 모기 주제와 같은 원문 문장."
+    "keywords": "가을 모기, 흰줄숲모기"
   },
   {
     "id": "2609-je-first26",
     "month": 9,
     "month_reason": "일본뇌염 환자가 나오는 시기",
-    "product": "pest",
-    "topic": "2026년 첫 일본뇌염 환자, 9월에 확인",
-    "keypoint": "일본뇌염 첫 환자: 2026년 9월 9일 올해 첫 일본뇌염 환자 확인, 9월까지 매개모기 활동 활발",
-    "evidence": "질병관리청 보도참고자료 「올해 첫 일본뇌염 환자 발생!」, 2026.09.09",
-    "link": "https://www.kdca.go.kr/bbs/kdca/42/309621/download.do",
-    "quote": "",
-    "verdict": "확인 필요",
+    "product": "mosquito_repellent",
+    "product_reason": "일본뇌염 매개 모기에 물리지 않는 방법으로 연결",
+    "topic": "일본뇌염 환자 80%는 9~10월에 몰린다",
+    "prev_topic": "2026년 첫 일본뇌염 환자, 9월에 확인",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "2026년 9월 9일 올해 첫 일본뇌염 환자(60대 여성, 예방접종력 없음) 확인. 국내 환자는 9~10월에 80%가 집중되고 50대 이상이 65.9%",
+        "source": "질병관리청 보도참고자료 「올해 첫 일본뇌염 환자 발생!」, 2026.09.09",
+        "link": "https://www.kdca.go.kr/bbs/kdca/42/309621/download.do",
+        "quote": "첫 일본뇌염(Japanese Encephalitis; JE) 환자가 확인(9.9.)됨에 따라\n국내 일본뇌염 환자는 대부분 8월부터 11월까지 발생하며, 9~10월에 80%의 환자가 집중되고, 50대 이상(65.9%)에서 주로 발생한다."
+      },
+      {
+        "type": "현황",
+        "point": "2025년 일본뇌염 신고 환자는 7명으로 2024년 21명보다 66.7% 감소",
+        "source": "질병관리청 보도자료, 「2025년에는 어떤 감염병이 유행했나?」(2025 감염병 신고 현황 연보), 2026.06.26 배포",
+        "link": "https://www.kdca.go.kr/bbs/kdca/42/307995/download.do",
+        "quote": "일본뇌염 21 0.04 7 0.01 △14 △66.7"
+      },
+      {
+        "type": "연구",
+        "point": "1970년대 10~59%였던 국내 어린이·청소년의 일본뇌염 항체 보유율은 예방접종 도입 뒤 1980년대 90~92%로 상승. 최근 환자는 주로 접종받지 않은 40세 이상",
+        "source": "Kwak 외, 「Changes in age-specific seroprevalence of Japanese encephalitis virus and impact of Japanese encephalitis vaccine in Korea」, Clin Exp Pediatr, 2022.03",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8898622",
+        "quote": "However, JE has reemerged, predominantly affecting unvaccinated adults aged 40 years or older and demonstrating a shift in age distribution toward older populations.\nSeropositivity in children and adolescents increased from 10%-59% in the 1970s to 90%-92% in the 1980s"
+      },
+      {
+        "type": "연구",
+        "point": "2018·2023년 9월 국내 미접종 환자의 뇌척수액에서 일본뇌염 바이러스 5형 3주를 분리. 백신에 쓰인 3형과 아미노산 일치율은 91.1%",
+        "source": "질병관리청 Cho 외, 「Complete Genome Sequences of Human Japanese Encephalitis Virus Genotype V Isolates in Korea」, Pathogens, 2025.12.12",
+        "link": "https://www.mdpi.com/2076-0817/14/12/1279",
+        "quote": "Sequence identities with GIII-based vaccine strains were low (79% nucleotide, 91.1% amino acid), with notable divergence in nonstructural regions."
+      }
+    ],
+    "verdict": "확정",
+    "note": "원문 확인 완료(기존 \"확인 필요\" 해소). 2026년 환자 수는 9월 9일 기준 1명(잠정)으로 이후 추가 환자 수는 확인하지 못했으니 발행 전 감염병포털 확인 필요. 환자의 증상 발현은 8월(8.15 의료기관 방문), 확진이 9월 9일. 5형 유전자 차이는 백신 효과가 없다는 뜻이 아니며 접종 불신으로 읽히지 않게 주의.",
     "target": "공동주택·축사 인근",
-    "keywords": "일본뇌염 첫 환자",
-    "note": "PDF 원문을 이 환경에서 열지 못함. 검색 요약에서만 확인."
+    "keywords": "일본뇌염 첫 환자"
   },
   {
     "id": "2609-perf-fall",
     "month": 9,
     "month_reason": "가을 행사·대량 조리",
     "product": "food",
-    "topic": "퍼프린젠스 식중독은 가을에 가장 많다",
-    "keypoint": "가을 퍼프린젠스: 2019년부터 5년간 62건 중 가을(9~11월)이 21건으로 가장 많고, 대량 조리 시 중심 75℃ 1분 이상 가열 후 즉시 제공",
-    "evidence": "식품의약품안전처, 정책브리핑 「가을철 식중독 주의…끓인 음식도 실온에 오래두면 위험」, 2024.10.11",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148934964",
-    "quote": "한편 2019년부터 최근 5년간 발생한 퍼프린젠스 식중독은 총 62건이었는데, 특히 계절별로는 가을(9월~11월)에 21건으로 가장 많이 발생했고 이어 봄, 겨울, 여름 순으로 나타났다.",
+    "topic": "퍼프린젠스 식중독은 가을에 가장 많다, 들통째 냉장한 칠리는 20시간 지나도 5℃로 안 식었다",
+    "merged": [
+      {
+        "id": "2609-perf-fall",
+        "topic": "퍼프린젠스 식중독은 가을에 가장 많다"
+      },
+      {
+        "id": "2609-bulk-reheat",
+        "topic": "들통째 냉장한 칠리, 20시간 지나도 5℃로 안 식었다"
+      }
+    ],
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "가을 퍼프린젠스: 2019년부터 5년간 62건 중 가을(9~11월)이 21건으로 가장 많고, 대량 조리 시 중심 75℃ 1분 이상 가열 후 즉시 제공",
+        "source": "식품의약품안전처, 정책브리핑 「가을철 식중독 주의…끓인 음식도 실온에 오래두면 위험」, 2024.10.11",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148934964",
+        "quote": "한편 2019년부터 최근 5년간 발생한 퍼프린젠스 식중독은 총 62건이었는데, 특히 계절별로는 가을(9월~11월)에 21건으로 가장 많이 발생했고 이어 봄, 겨울, 여름 순으로 나타났다."
+      },
+      {
+        "type": "사례",
+        "point": "결혼식 피로연에서 소갈비찜을 먹은 하객 324명이 식중독 증상을 보였다. 전날 큰 솥에 끓여 실온에서 식힌 것이 원인으로 소개됐다.",
+        "source": "매일신문, 「갈비찜 냄비째 식히다 324명 식중독… 추석 '퍼프린젠스' 주의보」, 2026.09.14",
+        "link": "https://www.imaeil.com/page/view/2026091417170681071",
+        "quote": "결혼식 피로연에 올린 소갈비찜을 먹은 하객 324명이"
+      },
+      {
+        "type": "현황",
+        "point": "2021~2025년 가을철(9~11월) 식중독은 원인균 전체를 합쳐 연평균 73건으로 24%를 차지해 여름 다음으로 많았다.",
+        "source": "식품의약품안전처(KDI 경제정책자료 게시본), 「일교차 큰 가을 단풍 나들이, 식중독 주의하세요!」, 2026.10.19",
+        "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=288263",
+        "quote": "최근 5년간(’21~’25년) 가을철(9~11월) 식중독 발생 건수는 연평균 73건으로 전체의 24%를 차지해 여름철 다음으로 많음."
+      },
+      {
+        "type": "사례",
+        "point": "2016년 9월 미국 코네티컷주 출장뷔페 점심 뒤 응답자 30명 중 19명이 증상을 보였다. 조사해 보니 업체의 좁은 냉장고는 음식을 가득 채워 쌓은 용기로 꽉 차 있었다.",
+        "source": "미국 CDC MMWR, 「Notes from the Field: Clostridium perfringens Outbreak at a Catered Lunch — Connecticut, September 2016」, 2017.09.08",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5689043/",
+        "quote": "Among approximately 50 attendees, 30 (60%) completed the survey; 19 (63%) respondents met the case definition.\nInspection of the facility found the limited refrigerator space to be full of stacked containers that were completely filled with cooked food"
+      },
+      {
+        "type": "기존",
+        "point": "대량 조리 수칙: 육류 75℃(어패류 85℃) 1분 이상, 따뜻한 음식 60℃ 이상·찬 음식 5℃ 이하 보관, 보관 음식은 75℃ 이상 재가열",
+        "source": "식품의약품안전처, 정책브리핑 「대량 조리음식 식중독 예방요령」, 2024.09.23",
+        "link": "https://www.korea.kr/news/healthView.do?newsId=148934234",
+        "quote": "보관된 음식 섭취 시 충분히 가열하여(75℃ 이상) 섭취\n따뜻한 음식은 60℃ 이상, 차가운 음식은 5℃ 이하로 보관"
+      },
+      {
+        "type": "연구",
+        "point": "미국 시험에서 들통(5갤런)에 담아 약 4℃ 냉장고에 넣은 칠리는 20시간이 지나도 5℃까지 식지 않았다. 2갤런 용기도 약 10시간이 걸렸다.",
+        "source": "노스다코타주립대 Extension(미국), 「Pickle Buckets Can Cause Foodborne Illness!」(FN1381), 2022.08 검토",
+        "link": "https://www.ndsu.edu/agriculture/node/2027",
+        "quote": "Chili cooled in a pickle bucket in a 40 F cooler did not cool to 41 F even after 20 hours in the cooler."
+      },
+      {
+        "type": "연구",
+        "point": "미국 급식 조리 시험에서는 음식 깊이를 5.1cm나 7.6cm로 얕게 해도 냉장고만으로는 미국 식품규정(6시간 안에 57.2℃→5℃)을 맞추지 못했다. 칠리 5.1cm는 냉장고에서 평균 9시간 42분, 냉동고에서 3시간 10분 걸렸다.",
+        "source": "Roberts 외(미국 캔자스주립대), 「Cooling of Foods in Retail Foodservice Operations」, Food Protection Trends, 2013년 1·2월호",
+        "link": "https://www.foodprotection.org/files/food-protection-trends/JanFeb-13-Sneed.pdf",
+        "quote": "Walk-in freezer 1:47 ± 0:10 3:10 ± 0:21\nWalk-in refrigerator 3:09 ± 0:21 9:42 ± 1:22\nneither met FDA Model Food Code standards."
+      },
+      {
+        "type": "현황",
+        "point": "미국에서 1998~2008년 음식점·델리 관련 집단발생 504건에 뜨거운 음식을 느리거나 부적절하게 식힌 문제가 기여 요인으로 꼽혔다.",
+        "source": "Reed 외(미국 CDC EHS-Net), 「Restaurant Characteristics Associated With the Use of Specific Food-Cooling Methods」, 2020",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8205421/",
+        "quote": "Pathogen growth caused by improper or slow cooling of hot foods was a contributing factor in 504 of restaurant- and deli-related outbreaks in the U.S. from 1998-2008."
+      },
+      {
+        "type": "사례",
+        "point": "2020년 6월 충남의 한 사업장 구내식당에서 급식을 먹은 402명 중 94명(23.4%)이 설사 등 증상을 보였다. 조사한 84명 가운데 18명에서 퍼프린젠스가 나왔다.",
+        "source": "한국환경보건학회지, 「2020년 충남지역 집단급식소에서 발생한 대형 식중독의 사례 보고」, 2020(46권 5호)",
+        "link": "https://koreascience.kr/article/JAKO202031563540007.pdf",
+        "quote": "Ninety-four out of the 402 people who were served meals (23.4%) predominantly showed symptoms"
+      }
+    ],
     "verdict": "확정",
-    "target": "음식점·급식소·행사 케이터링",
-    "keywords": "퍼프린젠스, 가을 식중독"
-  },
-  {
-    "id": "2609-bulk-reheat",
-    "month": 9,
-    "month_reason": "운동회·축제 단체 식사",
-    "product": "food",
-    "topic": "보관했던 대량 조리 음식은 75℃ 이상 다시 데우기",
-    "keypoint": "대량 조리 수칙: 육류 75℃(어패류 85℃) 1분 이상, 따뜻한 음식 60℃ 이상·찬 음식 5℃ 이하 보관, 보관 음식은 75℃ 이상 재가열",
-    "evidence": "식품의약품안전처, 정책브리핑 「대량 조리음식 식중독 예방요령」, 2024.09.23",
-    "link": "https://www.korea.kr/news/healthView.do?newsId=148934234",
-    "quote": "보관된 음식 섭취 시 충분히 가열하여(75℃ 이상) 섭취 / 따뜻한 음식은 60℃ 이상, 차가운 음식은 5℃ 이하로 보관",
-    "verdict": "확정",
-    "target": "급식소·케이터링",
-    "keywords": "대량 조리, 재가열"
+    "note": "62건은 2019~2023년 확정치. 2024년 3월 기사의 60건은 잠정치. 환자 수 기준으로는 3~5월이 많았다는 자료(2018~2022년)도 있어 '건수 기준'을 밝힌다. 324명 사례는 기사에 발생 연도가 없어 연도를 붙이지 않는다. / 냉각 시험은 미국 칠리 레시피·설비 기준(41℉=5℃, 5갤런 용기=약 19L). 국·찜에 그대로 적용하지 않는다. Roberts 논문은 냉각봉(chill stick) 조건의 표와 본문 수치가 서로 달라 인용하지 않았다. 충남 사례는 장병원성대장균과 퍼프린젠스가 함께 원인으로 추정됐고 퍼프린젠스의 출처는 확인되지 않았다.",
+    "target": "음식점·급식소·행사 케이터링, 급식소·케이터링",
+    "keywords": "퍼프린젠스, 가을 식중독, 대량 조리, 재가열"
   },
   {
     "id": "2609-sfts-beolcho",
     "month": 9,
     "month_reason": "추석 벌초·성묘",
-    "product": "pest",
-    "topic": "SFTS, 연간 200명 안팎·4~11월 발생",
-    "keypoint": "벌초철 진드기: SFTS는 연간 200명 내외 발생, 4~11월에 주로 발생하며 강원·경기·경북·경남 순으로 많음",
-    "evidence": "질병관리청 「진드기매개감염병관리」 정책정보 페이지(최종검토일 2026.09.29)",
-    "link": "https://www.kdca.go.kr/kdca/3396/subview.do",
-    "quote": "(SFTS) 연간 200명 내외로 발생하며, 4~11월에 주로 발생, 환자 다발생 지역으로는 강원, 경기, 경북, 경남 순임",
+    "product": "outdoor_mist",
+    "product_reason": "벌초·성묘 때 쓰는 야외용 기피제로 연결(진드기 3시간 기피로 안내)",
+    "topic": "최근 5년 SFTS 환자 10명 중 4명은 9~11월에 나왔다",
+    "prev_topic": "SFTS, 연간 200명 안팎·4~11월 발생",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "벌초철 진드기: SFTS는 연간 200명 내외 발생, 4~11월에 주로 발생하며 강원·경기·경북·경남 순으로 많음",
+        "source": "질병관리청 「진드기매개감염병관리」 정책정보 페이지(최종검토일 2026.09.29)",
+        "link": "https://www.kdca.go.kr/kdca/3396/subview.do",
+        "quote": "(SFTS) 연간 200명 내외로 발생하며, 4~11월에 주로 발생, 환자 다발생 지역으로는 강원, 경기, 경북, 경남 순임"
+      },
+      {
+        "type": "현황",
+        "point": "2025년 SFTS 환자 280명 중 40명(14.3%)의 주요 감염위험요인이 성묘·벌초를 포함한 제초작업. 텃밭은 95명(33.9%), 농업은 91명(32.5%)",
+        "source": "질병관리청 보도자료 「추석연휴 건강하게! 감염병 예방수칙은 철저하게!」, 2026.09.20",
+        "link": "https://www.kdca.go.kr/bbs/kdca/41/312660/artclView.do",
+        "quote": "SFTS 280 91(32.5) 95(33.9) 40(14.3)\n올해 8월 말까지 94명의 환자가 발생하여, 전년 동기간(170명) 대비 44.7% 감소하였다."
+      },
+      {
+        "type": "현황",
+        "point": "참진드기는 가을(9~11월)에 유충으로 자라며 개체수가 급격히 증가",
+        "source": "질병관리청 보도자료 「봄철 참진드기 활동 시작, 전국 감시체계 가동」, 2026.04.13",
+        "link": "https://www.kdca.go.kr/bbs/kdca/42/310736/artclView.do",
+        "quote": "가을철(9~11월)에는 유충으로 성장하면서 개체수가 급격히 증가한다."
+      },
+      {
+        "type": "현황",
+        "point": "2021~2025년 전국 SFTS 환자 1,013명 중 441명(43.5%)이 9~11월에 발생",
+        "source": "매일신문(질병관리청 통계 인용), 2026.09.20",
+        "link": "https://www.imaeil.com/page/view/2026092007285952339",
+        "quote": "43.5%인 441명이 이 석 달 사이에 나왔다."
+      }
+    ],
     "verdict": "확정",
+    "note": "4월 지역 순위(경북·경기·강원, 2025년)와 기준이 달라 함께 쓰지 말 것. 2026년은 8월 말까지 94명으로 전년 같은 기간보다 44.7% 적음. \"올해 급증\"으로 쓰지 말 것. 제초작업 14.3%는 벌초만의 비율이 아님.",
     "target": "전원주택·묘역 관리",
-    "keywords": "벌초, 성묘, SFTS",
-    "note": "4월 지역 순위(경북·경기·강원, 2025년)와 기준이 달라 함께 쓰지 말 것."
+    "keywords": "벌초, 성묘, SFTS"
   },
   {
     "id": "2609-burn-beetle",
     "month": 9,
     "month_reason": "가을철 화상벌레 출몰",
-    "product": "pest",
-    "topic": "화상벌레, 몸길이 7~8mm",
-    "keypoint": "화상벌레(청딱지개미반날개): 폭 1mm·길이 7~8mm, 피부염은 2~3주 후 자연 치유, 국내는 1968년 전남 보고 사례",
-    "evidence": "문화체육관광부 국민소통실, 정책브리핑 「전국서 ‘화상벌레’ 출몰…어떻게 해야 하나요?」, 2019.10.22",
-    "link": "https://www.korea.kr/news/interviewView.do?newsId=148865855",
-    "quote": "2~3주 후 자연치료되므로 특별한 치료는 필요없습니다. / 문헌상 1968년 전남에서 발생 사례가 보고된 적이 있습니다.",
+    "product": "screen",
+    "product_reason": "벌레가 실내로 들어오는 길을 막는 방충망으로 연결",
+    "topic": "화상벌레는 물지 않는다, 닿고 12~36시간 뒤 붉어진다",
+    "prev_topic": "화상벌레, 몸길이 7~8mm",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "화상벌레(청딱지개미반날개): 폭 1mm·길이 7~8mm, 피부염은 2~3주 후 자연 치유, 국내는 1968년 전남 보고 사례",
+        "source": "문화체육관광부 국민소통실, 정책브리핑 「전국서 ‘화상벌레’ 출몰…어떻게 해야 하나요?」, 2019.10.22",
+        "link": "https://www.korea.kr/news/interviewView.do?newsId=148865855",
+        "quote": "2~3주 후 자연치료되므로 특별한 치료는 필요없습니다.\n문헌상 1968년 전남에서 발생 사례가 보고된 적이 있습니다."
+      },
+      {
+        "type": "기준",
+        "point": "화상벌레는 물거나 쏘지 않음. 체액 속 페데린이 닿으면 처음엔 증상이 없다가 12~36시간 뒤 피부가 붉어짐",
+        "source": "질병관리본부, 정책브리핑 「[Q&A] ‘화상벌레’ 청딱지개미반날개가 궁금해요!」, 2019.11.05",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148866245",
+        "quote": "화상벌레는 물거나 쏘지는 않습니다.\n처음엔 증상이 없다가 12-36시간 후 피부 발적이 나타나고"
+      },
+      {
+        "type": "사례",
+        "point": "1994년 여름 장마 뒤 김천 강변 아파트에서 집단 발생. 103가구 189명을 조사했고 가구 발병률 52.6%, 중간층 주민에게 더 많았음",
+        "source": "임현술 외(동국대), 농촌의학·지역보건, 1996.06.30",
+        "link": "https://koreascience.kr/article/JAKO199631462789063.page",
+        "quote": "The attack rate of paederus dermatitis was 52.6% by households, and the residents in the middle floors of the apartments were attacked more frequently than those in other floors."
+      },
+      {
+        "type": "연구",
+        "point": "파키스탄 펀자브 조사에서 980명 중 26.4%가 화상벌레류 피부염을 겪었고, 우기인 7~8월에 가장 많았음",
+        "source": "Nasir 외(파키스탄), 「Paederus beetles: the agent of human dermatitis」, 2015",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4357090/",
+        "quote": "Out of 980 individuals, 26.4% were found to suffer from Paederus dermatitis."
+      }
+    ],
     "verdict": "확정",
+    "note": "2019년 자료. 2025~2026년 국내 출몰 통계는 찾지 못함. 김천 사례는 1994년, 파키스탄 자료는 주거환경이 달라 국내 발생률로 쓰지 말 것.",
     "target": "공동주택·기숙사",
-    "keywords": "화상벌레, 가을 해충",
-    "note": "2019년 자료."
-  },
-  {
-    "id": "2609-salmo-5yr",
-    "month": 9,
-    "month_reason": "늦여름 식중독",
-    "product": "food",
-    "topic": "살모넬라 식중독 5년간 7,788명",
-    "keypoint": "살모넬라 규모: 2020년부터 5년간 204건, 환자 7,788명",
-    "evidence": "식품의약품안전처, 정책브리핑 「여름철 ‘살모넬라’ 식중독 52% 발생…달걀 등 각별한 관리 필요」, 2025.07.11",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148945885",
-    "quote": "식품의약품안전처는 2020년부터 최근 5년간 살모넬라로 인한 식중독은 총 204건 발생했고 환자 수는 7788명이었다고 밝혔다.",
-    "verdict": "확정",
-    "target": "음식점·급식소",
-    "keywords": "살모넬라 통계",
-    "note": "7월 살모넬라 주제 2개와 같은 출처."
+    "keywords": "화상벌레, 가을 해충"
   },
   {
     "id": "2609-flu-criteria",
     "month": 9,
     "month_reason": "독감 유행주의보가 나오는 시기",
-    "product": "disinfect",
-    "topic": "독감 유행주의보는 이렇게 발령된다",
-    "keypoint": "유행주의보 기준: 의사환자 분율이 유행기준을 넘고 인플루엔자 바이러스 검출률이 5% 이상일 때 전문가 자문을 거쳐 발령",
-    "evidence": "질병관리청 보도자료 「2026-2027절기 인플루엔자 유행주의보 발령…」, 2026.09.11",
-    "link": "https://www.kdca.go.kr/bbs/kdca/41/312593/artclView.do",
-    "quote": "(’26-’27절기 유행주의보 발령 기준) 인플루엔자 의사환자(ILI) 분율이 해당 절기 유행기준을 초과하고 인플루엔자 바이러스 검출률이 5% 이상인 경우 전문가 자문을 거쳐 발령",
+    "product": "virus",
+    "product_reason": "독감 유행 기준 주제라 바이러스 관리 서비스로 연결",
+    "topic": "독감 유행주의보 기준선은 절기마다 다르다: 지난 절기 9.1명, 이번 절기 12.9명",
+    "prev_topic": "독감 유행주의보는 이렇게 발령된다",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "유행주의보 기준: 의사환자 분율이 유행기준을 넘고 인플루엔자 바이러스 검출률이 5% 이상일 때 전문가 자문을 거쳐 발령",
+        "source": "질병관리청 보도자료 「2026-2027절기 인플루엔자 유행주의보 발령…」, 2026.09.11",
+        "link": "https://www.kdca.go.kr/bbs/kdca/41/312593/artclView.do",
+        "quote": "(’26-’27절기 유행주의보 발령 기준) 인플루엔자 의사환자(ILI) 분율이 해당 절기 유행기준을 초과하고 인플루엔자 바이러스 검출률이 5% 이상인 경우 전문가 자문을 거쳐 발령"
+      },
+      {
+        "type": "기준",
+        "point": "유행기준 계산식: 과거 3년 비유행기간의 주별 의사환자 분율 평균 + 표준편차의 2배. 비유행기간은 바이러스 검출률이 2주 이상 2% 미만인 기간. 2025-2026절기 값은 9.1명",
+        "source": "질병관리청 「2025-2026절기 인플루엔자 관리지침」(군산시 게시본), 2025",
+        "link": "https://www.gunsan.go.kr/_cms/board/eFileDownload/161/6535954/a92361f4fdb72f914a780297c20cf25a",
+        "quote": "유행기준 산출공식 = [과거 3년간 비유행기간*의 주별 ILI 분율의 평균 + (2 × 표준편차)]\n비유행기간 : 인플루엔자바이러스 검출률이 2주 이상 2% 미만인 기간"
+      },
+      {
+        "type": "기준",
+        "point": "해제 조건은 별도: 의사환자 분율이 3주 연속 유행기준 이하여야 전문가 자문을 거쳐 해제. 2025-2026절기는 17~19주 6.9·8.1·6.9명으로 조건을 채워 2026.5.15 해제",
+        "source": "질병관리청 보도참고자료 「2025-2026절기 인플루엔자 유행주의보 해제」, 2026.05.15",
+        "link": "https://www.kdca.go.kr/bbs/kdca/41/311082/artclView.do",
+        "quote": "인플루엔자 유행주의보 해제 기준 : 인플루엔자 의사환자(ILI) 분율이 3주 연속 유행기준(’25-’26절기 9.1명) 이하일 경우 전문가 자문회의를 거쳐 해제"
+      },
+      {
+        "type": "사례",
+        "point": "2024-2025절기에는 50주차 의사환자 분율이 13.6명으로 당시 유행기준 8.6명을 넘어 12월에 유행주의보 발령",
+        "source": "정책브리핑 「전국에 ‘독감 유행주의보’ 발령…의심증상 고위험군 신속 치료」, 2024.12.20",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148937725",
+        "quote": "50주차에 표본감시기관 의원급 외래환자 1000명 당 13.6명으로 이번 절기 인플루엔자 유행기준 8.6명을 초과한 것으로 나타났다."
+      }
+    ],
     "verdict": "확정",
+    "note": "2612-flu-early와 같은 출처. 올해 기준 12.9명은 기존 출처(2026.09.11 보도자료) 본문에 있음. 같은 보도자료 붙임에 따르면 12.9명은 2025-2026절기분에 800개소 자료를 넣어 계산했고, 이전 절기는 300개소 기준이라 기준 상승을 \"독감이 그만큼 늘었다\"로 해석하지 말 것. 검출률 5% 조건은 2026-2027절기 기준이며, 2025-2026절기 지침의 발령 절차에는 의사환자 분율 기준만 적혀 있음.",
     "target": "학교·학원·사무실",
-    "keywords": "독감 유행주의보, 발령 기준",
-    "note": "12월 독감 주제와 같은 출처."
+    "keywords": "독감 유행주의보, 발령 기준"
   }
 ]
