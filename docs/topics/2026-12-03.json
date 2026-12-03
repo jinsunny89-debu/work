@@ -1,0 +1,351 @@
+[
+  {
+    "id": "2612-dehumid-condensation",
+    "month": 12,
+    "month_reason": "겨울 난방·가습으로 실내 습도가 올라 결로·곰팡이가 생기기 쉬운 시기",
+    "product": "dehumid",
+    "topic": "겨울에도 난방·가습기에 환기가 부족하면 실내 곰팡이 습도 조건이 된다",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "찬 벽 모서리의 결로: 따뜻하고 습한 공기가 찬 표면에 닿으면 결로가 생기고, 실내 상대습도는 60% 미만(가능하면 30~50%)으로 유지하라고 권고",
+        "source": "미국 EPA, Mold Course Chapter 2: Why and Where Mold Grows (미국), 최종 업데이트 2026.11.10",
+        "link": "https://www.epa.gov/mold/mold-course-chapter-2",
+        "quote": "Indoor relative humidity (RH) should be kept below 60 percent -- ideally between 30 percent and 50 percent, if possible."
+      },
+      {
+        "type": "기준",
+        "point": "겨울철 난방·가습: 겨울에도 난방이나 가습기 사용으로 실내 온도와 습도가 높아지고 환기가 되지 않으면 곰팡이가 발생할 수 있음 (식품 보관 기준: 곰팡이 성장 환경 상대습도 70~90%, 온도 22~30℃)",
+        "source": "식품의약품안전처 열린마루 2024.11월호 「겨울이라고 방심하지 마세요! 곰팡이로부터 안전한 식품 관리 방법」, 발행 2024.11.14",
+        "link": "https://www.mfds.go.kr/webzine/202411/sub02.html",
+        "quote": "겨울철에도 난방이나 가습기 사용으로 실내 온도 및 습도가 높아지고, 환기가 되지 않으면 곰팡이가 발생할 수 있기 때문에"
+      },
+      {
+        "type": "현황",
+        "point": "습도 60% 이상 주택: 실내 습도가 60% 이상인 주택은 그 이하인 주택보다 총부유세균 평균 농도가 1.3배, 총부유곰팡이는 2.7배 높음",
+        "source": "국립환경과학원 생활환경연구과, 정책브리핑 부처 브리핑 「가정집 70%가 총부유세균 유지기준 초과」, 2011.06.14",
+        "link": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=148713682",
+        "quote": "실내 습도가 60% 이상인 주택에 있어서는 그 이하인 주택보다 총부유세균의 평균 농도가 1.3배, 총부유곰팡이의 경우에는 2.7배가 높아서"
+      }
+    ],
+    "verdict": "확정",
+    "note": "염화칼슘 제습 효과를 입증한 자료 없음(제품 효과 미기재). 한국 결로 전용 자료(국토부·질병청)는 열람하지 못해 확보하지 못함. 제품 특장점: 탈취와 제습을 한 번에, 염화칼슘 150g×20팩.",
+    "target": "주택·원룸 거주자, 숙박·임대 관리자",
+    "keywords": "결로, 곰팡이, 실내 습도, 제습"
+  },
+  {
+    "id": "2612-uv-influenza",
+    "month": 12,
+    "month_reason": "독감 유행기, 실내 공기 중 바이러스 관리 관심이 높은 시기",
+    "product": "air_steril",
+    "topic": "인플루엔자 바이러스는 결핵균보다 UV에 약하지만, 습도가 높을수록 UV 효과는 떨어진다",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "인플루엔자와 UV: CDC NIOSH는 인플루엔자 바이러스가 결핵균보다 UV 에너지에 더 민감하다고 안내 (천장 상부 설치형 UV 기준)",
+        "source": "미국 CDC NIOSH, About Germicidal Ultraviolet (GUV) (미국), 게시 2024.10.09·업데이트 2026.10.28",
+        "link": "https://www.cdc.gov/niosh/ventilation/germicidal-ultraviolet/",
+        "quote": "Influenza viruses are more susceptible to UV energy than the bacteria that causes TB."
+      },
+      {
+        "type": "연구",
+        "point": "습도와 UV: 체계적 고찰은 상대습도가 높을수록 UV 감수성이 낮아진다고 보고하며, 연구 대부분이 실험실 기반",
+        "source": "Thornton GM 외(캐나다 앨버타대), 「The impact of heating, ventilation, and air conditioning design features on the transmission of viruses, including the 2019 novel coronavirus: A systematic review of ultraviolet radiation」, PLoS One 17(4):e0266487, 2022.04.08",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8992995",
+        "quote": "increasing relative humidity is associated with decreasing susceptibility to UV radiation / The majority of the scientific literature is comprised of experimental, laboratory-based studies."
+      },
+      {
+        "type": "연구",
+        "point": "공기 중 독감 바이러스 실험: 인플루엔자 A(H1N1) 에어로졸을 상대습도 25·50·75%에서 UV-C 4~12 J/m²로 시험한 결과, 습도가 낮을수록 UV-C에 더 민감",
+        "source": "McDevitt JJ 외(미국 하버드 공중보건대), 「Aerosol susceptibility of influenza virus to UV-C light」, Applied and Environmental Microbiology 78(6):1666-1669, 2012.03",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/22226954/",
+        "quote": "Furthermore, dose-response plots showed that influenza virus susceptibility increases with decreasing relative humidity."
+      }
+    ],
+    "verdict": "확정",
+    "note": "CDC 지침은 천장 상부 설치형 기준이며 휴대형 제품 기준이 아님. 센스미 성능 수치는 상품 페이지에 없음. 제품 특장점: UV살균터널™, UV-C 램프, 모션 인식.",
+    "target": "사무실·학원·다중이용시설 관리자",
+    "keywords": "UV-C, 공기살균, 인플루엔자, 습도"
+  },
+  {
+    "id": "2612-virus-droplet",
+    "month": 12,
+    "month_reason": "독감 유행 정점기, 연말 실내 모임이 많은 시기",
+    "product": "virus",
+    "topic": "독감은 주로 비말로 퍼지고, 표면 접촉 전파는 ‘드문’ 경로다",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "독감 전파: 독감 바이러스는 기침·재채기·말할 때 나오는 비말로 주로 퍼진다고 보며, 비말은 가까이 있는 사람의 입이나 코에 닿을 수 있음",
+        "source": "미국 CDC, About Influenza (미국), 2026.02.26",
+        "link": "https://www.cdc.gov/flu/about/",
+        "quote": "Most experts believe that influenza viruses spread mainly by droplets made when people with flu cough, sneeze, or talk. / These droplets can land in the mouths or noses of people who are nearby."
+      },
+      {
+        "type": "기존",
+        "point": "표면 접촉은 드문 경로: 바이러스가 묻은 표면·물체를 만진 뒤 입·코·눈을 만져 걸리는 것은 ‘less often(드물게)’이고, 비말은 폐로 흡입될 수도 있음",
+        "source": "미국 CDC, How Flu Spreads (미국), 2024.09.17",
+        "link": "https://www.cdc.gov/flu/spread/index.html",
+        "quote": "These droplets can land in the mouths or noses of people who are nearby or possibly be inhaled into the lungs. / Less often, a person might get flu by touching a surface or object that has influenza virus on it and then touching their own mouth, nose, or possibly their eyes."
+      },
+      {
+        "type": "기준",
+        "point": "국내 기준: 질병관리청은 인플루엔자의 전파경로를 비말 전파로, 전염기간을 증상 시작 1일 전부터 발병 후 5~7일까지로 안내",
+        "source": "질병관리청 「인플루엔자」 정책정보 페이지, 최종검토일 2026.01.05",
+        "link": "https://www.kdca.go.kr/kdca/3495/subview.do",
+        "quote": "전파경로 비말 전파 / 증상시작 1일 전부터 발병 후 5~7일까지"
+      }
+    ],
+    "verdict": "확정",
+    "note": "두 CDC 페이지 모두 ‘공기(에어로졸) 전파’ 표현은 없음. CDC 소개 페이지 인용은 원문 표기(influenza viruses)에 맞춰 고침. 질병관리청 2026-27절기 유행 현황 미확보. 제품 페이지의 99.99% 살균 수치는 제한된 챔버 실험 조건 결과이며, 같은 페이지에 표면 살균제 성분 설명이 서로 다름(곡물·효모 에탄올 vs 사탕수수 주정 70%). 제품 특장점: 공기살균기 선제 살균, 비접촉 손세정기, 표면 살균.",
+    "target": "학교·학원·사무실 관리자",
+    "keywords": "독감, 비말, 공기살균, 바이러스케어"
+  },
+  {
+    "id": "2612-gas-filter-tvoc",
+    "month": 12,
+    "month_reason": "난방으로 창문을 닫고 지내 실내 오염물질이 쌓이는 시기",
+    "product": "gas_filter",
+    "topic": "겨울 주택 실내 TVOC는 여름의 2.7배, 공기청정기는 가스를 못 없앤다",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "겨울 주택 TVOC: 수도권 주택 24가구 측정에서 겨울 TVOC 평균이 여름의 2.7배, 포름알데히드 평균은 약 2.0배",
+        "source": "남기철 외, 「주택 실내 공기중 오염물질 농도의 동절기와 하절기 비교 분석」, KIEAE Journal 17(3), 2017.06 (한국, 24가구)",
+        "link": "https://koreascience.kr/article/JAKO201719950757541.page",
+        "quote": "Average concentration of TVOC in winter was 2.7 times more than that of TVOC in summer, average concentration of HCHO in winter was about 2.0 times more than that of HCHO in summer."
+      },
+      {
+        "type": "기준",
+        "point": "공기청정기와 환기: 오래 환기하지 않으면 이산화탄소·미세먼지·포름알데히드·휘발성 유기 화합물·라돈 농도가 높아지고, 공기청정기는 이산화탄소와 휘발성 유기 화합물까지는 제거하지 못해 짧게라도 환기가 필요",
+        "source": "국민건강보험공단 건강iN 「우리 집을 더 건강한 공간으로」(1월호, 발행 연도 미확인)",
+        "link": "https://www.nhis.or.kr/magazin/165/html/sub2.html",
+        "quote": "오랜 시간 동안 환기를 하지 않으면 공기 중에 이산화탄소, 미세먼지, 포름알데히드, 휘발성 유기 화합물, 라돈 등과 같은 오염물질의 농도가 높아진다. / 단, 공기청정기가 실내에 축적된 이산화탄소나 휘발성 유기 화합물까지 제거하지는 못하므로 짧게라도 환기를 꼭 하도록 한다."
+      },
+      {
+        "type": "현황",
+        "point": "실내 VOC: 많은 VOC가 실외보다 실내에서 일관되게 높고(최대 10배)",
+        "source": "미국 EPA, Volatile Organic Compounds' Impact on Indoor Air Quality (미국), 최종 업데이트 2026.06.23",
+        "link": "https://www.epa.gov/indoor-air-quality-iaq/volatile-organic-compounds-impact-indoor-air-quality",
+        "quote": "Concentrations of many VOCs are consistently higher indoors (up to ten times higher) than outdoors."
+      }
+    ],
+    "verdict": "확정",
+    "note": "KIEAE 논문은 영문 초록만 확인했고 표본은 24가구. 건강iN 기사의 발행 연도는 확인하지 못함. 이 필터의 가스 제거 성능 수치는 상품 페이지에 없어 효과 미기재. 제품 적용기기: 3UP, IoT SE, 스마트핏10, IoT, 듀얼케어.",
+    "target": "주택·사무실 거주자, 신축·리모델링 공간",
+    "keywords": "TVOC, 폼알데하이드, 환기, 유해가스 필터"
+  },
+  {
+    "id": "2612-sanitizer-tool-order",
+    "month": 12,
+    "month_reason": "연말 모임·굴 제철로 조리·주방 위생 관심이 높은 시기",
+    "product": "food_sanitizer",
+    "topic": "기구 살균·소독제는 ‘세척→헹굼→살균·소독→건조’ 순서로, 쓴 용액은 건조로 없앤다",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "사용 후 건조: 기구등 살균·소독제는 식품과 닿는 기구 표면을 살균·소독하는 식품첨가물이며, 사용한 용액은 식품과 접촉하기 전에 자연건조·열풍건조 등으로 제거해야 함",
+        "source": "식품의약품안전처 부산지방식품의약품안전청, 컨슈머뉴스레터 「식품용 살균제와 기구등의 살균·소독제 구분하세요!」, 등록 2026.07.02",
+        "link": "https://www.mfds.go.kr/brd/m_768/view.do?seq=3702",
+        "quote": "기구등의 살균·소독제는 식품 조리·판매용 기구 등 / 사용된 용액은 식품과 접촉하기 전에 자연건조, 열풍건조 등으로 제거해야 해요."
+      },
+      {
+        "type": "기준",
+        "point": "사용 순서: 기구등 살균·소독제는 세척 → 헹굼 → 살균소독 → 건조(자연 또는 열풍) 순서로 쓰고, 인체에 직접 쓰거나 공간에 분무하면 안 됨",
+        "source": "식품의약품안전처 카드뉴스 「식품용 살균제와 기구등의 살균·소독제 구분해서 올바르게 사용해요!」, 등록 2024.11.19",
+        "link": "https://mfds.go.kr/brd/m_580/view.do?seq=139",
+        "quote": "인체에 직접 사용하거나 공간 등에 분무하면 안됩니다. / 1 세척 2 헹굼 3 살균소독 4 건조(자연 또는 열풍)"
+      },
+      {
+        "type": "연구",
+        "point": "열탕만으로는 부족: 77℃ 30초 이상 열탕 살균 뒤 행주에서 대장균은 검출되지 않았지만, 100℃ 1분 이상 열탕 살균 뒤에도 B. cereus가 검출됨 (집단급식소용 수세미·행주 실험)",
+        "source": "Im JY 외(한국), 「Effect of Sterilization Conditions on Microbial Reduction in Cleaning Tools」(수세미·행주의 살균 조건별 미생물 저감 효과), Journal of Food Hygiene and Safety 37:310, 2022",
+        "link": "https://koreascience.kr/article/JAKO202230649382540.page",
+        "quote": "77℃에서 30초 이상 열탕 살균 후 행주 중 대장균은 검출되지 않았으나 100℃에서 1분 이상 열탕 살균 후 행주 중 B. cereus가 검출되어 살균효과가 미약하였다."
+      }
+    ],
+    "verdict": "확정",
+    "note": "이 제품의 품목 분류는 확인 안 함(품목제조보고번호 20070449027-24). 행주·수세미 연구는 집단급식소 대상 소규모 실험이며 이 제품의 열탕 대체 효과를 입증하는 자료는 아님. 제품 특장점: 100% 식품첨가물, 곡물주정 58.8 v/v%, 열탕 소독 없이 살균.",
+    "target": "음식점·급식 주방 관리자, 가정 주방",
+    "keywords": "기구 살균소독제, 식품첨가물, 행주, 도마"
+  },
+  {
+    "id": "2612-hand-dryer-method",
+    "month": 12,
+    "month_reason": "연말 모임으로 공용 화장실 이용이 늘고 손 위생 관심이 높은 시기",
+    "product": "hand_dryer",
+    "topic": "손 씻고 말리는 방법에 따라 손에 남는 세균 수가 달라진다",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "건조 방식별 세균 수: 대학생 18명 교차실험(한국)에서 손 씻기 후 건조 방식 4종 중 핸드드라이어로 손을 비비는 경우 세균 수(CFU)가 가장 많이 남음 (p=.006)",
+        "source": "박정숙·김단비·민홍기, 「손 씻기 후 손 건조방법에 따른 세균 제거 효과 비교」, 한국기초간호학회지 13(1):8-15, 2011.04 (한국)",
+        "link": "https://koreascience.kr/article/JAKO201112961958852.page",
+        "quote": "The after CFUs of paper towel, natural dry and air dryer without hand rubbing groups were statistically less than"
+      },
+      {
+        "type": "연구",
+        "point": "문헌 고찰: 12편을 검토한 결과 전기 건조기의 상대적 효과는 연구마다 일치하지 않았지만, 대부분의 연구는 종이타월이 손을 효율적으로 말리고 세균 제거 효과가 좋으며 화장실 환경 오염이 적다고 시사",
+        "source": "Huang C·Ma W·Stack S(호주 퀸즐랜드공대), 「The hygienic efficacy of different hand-drying methods: a review of the evidence」, Mayo Clinic Proceedings 87(8):791-798, 2012.08",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/22656243/",
+        "quote": "This review found little agreement regarding the relative effectiveness of electric air dryers. / However, most studies suggest that paper towels can dry hands efficiently, remove bacteria effectively, and cause less contamination of the washroom environment."
+      },
+      {
+        "type": "연구",
+        "point": "물방울 비산 거리: 제트 에어 드라이어는 사용자 손의 물방울을 최대 1.5m까지 퍼뜨렸고, 종이타월·롤타월·온풍 건조는 최대 0.75m",
+        "source": "Best EL·Redway K(영국 리즈 종합병원), 「Comparison of different hand-drying methods: the potential for airborne microbe dispersal and contamination」, Journal of Hospital Infection 89(3):215-217, 2015.03",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/25586988/",
+        "quote": "The jet air dryer dispersed liquid from users' hands further and over a greater range (up to 1.5m) than the other drying methods (up to 0.75 m)"
+      }
+    ],
+    "verdict": "확정",
+    "note": "한국 논문 인용은 영문 초록 일부 발췌이며 표본 18명으로 작음(‘However additional researches with large sample and strict methodology are needed.’). 문헌 고찰은 종이타월 우위를 시사하며 이 제품의 효과를 입증하지 않음. 핸드 드라이어 제품 특장점은 확인하지 못함.",
+    "target": "화장실·식당 관리자, 사무실 시설관리",
+    "keywords": "손 건조, 핸드드라이어, 손 위생"
+  },
+  {
+    "id": "2612-dishwasher-test",
+    "month": 12,
+    "month_reason": "연말 모임으로 설거지가 늘어나는 시기",
+    "product": "dishwasher",
+    "topic": "식기세척기 세제는 방치 시간에 따라 우수한 제품이 달랐다(소비자원 시험)",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "방치 시간별 우수 제품: 오염된 식기를 2시간 이내 세척하는 일상조건에서는 3개 제품, 12시간 방치 가혹조건에서는 2개 제품이 상대적으로 우수. 1회 가격은 고형 평균 약 340원, 액상 평균 124원(약 2.7배)",
+        "source": "한국소비자원(화학환경팀), 정책브리핑 「식기세척기 세제 비교정보 생산결과」(세제 8종), 2022.02.07",
+        "link": "https://www.korea.kr/news/policyBriefingView.do?newsId=156494497",
+        "quote": "오염된 식기를 2시간 이내에 방치 후 세척하는 일상조건에서는 3개 제품이 상대적으로 우수했고, 12시간 이내에 방치 후 세척하는 가혹조건에서는 2개 제품이 상대적으로 우수했습니다."
+      },
+      {
+        "type": "현황",
+        "point": "2026년 정제형 6종 시험: 세척 성능은 오염 조건과 제품별로 차이가 있었고, 회당 가격은 최대 1.8배(384원~723원), 전 제품에 점자 표시가 없고 어린이보호포장은 1개 제품만 적용",
+        "source": "한국소비자원, 정책브리핑 정책뉴스 「식기세척기 세제 6개 제품 비교정보 제공」, 2026.01.08",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=156738908",
+        "quote": "세척 성능은 오염 조건 및 제품별로 차이가 있었고, 세제 성분이 자연에서 분해되는 정도는 전 제품이 70% 이상으로 준용 기준을 충족했습니다. / 모든 제품에 점자 표시가 없었으며 어린이보호포장은 1개 제품이 적용하고 있었습니다."
+      },
+      {
+        "type": "현황",
+        "point": "방송 보도: 1회 세척 가격은 최대 1.8배 차이, 탐사 올인원 타블렛 384원이 가장 낮고 에코버 올인원 723원이 가장 높음",
+        "source": "YTN 뉴스 인터뷰(한국소비자원 정제형 식기세척기 세제 시험 결과 소개), 2026.01.16",
+        "link": "https://www.ytn.co.kr/_ln/0102_202601161321429162",
+        "quote": "1회 세척 시 소모되는 가격은 최대 1.8배의 차이가 있었는데요.",
+        "check": "2026.01.08 소비자원 시험(위 정책뉴스)과 같은 결과를 소개한 방송 보도라 독립된 근거가 아님. 2022년 시험과 2026년 시험은 대상 제품이 다름."
+      }
+    ],
+    "verdict": "확인 필요",
+    "note": "2022년 시험(세제 8종)과 2026년 시험(정제형 6종)은 대상 제품이 다르며, 이 제품이 시험 대상인지 불명. 효소 성분과 세척력 근거 없음. 독립된 근거가 2개(2022·2026 소비자원 발표)뿐이라 확인 필요로 둠. 제품 특장점: 올인원 태블릿, 아밀라아제·프로테아제·리파아제·구연산 등.",
+    "target": "가정·소규모 주방",
+    "keywords": "식기세척기 세제, 소비자원, 세척력"
+  },
+  {
+    "id": "2612-fabric-deo-indoor-dry",
+    "month": 12,
+    "month_reason": "겨울 실내 빨래 건조가 늘어 습도·냄새 문제가 생기는 시기",
+    "product": "fabric_deo",
+    "topic": "통풍 안 되는 곳에서 젖은 옷을 말리면 실내 곰팡이가 더 번식할 수 있다",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "실내 건조와 곰팡이: 통풍이 잘 안 되는 공간에서 젖은 옷을 걸어 말리면 집 안 곰팡이가 늘 수 있고, 곰팡이는 건강 악화·일부 사망과 관련 있음. 곰팡이는 서늘한 온도와 높은 습도에서 포자를 만듦",
+        "source": "Rebecca A. Drummond(영국 버밍엄대), The Conversation 기고 「Why drying clothes indoors could put your health at risk」, 2025.02.03 (영국)",
+        "link": "https://theconversation.com/why-drying-clothes-indoors-could-put-your-health-at-risk-248467",
+        "quote": "Drying wet clothing on racks in poorly ventilated spaces could increase the amount of mould growing in your home, which is associated with poor health and, in some cases, even death. / ungi produce spores when conditions are right for their growth, which can include cooler temperatures and high humidity."
+      },
+      {
+        "type": "연구",
+        "point": "습기·곰팡이와 건강: 건물의 습기와 곰팡이는 여러 호흡기·천식 관련 건강 문제가 약 30~50% 늘어나는 것과 관련 (연구별 오즈비 1.34~1.75를 합산한 메타분석)",
+        "source": "Fisk WJ 외(미국 로런스버클리 국립연구소), 「Meta-analyses of the associations of respiratory health effects with dampness and mold in homes」, Indoor Air 17(4):284-296, 2007",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/17661925/",
+        "quote": "Based on the results of the meta-analyses, building dampness and mold are associated with approximately 30-50% increases in a variety of respiratory and asthma-related health outcomes."
+      },
+      {
+        "type": "현황",
+        "point": "습도 60% 이상 주택: 실내 습도가 60% 이상인 주택은 그 이하인 주택보다 총부유세균 평균 농도가 1.3배, 총부유곰팡이는 2.7배 높음",
+        "source": "국립환경과학원 생활환경연구과, 정책브리핑 부처 브리핑 「가정집 70%가 총부유세균 유지기준 초과」, 2011.06.14",
+        "link": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=148713682",
+        "quote": "실내 습도가 60% 이상인 주택에 있어서는 그 이하인 주택보다 총부유세균의 평균 농도가 1.3배, 총부유곰팡이의 경우에는 2.7배가 높아서"
+      },
+      {
+        "type": "사례",
+        "point": "젖은 빨래와 집 안 습도: 건조대·라디에이터에 널린 젖은 빨래가 집 안 습도를 최대 30% 높여 곰팡이 번식에 알맞은 조건을 만든다는 영국 맨체스터대 소개 자료",
+        "source": "영국 맨체스터대 뉴스 「Why drying washing indoors can pose a health threat」 (영국, 게시일 확인 못 함)",
+        "link": "https://www.manchester.ac.uk/discover/news/why-drying-washing-indoors-can-pose-a-health-threat/",
+        "quote": "Experts have found that clothes put on drying frames or draped over warm radiators raise moisture levels in our homes by up to 30 per cent, creating ideal breeding conditions for mould spores",
+        "check": "게시일을 확인하지 못했고, 습도 30% 상승의 원 연구는 기사에 밝혀져 있지 않음(원자료 미확인)."
+      }
+    ],
+    "verdict": "확정",
+    "note": "탈취제가 곰팡이를 줄인다는 근거 없음(냄새 관리 제품이라는 연결만). 맨체스터대 인용은 게시일·원자료 미확인이라 재확인 표시. 기존 2차 기사(세계일보 2025.02.09 등)는 원문 기고로 교체함. 제품 특장점: 덱스트린 탈취, 감잎·녹차추출물.",
+    "target": "가정, 세탁·건조 시설 관리자",
+    "keywords": "실내 빨래 건조, 곰팡이, 섬유탈취"
+  },
+  {
+    "id": "2612-hand-gel-noro",
+    "month": 12,
+    "month_reason": "노로바이러스 유행 시기(12~1월), 손 위생 수칙 관심이 높은 시기",
+    "product": "hand_gel",
+    "topic": "노로바이러스 예방은 손소독제보다 비누로 30초 이상 손 씻기를 권고한다",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "손소독제보다 비누: 질병관리청은 노로바이러스 예방을 위해 손 소독제보다 비누로 30초 이상 손 씻기를 권고",
+        "source": "질병관리청 감염병관리과, 보도참고자료 「노로바이러스 감염증 환자 증가, 영유아 예방수칙 준수 당부」, 2026.01.16",
+        "link": "https://www.kdca.go.kr/bbs/kdca/42/309764/artclView.do",
+        "quote": "예방을 위해 손 소독제보다는 비누를 사용하여 30초 이상 손을 씻고, 식재료를 흐르는 물에 세척하여 85℃ 이상에서 1분 이상 충분히 익히는 등 안전하고 위생적으로 조리된 음식을 섭취해야 한다."
+      },
+      {
+        "type": "현황",
+        "point": "과거에도 같은 권고: 질병청은 노로바이러스 예방을 위해 소독제보다 비누로 30초 이상 손 씻기를 권고했고, 노로바이러스 감염증에는 예방백신이나 특별한 치료법이 없음",
+        "source": "질병관리청 발표, 정책브리핑 정책뉴스 「최근 5주 노로바이러스 2배 증가…“올바른 손씻기가 예방법”」, 2023.11.30",
+        "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148923276",
+        "quote": "질병청은 노로바이러스 예방을 위해 소독제보다는 비누를 사용해 30초 이상 손 씻을 것을 권고했다."
+      },
+      {
+        "type": "기준",
+        "point": "소독제는 물이 없을 때: 물을 사용할 수 없을 때에는 알코올 60% 이상 손소독제로 손소독을 하라고 안내 (이 페이지에 노로바이러스 언급은 없음)",
+        "source": "질병관리청 국가건강정보포털 「손씻기」, 등록 2024.07.30·업데이트 2026.04.15",
+        "link": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6545",
+        "quote": "물을 사용할 수 없을 때에는 60% 이상의 알코올을 함유하는 손소독제를 이용한 손소독을 해야 합니다."
+      }
+    ],
+    "verdict": "확정",
+    "note": "2023년 자료는 같은 권고의 과거 발표. 제품은 알코올 함량(%)이 상품 페이지에 없고(유효성분 에탄올, 글리세린), 상품 페이지에 판매 종료 문구가 있어 판매 여부 확인 필요. ‘일상 속 세균 99.9% 제거’ 문구는 근거 시험이 페이지에 없어 사용 안 함.",
+    "target": "어린이집·급식·요양시설 관리자",
+    "keywords": "노로바이러스, 손소독제, 손씻기"
+  },
+  {
+    "id": "2612-handwash-foam-wetwork",
+    "month": 12,
+    "month_reason": "잦은 손 씻기와 건조한 날씨로 손 피부가 상하기 쉬운 시기",
+    "product": "handwash_foam",
+    "topic": "잦은 손 씻기(젖은 손 작업)는 접촉피부염 위험, 영국 HSE는 보습제를 권고한다",
+    "evidence": [
+      {
+        "type": "기존",
+        "point": "보습제 권고: 영국 HSE는 의료기관 접촉피부염 예방 지침에서 퇴근 후 등에 에몰리언트(보습) 크림을 규칙적으로 쓰라고 권고",
+        "source": "영국 HSE(안전보건청), Work-related contact dermatitis in the health services (영국, 의료기관 종사자 대상), 2025.06.17 업데이트",
+        "link": "https://www.hse.gov.uk/skin/employ/highrisk/healthcare.htm",
+        "quote": "Use emollient creams regularly, especially after finishing work."
+      },
+      {
+        "type": "연구",
+        "point": "젖은 손 작업의 기준: 근무 중 손을 2시간 넘게 액체에 담그거나, 방수(밀폐) 장갑을 그만큼 끼거나, 손을 20회 넘게 씻는 활동을 젖은 손 작업(wet-work)으로 정의하고 손 접촉피부염의 주요 위험 요인으로 검토",
+        "source": "Behroozy A·Keegel TG, 「Wet-work Exposure: A Main Risk Factor for Occupational Hand Dermatitis」, Safety and Health at Work 2014.08.23 (문헌 고찰, 소속 국가 확인 못 함)",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4266809/",
+        "quote": "Wet-work can be defined as activities where workers have to immerse their hands in liquids for >2 hours per shift, or wear waterproof (occlusive) gloves for a corresponding amount of time, or wash their hands >20 times per shift."
+      },
+      {
+        "type": "기준",
+        "point": "외식업 지침: 접촉피부염을 일으킬 수 있는 물질을 다루는 직원에게 장갑과 함께, 피부의 천연 기름기를 보충하도록 손용 보습제를 제공하라고 안내",
+        "source": "영국 HSE(안전보건청), Work-related contact dermatitis (외식업 대상) (영국, 게시·갱신일 확인 못 함)",
+        "link": "https://www.hse.gov.uk/catering/dermatitis.htm",
+        "quote": "provide moisturiser for their hands to replenish the skin's natural oils."
+      }
+    ],
+    "verdict": "확정",
+    "note": "영국 HSE 지침은 의료기관·외식업 종사자 대상이라 일반인에 그대로 적용 불가. 논문은 문헌 고찰이며 저자 소속 국가는 확인하지 못함. WHO 손위생 지침 14장은 열람 차단(reCAPTCHA)으로 미확인. 제품 특장점: 항균·세정·보습, 무향, 글리세린·판테놀 포함(상품 페이지). 항균 수치·인증 근거는 페이지에 없음. 글리세린 보습 효과를 직접 입증하는 자료 미확보.",
+    "target": "의료·급식·서비스업 종사자, 가정",
+    "keywords": "손 씻기, 손 습진, 보습, 핸드워시"
+  }
+]
